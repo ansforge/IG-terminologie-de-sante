@@ -10,16 +10,14 @@ import getpass
 import requests
 import sys
 import urllib.request
-
+ 
 ONTOSERVER_URL = "https://smt.esante.gouv.fr/fhir"
-
-
+ 
 def fix_narrative(resource):
     """Supprime la narrative générée par le serveur distant pour laisser le Publisher local la régénérer."""
     resource.pop("text", None)
     return resource
-
-
+ 
 def has_concept_without_display(valueset):
     """True si un compose.include liste des concepts dont au moins un n'a pas de display (JDV sans surcharge)."""
     for include in valueset.get("compose", {}).get("include", []):
@@ -27,19 +25,18 @@ def has_concept_without_display(valueset):
             return True
     return False
 
-
 def expand_valueset(valueset, token=None):
     """Appelle $expand sur ontoserver, retourne le ValueSet expandé ou None en cas d'erreur."""
     vs_url = valueset.get("url")
     if not vs_url:
         return None
-
+ 
     params = {"url": vs_url}
     if valueset.get("version"):
         params["valueSetVersion"] = valueset["version"]
-
+ 
     headers = {"Authorization": f"Bearer {token}"} if token else {}
-
+ 
     try:
         response = requests.get(
             f"{ONTOSERVER_URL}/ValueSet/$expand",
@@ -54,7 +51,6 @@ def expand_valueset(valueset, token=None):
     except Exception as e:
         print(f"  -> Expand ERROR: {vs_url} : {e}")
     return None
-
 
 async def main():
     access_token = None
@@ -81,7 +77,7 @@ async def main():
         client = AsyncFHIRClient(
             'https://smt.esante.gouv.fr/fhir/'
         )   
-
+ 
     # Search for CodeSystem
     resources = client.resources('CodeSystem')  # Return lazy search set
     list_codeSystems = await resources.fetch()  
@@ -92,7 +88,6 @@ async def main():
             f = open('../input/ontoserver/TRE/'+ e_codeSystem["name"]   + "_" +  e_codeSystem["id"] + ".json", "w", encoding="utf-8") 
             try:
                 if(  (CodeSystem["count"] > 3000 and e_codeSystem["name"] != "TreR392TypeActSmsseRegulee") or (e_codeSystem["name"] == "TRE_R13_CommuneOM") or (e_codeSystem["name"] == "NUVA") or (e_codeSystem["name"] == "CISP_2") or (e_codeSystem["name"] == "Standard_terms_EDQM")  )   :
-
                     #e_codeSystemName = urllib.request.urlopen( "https://smt.esante.gouv.fr/fhir/CodeSystem/" + e_codeSystem["id"]+ "?_summary=true" ).read()
                     print ("https://smt.esante.gouv.fr/fhir/CodeSystem/" + e_codeSystem["id"]+ "?_summary=true")
                     CodeSystem["content"] = "not-present"
@@ -109,7 +104,6 @@ async def main():
                     else :
                         f.write(json.dumps(fix_narrative(CodeSystem)))         
    
-
      # Search for NamingSystem
     resources = client.resources('NamingSystem')  # Return lazy search set
     list_namingSystem = await resources.fetch()  
@@ -118,8 +112,7 @@ async def main():
         CodeSystem = await client.reference('NamingSystem', e_namingSystem["id"]).to_resource()
         f = open('../input/ontoserver/NamingSystem/'+ e_namingSystem["name"] + ".json", "w", encoding="utf-8") 
         f.write(json.dumps(e_namingSystem)) 
-
-
+        
     # Search for valueSet
     resources = client.resources('ValueSet')  # Return lazy search set
     list_valueSets = await resources.limit(1500).fetch()  
@@ -138,10 +131,10 @@ async def main():
                         for item in expansion.get("contains", []) :
                             item.pop("extension", None)  # extension Ontoserver
                         ValueSet["expansion"] = expansion
+                        ValueSet.pop("compose", None)  # codes une seule fois, avec display (dans l'expansion)
                 with open('../input/ontoserver/JDV/'+ e_valueSet["name"]    + "_" +  e_valueSet["id"] + ".json", "w", encoding="utf-8") as f:
                     f.write(json.dumps(fix_narrative(ValueSet)))
-
- 
+                
     # Search for ConceptMap
     resources = client.resources('ConceptMap')  # Return lazy search set
     list_conceptMaps = await resources.fetch()  
@@ -150,9 +143,7 @@ async def main():
         if(not os.path.isfile('../DM/fsh-generated/resources/ConceptMap-'+ e_conceptMaps["id"] + ".json")) :
             ConceptMap = await client.reference('ConceptMap', e_conceptMaps ["id"]).to_resource()
             if(  e_conceptMaps["id"] != "alignement-nuva-atc") :
-                f =  open('../input/ontoserver/ASS/'+ e_conceptMaps["name"] + ".json", "w", encoding="utf-8") 
-
-            
+                f =  open('../input/ontoserver/ASS/'+ e_conceptMaps["name"] + ".json", "w", encoding="utf-8")             
             if(e_conceptMaps["name"].startswith("Alignement"))   :
                 e_conceptMaps["content"] = "not-present"
                 if(  e_conceptMaps["id"] != "alignement-nuva-atc") :
@@ -160,10 +151,6 @@ async def main():
             else :
                 f.write(json.dumps(fix_narrative(ConceptMap)))                    
  
-
-
-
-
-
 if __name__ == '__main__':
     asyncio.run(main())
+ 
