@@ -10,10 +10,12 @@ Les statuts s'appuient sur la propriété `status` du CodeSystem FHIR [concept-p
 
 #### Statuts
 
+FHIR propose nativement un statut `experimental`, qui n'a pas d'usage dans le cadre des NOS : ne pas l'utiliser est un choix. Le tableau ci-dessous présente les trois statuts retenus.
+
 | Statut | Signification | Utilisation |
 |---|---|---|
 | `active` | Le concept est destiné à un usage normal. | Utilisable sans restriction. |
-| `deprecated` | Le concept est obsolète et son retrait est prévu. | Les données existantes restent interprétables ; les nouveaux usages doivent s'orienter vers un autre concept lorsqu'il existe. |
+| `deprecated` | Le concept reste utilisable, mais son utilisation pour de nouvelles données n'est plus recommandée, en prévision de son retrait. | Les données existantes restent interprétables ; les nouveaux usages doivent s'orienter vers un autre concept lorsqu'il existe. |
 | `retired` | Le concept est conservé pour des raisons historiques mais son usage n'est plus autorisé. | Ne doit plus être utilisé. Il reste présent dans le CodeSystem pour permettre l'interprétation des données historiques. |
 
 #### Règles d'évolution
