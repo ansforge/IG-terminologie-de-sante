@@ -35,7 +35,7 @@ Le statut est porté par la propriété `status` de chaque concept. Cette propri
 
 Les exemples ci-dessous sont issus de la terminologie TRE_R85_RolePriseCharge.
 
-> Les propriétés `dateMaj`, `dateFin` et `dateValid` présentes dans ces exemples sont des propriétés propres aux NOS. Elles seront remplacées à l'avenir par des propriétés FHIR natives.
+> Les propriétés **dateMaj** (date de mise à jour d'un des libellés ou de la description métier du code), **dateFin** (date de mise en obsolescence du code) et **dateValid** (date de création du code) présentes dans ces exemples sont des propriétés **historiques** et **propres aux NOS**. Elles sont vouées à disparaître et seront remplacées, à l'avenir, par des propriétés FHIR natives
 
 ##### Concept `active`
 
