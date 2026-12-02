@@ -35,6 +35,8 @@ Le statut est porté par la propriété `status` de chaque concept. Cette propri
 
 Les exemples ci-dessous sont issus de la terminologie TRE_R85_RolePriseCharge.
 
+> Les propriétés `dateMaj`, `dateFin` et `dateValid` présentes dans ces exemples sont des propriétés propres aux NOS. Elles seront remplacées à l'avenir par des propriétés FHIR natives.
+
 ##### Concept `active`
 
 ```json
