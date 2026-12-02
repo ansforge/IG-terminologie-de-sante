@@ -131,7 +131,6 @@ async def main():
                         for item in expansion.get("contains", []) :
                             item.pop("extension", None)  # extension Ontoserver
                         ValueSet["expansion"] = expansion
-                        ValueSet.pop("compose", None)  # codes une seule fois, avec display (dans l'expansion)
                 with open('../input/ontoserver/JDV/'+ e_valueSet["name"]    + "_" +  e_valueSet["id"] + ".json", "w", encoding="utf-8") as f:
                     f.write(json.dumps(fix_narrative(ValueSet)))
 
