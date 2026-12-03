@@ -23,6 +23,13 @@ def has_filter(valueset):
         
     return False
 
+def has_concept_without_display(valueset):
+    """True si un compose.include liste des concepts dont au moins un n'a pas de display (JDV sans surcharge)."""
+    for include in valueset.get("compose", {}).get("include", []):
+        if any(not c.get("display") for c in include.get("concept", [])):
+            return True
+    return False
+
 def expand_valueset(valueset):
     """
     Appelle $expand sur ontoserver et retourne
@@ -226,8 +233,9 @@ async def main():
                 ).to_resource()
 
                 # Expand automatique des JDV logiques
+                # et des JDV sans surcharge (codes sans display)
                 
-                if has_filter(ValueSet):
+                if has_filter(ValueSet) or has_concept_without_display(ValueSet):
                     print(f"  [expand] {e_valueSet['name']}")
                     expanded = expand_valueset(ValueSet)
                     if expanded:
