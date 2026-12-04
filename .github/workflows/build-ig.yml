@@ -156,10 +156,11 @@ jobs:
       # Publishes the HTML page to a seperate branch in order to host it using GitHub-Pages.
       # This will overwrite the currently published HTML page.
       - name: 🚀 Deploy to GitHub-Pages
-        uses: peaceiris/actions-gh-pages@v3
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./igSource/output
           destination_dir: ig/${{ steps.branch-name.outputs.current_branch }}
-          exclude_assets: '**.zip,**.tgz,**.pack,**expansions.json,**expansions.xml,**CodeSystem-TRE-R13-Commune.json.html**, **CodeSystem-TRE-R13-Commune.ttl.html**,**CodeSystem-TRE-R13-Commune.xml.html**'          
+          force_orphan: true
+          exclude_assets: '**.zip,**.tgz,**.pack,**expansions.json,**expansions.xml,package.db,qa*.html,qa.xml,qa.txt,qa.compare.txt,qa-eslintcompact.txt,**.xml.html,**.ttl.html'
           commit_message: ' ${{ github.event.head_commit.message }}'
