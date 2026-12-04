@@ -147,12 +147,6 @@ jobs:
         id: branch-name
         uses: tj-actions/branch-names@v4.3
 
-      - name: Diagnostic taille
-        run: |
-          du -sh ./igSource/output
-          du -sh ./igSource/output/* | sort -h | tail -25
-          find ./igSource/output -type f -size +20M -exec ls -lh {} \;
-
       # Publishes the HTML page to a seperate branch in order to host it using GitHub-Pages.
       # This will overwrite the currently published HTML page.
       - name: 🚀 Deploy to GitHub-Pages
