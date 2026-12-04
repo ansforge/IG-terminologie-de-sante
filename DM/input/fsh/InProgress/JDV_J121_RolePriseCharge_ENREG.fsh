@@ -1,5 +1,6 @@
 ValueSet: JDV_J121_RolePriseCharge_ENREG
 Id: JDV-J121-RolePriseCharge-ENREG
+Title: "JDV J121 RolePriseCharge ENREG"
 Description: "Code des rôles et fonctions pour l'application ENREG"
 * ^meta.versionId = "19"
 * ^meta.lastUpdated = "2026-11-02T10:32:53.730+01:00"
