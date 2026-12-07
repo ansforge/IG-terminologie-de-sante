@@ -82,6 +82,6 @@ Description: "Secteurs d'activité des établissements avec la même activité d
 * $TRE-R02-SecteurActivite#SA64 "Société de téléconsultation"
 * $TRE-R02-SecteurActivite#SA65 "Antenne de pharmacie"
 * $TRE-R02-SecteurActivite#SA66 "Services de Prévention et de Santé au Travail (SPST)"
-* $TRE-R02-SecteurActivite#SA67 "Maisons médicales de garde (MMG)"
+* $TRE-R02-SecteurActivite#SA67 "Lieu de soins non programmés"
 * $TRE-R02-SecteurActivite#SA68 "Services départementaux d'incendie et de secours"
 * $TRE-R02-SecteurActivite#SA69 "Maisons de naissance"

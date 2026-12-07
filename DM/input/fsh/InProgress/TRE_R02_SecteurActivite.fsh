@@ -10,15 +10,14 @@ Description: "Le secteur d'activité de santé est une donnée RPPS et correspon
 * ^url = "https://mos.esante.gouv.fr/NOS/TRE_R02-SecteurActivite/FHIR/TRE-R02-SecteurActivite"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.71.4.2.4"
-* ^version = "20250523120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2025-05-23T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FRA
 * ^caseSensitive = false
 * ^content = #complete
-* ^count = 69
 * ^property[0].code = #dateValid
 * ^property[=].uri = "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid"
 * ^property[=].description = "date de validité d'un code concept"
@@ -705,7 +704,7 @@ Description: "Le secteur d'activité de santé est une donnée RPPS et correspon
 * #SA66 ^property[=].valueDateTime = "2024-05-31T12:00:00+01:00"
 * #SA66 ^property[+].code = #status
 * #SA66 ^property[=].valueCode = #active
-* #SA67 "Maisons médicales de garde (MMG)"
+* #SA67 "Lieu de soins non programmés"
 * #SA67 ^designation[0].language = #fr-FR
 * #SA67 ^designation[=].use.system = "http://snomed.info/sct"
 * #SA67 ^designation[=].use = $sct#900000000000013009
@@ -717,7 +716,7 @@ Description: "Le secteur d'activité de santé est une donnée RPPS et correspon
 * #SA67 ^property[0].code = #dateValid
 * #SA67 ^property[=].valueDateTime = "2024-05-31T12:00:00+01:00"
 * #SA67 ^property[+].code = #dateMaj
-* #SA67 ^property[=].valueDateTime = "2024-05-31T12:00:00+01:00"
+* #SA67 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #SA67 ^property[+].code = #status
 * #SA67 ^property[=].valueCode = #active
 * #SA68 "Services départementaux d'incendie et de secours (SDIS)"
