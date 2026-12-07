@@ -10,7 +10,7 @@ La terminologie reste néanmoins accessible et consultable depuis le **Serveur M
 La requête suivante permet de récupérer la ressource complète :
 
 ```http
-GET https://smt.esante.gouv.fr/fhir/CodeSystem/TRE-R13-CommuneOM
+https://smt.esante.gouv.fr/fhir/CodeSystem/TRE-R13-CommuneOM
 ```
 
 La réponse contient l'ensemble des concepts de la terminologie ainsi que leurs propriétés.
@@ -28,7 +28,7 @@ Il faut passer en paramètres :
 Vous trouverez ci-dessous un exemple qui retourne les informations associées au code `75056` (Paris) :
 
 ```http
-GET https://smt.esante.gouv.fr/fhir/CodeSystem/$lookup?system=https://mos.esante.gouv.fr/NOS/TRE_R13-CommuneOM/FHIR/TRE-R13-CommuneOM&code=75056
+https://smt.esante.gouv.fr/fhir/CodeSystem/$lookup?system=https://mos.esante.gouv.fr/NOS/TRE_R13-CommuneOM/FHIR/TRE-R13-CommuneOM&code=75056
 ```
 
 ```json
@@ -117,7 +117,7 @@ Il est également possible de limiter les propriétés retournées en répétant
 Par exemple, pour récupérer uniquement la propriété `departement` :
 
 ```http
-GET https://smt.esante.gouv.fr/fhir/CodeSystem/$lookup?system=https://mos.esante.gouv.fr/NOS/TRE_R13-CommuneOM/FHIR/TRE-R13-CommuneOM&code=75056&property=departement
+https://smt.esante.gouv.fr/fhir/CodeSystem/$lookup?system=https://mos.esante.gouv.fr/NOS/TRE_R13-CommuneOM/FHIR/TRE-R13-CommuneOM&code=75056&property=departement
 ```
 
 La réponse est retournée au format FHIR `Parameters` et contient les informations du concept ainsi que les propriétés demandées.
