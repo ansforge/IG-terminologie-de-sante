@@ -1,6 +1,6 @@
-# JDV_J101_SecteurActivite_RASS - Terminologies de Santé v1.15.0
+# JDV J101 SecteurActivite RASS - Terminologies de Santé v1.15.0
 
-## ValueSet: JDV_J101_SecteurActivite_RASS 
+## ValueSet: JDV J101 SecteurActivite RASS 
 
  
 Secteurs d'activité des établissements avec la même activité dans le RASS 
@@ -38,7 +38,7 @@ Requête sur le SMT
   "meta" : {
     "versionId" : "17",
     "lastUpdated" : "2026-07-06T19:04:39.173+02:00",
-    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset|4.0.1"]
+    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset"]
   },
   "language" : "fr-FR",
   "extension" : [{
@@ -52,11 +52,12 @@ Requête sur le SMT
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.6.1.169"
   }],
-  "version" : "20260223120000",
+  "version" : "20261221120000",
   "name" : "JDV_J101_SecteurActivite_RASS",
+  "title" : "JDV J101 SecteurActivite RASS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-02-23T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Secteurs d'activité des établissements avec la même activité dans le RASS",
   "jurisdiction" : [{
@@ -335,7 +336,7 @@ Requête sur le SMT
       },
       {
         "code" : "SA67",
-        "display" : "Maisons médicales de garde (MMG)"
+        "display" : "Lieu de soins non programmés"
       },
       {
         "code" : "SA68",

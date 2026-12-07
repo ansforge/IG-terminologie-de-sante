@@ -7,7 +7,7 @@ Type d'activité
 
 This Code system is referenced in the definition of the following value sets:
 
-* [JDV_J03_XdsContentTypeCode_CISIS](ValueSet-JDV-J03-XdsContentTypeCode-CISIS.md)
+* [JDV J03 XdsContentTypeCode CISIS](ValueSet-JDV-J03-XdsContentTypeCode-CISIS.md)
 * [JDV_J138_TypeActivite_RASS](ValueSet-JDV-J138-TypeActivite-RASS.md)
 * [JDV_J59_ContentTypeCode_DMP](ValueSet-JDV-J59-ContentTypeCode-DMP.md)
 

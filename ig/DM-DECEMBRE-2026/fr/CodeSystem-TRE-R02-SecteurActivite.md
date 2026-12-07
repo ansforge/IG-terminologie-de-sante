@@ -1,15 +1,15 @@
-# TRE_R02_SecteurActivite - Terminologies de Santé v1.15.0
+# TRE R02 SecteurActivite - Terminologies de Santé v1.15.0
 
-## CodeSystem: TRE_R02_SecteurActivite 
+## CodeSystem: TRE R02 SecteurActivite 
 
  
 Le secteur d'activité de santé est une donnée RPPS et correspond au type de service fourni par une structure. Il sert principalement à déterminer les propriétés de facturation des professionnels de ces structures vis-à-vis de l'assurance maladie 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV_J02_XdsHealthcareFacilityTypeCode_CISIS](ValueSet-JDV-J02-XdsHealthcareFacilityTypeCode-CISIS.md)
-* [JDV_J03_XdsContentTypeCode_CISIS](ValueSet-JDV-J03-XdsContentTypeCode-CISIS.md)
-* [JDV_J101_SecteurActivite_RASS](ValueSet-JDV-J101-SecteurActivite-RASS.md)
+* [JDV J02 XdsHealthcareFacilityTypeCode CISIS](ValueSet-JDV-J02-XdsHealthcareFacilityTypeCode-CISIS.md)
+* [JDV J03 XdsContentTypeCode CISIS](ValueSet-JDV-J03-XdsContentTypeCode-CISIS.md)
+* [JDV J101 SecteurActivite RASS](ValueSet-JDV-J101-SecteurActivite-RASS.md)
 * [JDV_J126_SecteurActivite_ENREG](ValueSet-JDV-J126-SecteurActivite-ENREG.md)
 * [JDV_J172_SecteurActivite_EPARS](ValueSet-JDV-J172-SecteurActivite-EPARS.md)
 * [JDV_J55_CategorieEG_ROR](ValueSet-JDV-J55-CategorieEG-ROR.md)
@@ -32,7 +32,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   "meta" : {
     "versionId" : "16",
     "lastUpdated" : "2026-07-06T20:12:35.191+02:00",
-    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem|4.0.1"]
+    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
   "language" : "fr-FR",
   "extension" : [{
@@ -46,11 +46,12 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.71.4.2.4"
   }],
-  "version" : "20250523120000",
+  "version" : "20261221120000",
   "name" : "TRE_R02_SecteurActivite",
+  "title" : "TRE R02 SecteurActivite",
   "status" : "active",
   "experimental" : false,
-  "date" : "2025-05-23T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Le secteur d'activité de santé est une donnée RPPS et correspond au type de service fourni par une structure. Il sert principalement à déterminer les propriétés de facturation des professionnels de ces structures vis-à-vis de l'assurance maladie",
   "jurisdiction" : [{
@@ -1559,7 +1560,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   },
   {
     "code" : "SA67",
-    "display" : "Maisons médicales de garde (MMG)",
+    "display" : "Lieu de soins non programmés",
     "designation" : [{
       "language" : "fr-FR",
       "use" : {
@@ -1582,7 +1583,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2024-05-31T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",

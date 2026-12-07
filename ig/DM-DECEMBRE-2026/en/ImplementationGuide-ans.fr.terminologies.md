@@ -14,7 +14,7 @@
   "name" : "Terminologies",
   "title" : "Terminologies  de Santé",
   "status" : "active",
-  "date" : "2026-12-07T11:38:43+00:00",
+  "date" : "2026-12-07T16:31:09+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",
@@ -18861,6 +18861,38 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-JDV-J02-XdsHealthcareFacilityTypeCode-CISIS.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/JDV-J02-XdsHealthcareFacilityTypeCode-CISIS"
+      },
+      "name" : "JDV J02 XdsHealthcareFacilityTypeCode CISIS",
+      "description" : "XDS healthcareFacilityTypeCode CI-SIS",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-JDV-J03-XdsContentTypeCode-CISIS.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/JDV-J03-XdsContentTypeCode-CISIS"
+      },
+      "name" : "JDV J03 XdsContentTypeCode CISIS",
+      "description" : "XDS contentTypeCode CI-SIS",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-JDV-J05-SubjectRole-CISIS.html"
       }],
       "reference" : {
@@ -18868,6 +18900,22 @@
       },
       "name" : "JDV J05 SubjectRole CISIS",
       "description" : "subjectRole CI-SIS",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-JDV-J101-SecteurActivite-RASS.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/JDV-J101-SecteurActivite-RASS"
+      },
+      "name" : "JDV J101 SecteurActivite RASS",
+      "description" : "Secteurs d'activité des établissements avec la même activité dans le RASS",
       "exampleBoolean" : false
     },
     {
@@ -25453,38 +25501,6 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-JDV-J02-XdsHealthcareFacilityTypeCode-CISIS.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/JDV-J02-XdsHealthcareFacilityTypeCode-CISIS"
-      },
-      "name" : "JDV_J02_XdsHealthcareFacilityTypeCode_CISIS",
-      "description" : "XDS healthcareFacilityTypeCode CI-SIS",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-JDV-J03-XdsContentTypeCode-CISIS.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/JDV-J03-XdsContentTypeCode-CISIS"
-      },
-      "name" : "JDV_J03_XdsContentTypeCode_CISIS",
-      "description" : "XDS contentTypeCode CI-SIS",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-JDV-J04-XdsPracticeSettingCode-CISIS.html"
       }],
       "reference" : {
@@ -25556,22 +25572,6 @@
       },
       "name" : "JDV_J100_FinessStatutJuridique_RASS",
       "description" : "Statut juridique FINESS dans le RASS",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-JDV-J101-SecteurActivite-RASS.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/JDV-J101-SecteurActivite-RASS"
-      },
-      "name" : "JDV_J101_SecteurActivite_RASS",
-      "description" : "Secteurs d'activité des établissements avec la même activité dans le RASS",
       "exampleBoolean" : false
     },
     {
@@ -30343,6 +30343,22 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-TRE-R02-SecteurActivite.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/TRE-R02-SecteurActivite"
+      },
+      "name" : "TRE R02 SecteurActivite",
+      "description" : "Le secteur d'activité de santé est une donnée RPPS et correspond au type de service fourni par une structure. Il sert principalement à déterminer les propriétés de facturation des professionnels de ces structures vis-à-vis de l'assurance maladie",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "CodeSystem-tre-r347-activite-sanitaire-diverse-regulee.html"
       }],
       "reference" : {
@@ -31934,22 +31950,6 @@
       },
       "name" : "TRE_R01_EnsembleSavoirFaire_CISIS",
       "description" : "Ensemble Savoir-faire CI-SIS (TRE provisoire)",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-TRE-R02-SecteurActivite.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/TRE-R02-SecteurActivite"
-      },
-      "name" : "TRE_R02_SecteurActivite",
-      "description" : "Le secteur d'activité de santé est une donnée RPPS et correspond au type de service fourni par une structure. Il sert principalement à déterminer les propriétés de facturation des professionnels de ces structures vis-à-vis de l'assurance maladie",
       "exampleBoolean" : false
     },
     {

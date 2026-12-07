@@ -1,6 +1,6 @@
-# JDV_J02_XdsHealthcareFacilityTypeCode_CISIS - Terminologies de Santé v1.15.0
+# JDV J02 XdsHealthcareFacilityTypeCode CISIS - Terminologies de Santé v1.15.0
 
-## ValueSet: JDV_J02_XdsHealthcareFacilityTypeCode_CISIS 
+## ValueSet: JDV J02 XdsHealthcareFacilityTypeCode CISIS 
 
  
 XDS healthcareFacilityTypeCode CI-SIS 
@@ -38,7 +38,7 @@ Requête sur le SMT
   "meta" : {
     "versionId" : "17",
     "lastUpdated" : "2026-07-06T19:04:31.809+02:00",
-    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset|4.0.1"]
+    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset"]
   },
   "language" : "fr-FR",
   "extension" : [{
@@ -52,11 +52,12 @@ Requête sur le SMT
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.1.5.466"
   }],
-  "version" : "20260223120000",
+  "version" : "20261221120000",
   "name" : "JDV_J02_XdsHealthcareFacilityTypeCode_CISIS",
+  "title" : "JDV J02 XdsHealthcareFacilityTypeCode CISIS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-02-23T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "XDS healthcareFacilityTypeCode CI-SIS",
   "jurisdiction" : [{
@@ -338,7 +339,7 @@ Requête sur le SMT
       },
       {
         "code" : "SA67",
-        "display" : "Maisons médicales de garde (MMG)"
+        "display" : "Lieu de soins non programmés"
       },
       {
         "code" : "SA68",

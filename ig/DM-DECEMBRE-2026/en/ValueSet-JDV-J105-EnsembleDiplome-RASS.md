@@ -38,7 +38,7 @@ Requête sur le SMT
   "meta" : {
     "versionId" : "24",
     "lastUpdated" : "2026-11-02T10:32:52.155+01:00",
-    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset|4.0.1"]
+    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset"]
   },
   "language" : "fr-FR",
   "extension" : [{
