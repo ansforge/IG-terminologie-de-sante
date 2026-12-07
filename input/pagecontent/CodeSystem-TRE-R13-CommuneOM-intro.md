@@ -9,7 +9,7 @@ La terminologie reste néanmoins accessible et consultable depuis le **Serveur M
 
 La requête suivante permet de récupérer la ressource complète :
 
-```http
+```
 https://smt.esante.gouv.fr/fhir/CodeSystem/TRE-R13-CommuneOM
 ```
 
@@ -27,7 +27,7 @@ Il faut passer en paramètres :
 
 Vous trouverez ci-dessous un exemple qui retourne les informations associées au code `75056` (Paris) :
 
-```http
+```
 https://smt.esante.gouv.fr/fhir/CodeSystem/$lookup?system=https://mos.esante.gouv.fr/NOS/TRE_R13-CommuneOM/FHIR/TRE-R13-CommuneOM&code=75056
 ```
 
@@ -116,7 +116,7 @@ Il est également possible de limiter les propriétés retournées en répétant
 
 Par exemple, pour récupérer uniquement la propriété `departement` :
 
-```http
+```
 https://smt.esante.gouv.fr/fhir/CodeSystem/$lookup?system=https://mos.esante.gouv.fr/NOS/TRE_R13-CommuneOM/FHIR/TRE-R13-CommuneOM&code=75056&property=departement
 ```
 
