@@ -161,6 +161,5 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./igSource/output
           destination_dir: ig/${{ steps.branch-name.outputs.current_branch }}
-          force_orphan: true
           exclude_assets: '**.zip,**.tgz,**.pack,**expansions.json,**expansions.xml,package.db,qa*.html,qa.xml,qa.txt,qa.compare.txt,qa-eslintcompact.txt,**.xml.html,**.ttl.html'
           commit_message: ' ${{ github.event.head_commit.message }}'
