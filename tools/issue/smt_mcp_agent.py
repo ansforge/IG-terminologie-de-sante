@@ -162,23 +162,33 @@ def _norm(s: str | None) -> str:
     return re.sub(r"\s+", " ", "".join(c for c in s if unicodedata.category(c) != "Mn")).strip()
 
 
+def _mcp_attr(obj, camel: str, snake: str, defaut=None):
+    """Attribut d'un objet MCP, compatible mcp 1.x (camelCase, ex. inputSchema) et 2.x (snake_case, ex. input_schema)."""
+    for nom in (snake, camel):
+        val = getattr(obj, nom, None)
+        if val is not None:
+            return val
+    return defaut
+
+
 def _to_openai_tool(tool) -> dict:
     return {
         "type": "function",
         "function": {
             "name": tool.name,
             "description": tool.description or "",
-            "parameters": tool.inputSchema or {"type": "object", "properties": {}},
+            "parameters": _mcp_attr(tool, "inputSchema", "input_schema") or {"type": "object", "properties": {}},
         },
     }
 
 
 def _tool_result_text(result) -> str:
-    if getattr(result, "structuredContent", None):
-        text = json.dumps(result.structuredContent, ensure_ascii=False)
+    structured = _mcp_attr(result, "structuredContent", "structured_content")
+    if structured:
+        text = json.dumps(structured, ensure_ascii=False)
     else:
         text = "\n".join(getattr(c, "text", "") for c in result.content)
-    if result.isError:
+    if _mcp_attr(result, "isError", "is_error", False):
         text = f"ERREUR : {text}"
     if len(text) > MAX_TOOL_RESULT_CHARS:
         text = text[:MAX_TOOL_RESULT_CHARS] + "… [tronqué]"
@@ -473,7 +483,7 @@ async def _call_tool(session, transcript: list, step, name: str, args) -> tuple[
                 text = text[:MAX_TOOL_RESULT_CHARS] + "… [tronqué]"
         else:
             result = await session.call_tool(name, args)
-            structured = result.structuredContent or {}
+            structured = _mcp_attr(result, "structuredContent", "structured_content") or {}
             text = _tool_result_text(result)
     except Exception as e:
         text = f"ERREUR : {type(e).__name__}: {e}"
@@ -521,7 +531,8 @@ async def _find_duplicates(session, transcript: list, req: dict, tre_url: str) -
 
 
 # Mots trop génériques pour une recherche isolée dans le JDV biologie
-_GENERIC_WORDS = {"dosage", "mesure", "taux", "resultat", "examen", "analyse", "recherche", "bilan"}
+# « observation » : composant générique LOINC (« Observation [Aspect] Sérum… »), pas un nom d'analyse
+_GENERIC_WORDS = {"dosage", "mesure", "taux", "resultat", "examen", "analyse", "recherche", "bilan", "observation"}
 
 
 def _jdv_queries(label: str) -> list[str]:
@@ -671,8 +682,8 @@ def _systemes_possibles(code: str) -> list[tuple[str, str]]:
 
 def _racines(text: str) -> set[str]:
     """Racines (5 premières lettres) des mots significatifs : « grippale » et « grippe » → « gripp »."""
-    return {w[:5] for w in re.findall(r"[a-z0-9]+", _norm(text))
-            if len(w) >= 4 and w not in _GENERIC_WORDS and w not in albert._STOP_WORDS}
+    # Seuls les mots vides sont écartés (pas les mots génériques de la biologie : « observation » doit compter)
+    return {w[:5] for w in re.findall(r"[a-z0-9]+", _norm(text)) if len(w) >= 4 and w not in albert._STOP_WORDS}
 
 
 def _snomed_nature(info: dict) -> tuple[str | None, str]:
@@ -732,8 +743,10 @@ def _analyse_code(info: dict, label: str, role: str = "Le code proposé") -> lis
         textes = [disp or ""] + [d.get("value", "") for d in info.get("designations", [])]
         attendu = _racines(label)
         if attendu and not attendu & set().union(*(_racines(t) for t in textes)):
-            alerts.append(f"{role} {code} ({nom}) a pour libellé « {disp} », sans rapport avec « {label} » : "
-                          f"vérifier le code.")
+            # Non bloquant : un synonyme (« bilan de médication » pour « réévaluation prescription ») n'a pas
+            # de mot commun avec la demande, comme une erreur de code (« perte de poids » pour « sous-dose »)
+            alerts.append(f"À vérifier : {role.lower()} {code} ({nom}) a pour libellé « {disp} », sans mot commun "
+                          f"avec « {label} » (synonyme ou erreur de code ?).")
     return alerts
 
 
@@ -1099,28 +1112,37 @@ async def _run(code_requests: list[dict], tre_urls: dict[str, str], model: str, 
     }
 
 
+def _alertes_controle(r: dict, bloquantes: bool) -> list[str]:
+    """Alertes du contrôle du code proposé : bloquantes (inexistant, inactif, morphologie…) ou « À vérifier »."""
+    return [a for a in (r.get("controle_code") or {}).get("alertes", []) if a.startswith("À vérifier") != bloquantes]
+
+
 def _code_valide(r: dict) -> dict | None:
-    """Code proposé par le demandeur trouvé et sans aucune alerte de contrôle (point 1)."""
+    """Code proposé par le demandeur trouvé et sans alerte bloquante (point 1) ; une alerte « À vérifier » est permise."""
     ctl = r.get("controle_code") or {}
-    return ctl["resultats"][0] if ctl.get("resultats") and not ctl.get("alertes") else None
+    return ctl["resultats"][0] if ctl.get("resultats") and not _alertes_controle(r, bloquantes=True) else None
 
 
 def _ajouter_code_demande_valide(r: dict) -> None:
-    """Le code proposé, s'il passe tous les contrôles, figure toujours en tête des équivalents."""
+    """Le code proposé, s'il passe les contrôles, figure toujours en tête des équivalents."""
     ok = _code_valide(r)
     if ok and ok["code"] not in {str(e.get("code")) for e in r["equivalents"]}:
+        statut = "code proposé (à vérifier)" if _alertes_controle(r, bloquantes=False) else "code proposé (contrôlé)"
         r["equivalents"].insert(0, {"terminologie": ok["terminologie"], "code": ok["code"], "display": ok["display"],
-                                    "correspondance": "code proposé (contrôlé)", "verifie": True,
+                                    "correspondance": statut, "verifie": True,
                                     "nature_snomed": ok.get("nature"), "ajoute_par": "python"})
 
 
 def _action_generale(r: dict) -> str:
     """Action pour un libellé hors biologie / vaccination / catégorie HL7, déduite des contrôles (et non d'Albert)."""
     ok = _code_valide(r)
+    if ok and _alertes_controle(r, bloquantes=False):
+        return (f"Le code proposé {ok['code']} « {ok['display']} » ({ok['terminologie']}) existe, mais son libellé "
+                f"ne reprend pas les mots de la demande : vérifier qu'il correspond bien (synonyme ?).")
     if ok:
         return (f"Le code proposé {ok['code']} « {ok['display']} » ({ok['terminologie']}) est valide et "
                 f"correspond au libellé.")
-    prefixe = "Le code proposé pose problème (voir Anomalies). " if (r.get("controle_code") or {}).get("alertes") else ""
+    prefixe = "Le code proposé pose problème (voir Anomalies). " if _alertes_controle(r, bloquantes=True) else ""
     bons = [e for e in r["equivalents"] if e.get("verifie") and e.get("correspondance") in ("exacte", "proche")
             and e.get("nature_snomed") != "morphologic abnormality"]
     if bons:
