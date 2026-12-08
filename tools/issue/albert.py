@@ -856,7 +856,11 @@ def analyze_with_tool_calling(issue: dict, model: str = ALBERT_MODEL, collection
             mcp_section = format_mcp_section(mcp_result)
             print(f"   {len(mcp_result['transcript'])} appel(s) d'outils MCP")
         except Exception as e:
-            print(f"   ⚠️  Recherche MCP en échec : {type(e).__name__}: {e}")
+            # Une ExceptionGroup (asyncio / MCP) masque la vraie cause : on affiche l'erreur la plus profonde
+            cause = e
+            while getattr(cause, "exceptions", None):
+                cause = cause.exceptions[0]
+            print(f"   ⚠️  Recherche MCP en échec : {type(cause).__name__}: {cause}")
 
     # ── Étape 3 : analyse par Albert (nouveau contexte propre) ──
     print("🤖 Étape 3 — Albert génère l'analyse...")
@@ -1048,16 +1052,24 @@ def save_analysis_to_repo(repo: str, issue: dict, content: str) -> None:
 def _append_analysis_link_to_issue(repo: str, issue: dict, analysis_url: str, headers: dict) -> None:
     link_block = f"\n\n---\n📋 [Pré-analyse interne]({analysis_url})"
     current_body = issue.get("body") or ""
-    if "Pré-analyse interne" in current_body:
-        return
+    lien = re.compile(r"\[Pré-analyse interne\]\([^)]*\)")
+    if lien.search(current_body):
+        # Lien déjà présent : on le met à jour (le nom du fichier change si l'issue a été renommée)
+        new_body = lien.sub(lambda _: f"[Pré-analyse interne]({analysis_url})", current_body, count=1)
+        if new_body == current_body:
+            return
+        action = "mis à jour"
+    else:
+        new_body = current_body + link_block
+        action = "ajouté"
     r = httpx.patch(
         f"{GITHUB_API}/repos/{repo}/issues/{issue['number']}",
         headers=headers,
-        json={"body": current_body + link_block},
+        json={"body": new_body},
         timeout=15,
     )
     r.raise_for_status()
-    print(f"🔗 Lien ajouté dans le body de l'issue #{issue['number']}")
+    print(f"🔗 Lien {action} dans le body de l'issue #{issue['number']}")
 
 
 # ──────────────────────────────────────────────
