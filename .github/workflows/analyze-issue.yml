@@ -28,16 +28,22 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Install uv (lance le serveur MCP SMT via uvx)   # ←
+        uses: astral-sh/setup-uv@v6                          # ←
+
       - name: Install dependencies
-        run: pip install httpx
+        run: pip install -r tools/issue/requirements.txt      # ←
 
       - name: Pré-analyse de l'issue
         env:
           ALBERT_API_KEY: ${{ secrets.ALBERT_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          JDV_BIOLOGIE_XLSX: ${{ github.workspace }}/tools/issue/data/ANS_JDV_CircuitBio.xlsx   # ←
+          PYTHONIOENCODING: utf-8                                                                # ←
         run: |
-          python tools/issue/analyze_issue.py \
+          python tools/issue/albert.py \
             --repo "${{ github.repository }}" \
             --issue-number "${{ github.event_name == 'workflow_dispatch' && github.event.inputs.issue_number || github.event.issue.number }}" \
-            --model "mistralai/Mistral-Small-3.2-24B-Instruct-2506" \
-            --collection-id 156723
+            --model "gemma-4-31b-it" \
+            --collection-id 156723 \
+            --smt-via-mcp
