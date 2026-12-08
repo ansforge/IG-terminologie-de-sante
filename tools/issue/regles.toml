@@ -1,0 +1,99 @@
+# Règles métier de la pré-analyse terminologique (albert.py / smt_mcp_agent.py)
+# Modifier ce fichier suffit : aucune modification du code Python n'est nécessaire.
+# Si une clé est absente ou si le fichier est invalide, la valeur par défaut du code s'applique.
+# Les prompts envoyés à Albert sont dans prompts/ (extraction.md, recherche.md, analyse.md).
+
+[albert]
+# Modèle Albert (la variable d'environnement ALBERT_MODEL reste prioritaire)
+modele = "gemma-4-31b-it"
+# Nombre maximal d'allers-retours Albert ↔ outils pendant la recherche code/libellé (étape 2d)
+max_allers_retours = 12
+
+[biologie]
+# Mots ignorés dans un libellé (« Dosage albumine » → « albumine »)
+mots_generiques = [
+    "analyse", "bilan", "dosage", "examen", "mesure", "recherche",
+    "resultat", "taux",
+]
+
+[vaccination]
+# Libellé contenant la clé (forme normalisée, sans accents) → [terme NUVA, terme SNOMED CT français]
+# Ajouter une ligne pour couvrir une nouvelle maladie.
+[vaccination.maladies]
+"grippal" = ["grippe", "grippe"]
+"grippe" = ["grippe", "grippe"]
+"pneumococ" = ["pneumocoque", "pneumocoque"]
+"pneumocoque" = ["pneumocoque", "pneumocoque"]
+"covid" = ["covid", "SARS-CoV-2"]
+"sars" = ["covid", "SARS-CoV-2"]
+"coronavirus" = ["covid", "SARS-CoV-2"]
+"tetan" = ["tétanos", "tétanos"]
+"diphter" = ["diphtérie", "diphtérie"]
+"poliomyel" = ["poliomyélite", "poliomyélite"]
+"coqueluch" = ["coqueluche", "coqueluche"]
+"meningococ" = ["méningocoque", "méningocoque"]
+"haemophilus" = ["haemophilus", "Haemophilus"]
+"hepatite a" = ["hépatite A", "hépatite A"]
+"hepatite b" = ["hépatite B", "hépatite B"]
+"rougeol" = ["rougeole", "rougeole"]
+"oreillon" = ["oreillons", "oreillons"]
+"rubeol" = ["rubéole", "rubéole"]
+"varicel" = ["varicelle", "varicelle"]
+"zona" = ["zona", "zona"]
+"papillomavirus" = ["papillomavirus", "papillomavirus"]
+"hpv" = ["papillomavirus", "papillomavirus"]
+"rabique" = ["rage", "rage"]
+"rage" = ["rage", "rage"]
+"amaril" = ["fièvre jaune", "fièvre jaune"]
+"fievre jaune" = ["fièvre jaune", "fièvre jaune"]
+"typhoid" = ["typhoïde", "typhoïde"]
+"tubercul" = ["tuberculose", "tuberculose"]
+"bcg" = ["tuberculose", "BCG"]
+"rotavirus" = ["rotavirus", "rotavirus"]
+"encephalite" = ["encéphalite", "encéphalite"]
+"vrs" = ["VRS", "virus respiratoire syncytial"]
+"syncytial" = ["VRS", "virus respiratoire syncytial"]
+"mpox" = ["mpox", "mpox"]
+"variole" = ["variole", "variole"]
+
+[vaccination.regles]
+# Nature par défaut : ACTE de vaccination (CCAM puis SNOMED CT).
+# La notion est le VACCIN (NUVA) seulement si l'un de ces indices (expressions régulières sur le texte
+# normalisé, sans accents) apparaît dans la demande.
+indices_produit = [
+  { motif = "\\bnom (commercial )?du vaccin\\b", libelle = "nom du vaccin" },
+  { motif = "\\bspecialite\\b", libelle = "spécialité" },
+  { motif = "\\bnom du produit\\b", libelle = "nom du produit" },
+  { motif = "\\bnumero de lot\\b|\\blots?\\b", libelle = "lot" },
+  { motif = "\\bmarques?\\b", libelle = "marque" },
+  { motif = "\\bvalences?\\b", libelle = "valence" },
+  { motif = "\\bnuva\\b", libelle = "NUVA" },
+  { motif = "\\bcode cip\\b|\\bcip\\b|\\bucd\\b", libelle = "code CIP/UCD" },
+]
+# Concepts SNOMED CT « vaccination … » écartés (ils ne désignent pas l'acte lui-même)
+snomed_exclus = [
+    "refus", "contrindiqu", "contre-indiqu", "non indiqu", "non-indiqu", "necessit",
+    "suite a", "partiel", "partial", "premiere", "seconde", "deuxieme",
+    "faite", "administree", "differe", "retard",
+]
+
+[categories_hl7]
+# Libellé contenant la clé → code du CodeSystem HL7 observation-category
+"signe vital" = "vital-signs"
+"signes vitaux" = "vital-signs"
+"laboratoire" = "laboratory"
+"biologie" = "laboratory"
+"imagerie" = "imaging"
+"examen clinique" = "exam"
+"questionnaire" = "survey"
+"histoire sociale" = "social-history"
+"therapie" = "therapy"
+"activite" = "activity"
+"procedure" = "procedure"
+
+[reutilisation]
+# Mots trop généraux pour chercher un JDV CI-SIS existant (ils ramènent des JDV sans rapport)
+mots_exclus = [
+    "autre", "autres", "categorie", "evaluation", "evaluations", "evenement",
+    "evenements", "suivi",
+]
