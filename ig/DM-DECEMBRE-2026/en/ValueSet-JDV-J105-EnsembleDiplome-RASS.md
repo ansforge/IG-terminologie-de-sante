@@ -3272,6 +3272,14 @@ Requête sur le SMT
       {
         "code" : "FST27",
         "display" : "FST Innovation et recherche en sciences biologiques et pharmaceutiques"
+      },
+      {
+        "code" : "FST28",
+        "display" : "FST Infectiologie pédiatrique"
+      },
+      {
+        "code" : "FST29",
+        "display" : "FST Phoniatrie"
       }]
     }]
   }

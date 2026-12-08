@@ -7,7 +7,7 @@ Nomenclature des types de groupement Concernant les groupement de structure on a
 
 This Code system is referenced in the definition of the following value sets:
 
-* [Jdv J306 Type Groupe Gcc Finess](ValueSet-jdv-j306-type-groupe-gcc-finess.md)
+* This CodeSystem is not used here; it may be used elsewhere (e.g. specifications and/or implementations that use this content)
 
 -------
 
@@ -33,7 +33,7 @@ This Code system is referenced in the definition of the following value sets:
       "start" : "1900-01-01T00:00:00+01:00"
     }
   }],
-  "url" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r371-type-groupe-gcc",
+  "url" : "http://hl7.org/fhir/us/example/CodeSystem/tre-r371-type-groupe-gcc",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.6.1.287"

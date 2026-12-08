@@ -2,9 +2,6 @@
 
 ## CodeSystem: Tre R392 Type Act Smsse Regulee 
 
- 
-Type activité SMSSE régulée 
-
 ### Récupération de l'ensemble des types d'activités avec leurs propriétés
 
 La terminologie permet d'accéder aux types d'activité ainsi que leurs propriétés.
@@ -115,14 +112,13 @@ This Code system is referenced in the definition of the following value sets:
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.6.1.374"
   }],
-  "version" : "20261102120000",
+  "version" : "20261221120000",
   "name" : "TreR392TypeActSmsseRegulee",
   "title" : "Tre R392 Type Act Smsse Regulee",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-02T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
-  "description" : "Type activité SMSSE régulée",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -132,7 +128,7 @@ This Code system is referenced in the definition of the following value sets:
   }],
   "caseSensitive" : false,
   "valueSet" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r392-type-act-smsse-regulee?vs",
-  "content" : "complete",
+  "content" : "not-present",
   "count" : 5048,
   "property" : [{
     "code" : "dateValid",
@@ -240433,6 +240429,50 @@ This Code system is referenced in the definition of the following value sets:
       "valueCoding" : {
         "system" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r403-public-activite-smsse-regulee",
         "code" : "835"
+      }
+    }]
+  },
+  {
+    "code" : "81065",
+    "display" : "ASOCR/912/54/800",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    },
+    {
+      "code" : "natureActivite",
+      "valueCoding" : {
+        "system" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r374-nature-activite-smsse-regulee",
+        "code" : "ASOCR"
+      }
+    },
+    {
+      "code" : "activiteSocialeRegulee",
+      "valueCoding" : {
+        "system" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r401-activite-sociale-regulee",
+        "code" : "912"
+      }
+    },
+    {
+      "code" : "modeFonctionnement",
+      "valueCoding" : {
+        "system" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r404-mode-fonctionnement-activite-smsse-regulee",
+        "code" : "54"
+      }
+    },
+    {
+      "code" : "public",
+      "valueCoding" : {
+        "system" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r403-public-activite-smsse-regulee",
+        "code" : "800"
       }
     }]
   }]

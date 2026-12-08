@@ -1,6 +1,6 @@
-# TRE_R348_FormationSpecialiseeTransversale - Terminologies de Santé v1.15.0
+# TRE R348 FormationSpecialiseeTransversale - Terminologies de Santé v1.15.0
 
-## CodeSystem: TRE_R348_FormationSpecialiseeTransversale 
+## CodeSystem: TRE R348 FormationSpecialiseeTransversale 
 
  
 Formation Spécialisée Transversale (FST) 
@@ -24,7 +24,7 @@ This Code system is referenced in the definition of the following value sets:
   "meta" : {
     "versionId" : "8",
     "lastUpdated" : "2026-07-06T20:13:48.298+02:00",
-    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem|4.0.1"]
+    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -37,11 +37,12 @@ This Code system is referenced in the definition of the following value sets:
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.6.1.251"
   }],
-  "version" : "20251222120000",
+  "version" : "20261221120000",
   "name" : "TRE_R348_FormationSpecialiseeTransversale",
+  "title" : "TRE R348 FormationSpecialiseeTransversale",
   "status" : "active",
   "experimental" : false,
-  "date" : "2025-12-22T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Formation Spécialisée Transversale (FST)",
   "jurisdiction" : [{
@@ -53,7 +54,7 @@ This Code system is referenced in the definition of the following value sets:
   }],
   "caseSensitive" : false,
   "content" : "complete",
-  "count" : 27,
+  "count" : 29,
   "property" : [{
     "code" : "dateValid",
     "uri" : "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid",
@@ -676,6 +677,38 @@ This Code system is referenced in the definition of the following value sets:
     {
       "code" : "dateMaj",
       "valueDateTime" : "2025-12-22T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "FST28",
+    "display" : "FST Infectiologie pédiatrique",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "FST29",
+    "display" : "FST Phoniatrie",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",

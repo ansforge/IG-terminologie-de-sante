@@ -335,14 +335,14 @@ Les systèmes d'identification définis ici sont destinés à la commodité des 
 | TimingEvent | http://terminology.hl7.org/CodeSystem/v3-TimingEvent | 2.16.840.1.113883.5.139 |
 | TimingEventSupplementFr | https://smt.esante.gouv.fr/fhir/CodeSystem/timingEvent-supplement-fr |  |
 | TreR347ActiviteSanitaireDiverseRegulee | https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r347-activite-sanitaire-diverse-regulee | 1.2.250.1.213.1.6.1.248 |
-| TreR360TypeRoleEntiteGroupe | https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r360-type-role-entite-groupe | 1.2.250.1.213.1.6.1.254 |
+| TreR360TypeRoleEntiteGroupe | http://hl7.org/fhir/us/example/CodeSystem/tre-r360-type-role-entite-groupe | 1.2.250.1.213.1.6.1.254 |
 | TreR361FonctionPublique | https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r361-fonction-publique | 1.2.250.1.213.1.6.1.255 |
 | TreR362TypeBudget | https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r362-type-budget | 1.2.250.1.213.1.6.1.256 |
 | TreR364TypeDocumentAdministratif | https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r364-type-document-administratif | 1.2.250.1.213.1.6.1.258 |
 | TreR365EtatObjet | https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r365-etat-objet | 1.2.250.1.213.1.6.1.259 |
 | TreR366TypeObjet | https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r366-type-objet | 1.2.250.1.213.1.6.1.260 |
 | TreR370RoleRelationEge | https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r370-role-relation-ege | 1.2.250.1.213.1.6.1.286 |
-| TreR371TypeGroupeGcc | https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r371-type-groupe-gcc | 1.2.250.1.213.1.6.1.287 |
+| TreR371TypeGroupeGcc | http://hl7.org/fhir/us/example/CodeSystem/tre-r371-type-groupe-gcc | 1.2.250.1.213.1.6.1.287 |
 | TreR372TypeGroupeGco | https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r372-type-groupe-gco | 1.2.250.1.213.1.6.1.288 |
 | TreR373TypePersonneMorale | https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r373-type-personne-morale | 1.2.250.1.213.1.6.1.253 |
 | TreR374NatureActiviteSmsseRegulee | https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r374-nature-activite-smsse-regulee | 1.2.250.1.213.1.6.1.289 |
@@ -357,7 +357,7 @@ Les systèmes d'identification définis ici sont destinés à la commodité des 
 | TreR384PratiqueTherapeutiqueSpecifiqueActDeSoinAmm | https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r384-pratique-therapeutique-specifique-act-de-soin-amm | 1.2.250.1.213.1.6.1.299 |
 | TreR385DeclarationActDeSoinAmm | https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r385-declaration-act-de-soin-amm | 1.2.250.1.213.1.6.1.300 |
 | TreR386MacroEtatObjetAdministratif | https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r386-macro-etat-objet-administratif | 1.2.250.1.213.1.6.1.301 |
-| TreR387TypeGroupement | https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r387-type-groupement | 1.2.250.1.213.1.6.1.302 |
+| TreR387TypeGroupement | http://hl7.org/fhir/us/example/CodeSystem/tre-r387-type-groupement | 1.2.250.1.213.1.6.1.302 |
 | TreR388TypeLogement | https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r388-type-logement | 1.2.250.1.213.1.6.1.303 |
 | TreR389StatutBilanProjetPersonnalise | https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r389-statut-bilan-projet-personnalise | 1.2.250.1.213.3.3.257 |
 | TreR390TypeProjetPersonnalise | https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r390-type-projet-personnalise | 1.2.250.1.213.3.3.258 |

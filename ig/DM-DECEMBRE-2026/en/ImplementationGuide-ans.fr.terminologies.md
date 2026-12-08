@@ -14,7 +14,7 @@
   "name" : "Terminologies",
   "title" : "Terminologies  de Santé",
   "status" : "active",
-  "date" : "2026-12-07T16:31:09+00:00",
+  "date" : "2026-12-08T14:42:39+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",
@@ -30375,6 +30375,22 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-TRE-R348-FormationSpecialiseeTransversale.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/TRE-R348-FormationSpecialiseeTransversale"
+      },
+      "name" : "TRE R348 FormationSpecialiseeTransversale",
+      "description" : "Formation Spécialisée Transversale (FST)",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "CodeSystem-tre-r360-type-role-entite-groupe.html"
       }],
       "reference" : {
@@ -30797,7 +30813,6 @@
         "reference" : "CodeSystem/tre-r392-type-act-smsse-regulee"
       },
       "name" : "Tre R392 Type Act Smsse Regulee",
-      "description" : "Type activité SMSSE régulée",
       "exampleBoolean" : false
     },
     {
@@ -34381,22 +34396,6 @@
       },
       "name" : "TRE_R345_TypeIdentifiantAutre",
       "description" : "Autre Type d'identifiant",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-TRE-R348-FormationSpecialiseeTransversale.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/TRE-R348-FormationSpecialiseeTransversale"
-      },
-      "name" : "TRE_R348_FormationSpecialiseeTransversale",
-      "description" : "Formation Spécialisée Transversale (FST)",
       "exampleBoolean" : false
     },
     {

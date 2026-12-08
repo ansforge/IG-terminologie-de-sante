@@ -7,7 +7,7 @@ Nomenclature des types de groupement utilisables dans FINESS. Groupement de coop
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [Jdv J305 Type Groupement Finess](ValueSet-jdv-j305-type-groupement-finess.md)
+* Cette terminologie de référence (CodeSystem) n'est pas utilisée ici; elle peut être utilisée ailleurs (par exemple spécifications et/ou implémentations qui utilisent ce contenu)
 
 -------
 
@@ -33,7 +33,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
       "start" : "1900-01-01T00:00:00+01:00"
     }
   }],
-  "url" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r387-type-groupement",
+  "url" : "http://hl7.org/fhir/us/example/CodeSystem/tre-r387-type-groupement",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.6.1.302"
@@ -135,14 +135,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     {
       "code" : "hasTypeRoleMember",
       "valueCoding" : {
-        "system" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r360-type-role-entite-groupe",
+        "system" : "http://hl7.org/fhir/us/example/CodeSystem/tre-r360-type-role-entite-groupe",
         "code" : "M"
       }
     },
     {
       "code" : "hasTypeRoleMember",
       "valueCoding" : {
-        "system" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r360-type-role-entite-groupe",
+        "system" : "http://hl7.org/fhir/us/example/CodeSystem/tre-r360-type-role-entite-groupe",
         "code" : "S"
       }
     }]
@@ -178,7 +178,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     {
       "code" : "hasTypeRoleMember",
       "valueCoding" : {
-        "system" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r360-type-role-entite-groupe",
+        "system" : "http://hl7.org/fhir/us/example/CodeSystem/tre-r360-type-role-entite-groupe",
         "code" : "M"
       }
     }]
