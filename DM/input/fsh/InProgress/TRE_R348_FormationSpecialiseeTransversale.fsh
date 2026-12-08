@@ -1,5 +1,6 @@
 CodeSystem: TRE_R348_FormationSpecialiseeTransversale
 Id: TRE-R348-FormationSpecialiseeTransversale
+Title: "TRE R348 FormationSpecialiseeTransversale"
 Description: "Formation Spécialisée Transversale (FST)"
 * ^meta.versionId = "8"
 * ^meta.lastUpdated = "2026-07-06T20:13:48.298+02:00"
@@ -9,15 +10,14 @@ Description: "Formation Spécialisée Transversale (FST)"
 * ^url = "https://mos.esante.gouv.fr/NOS/TRE_R348-FormationSpecialiseeTransversale/FHIR/TRE-R348-FormationSpecialiseeTransversale"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.1.6.1.251"
-* ^version = "20251222120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2025-12-22T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FRA
 * ^caseSensitive = false
 * ^content = #complete
-* ^count = 27
 * ^property[0].code = #dateValid
 * ^property[=].uri = "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid"
 * ^property[=].description = "Date de validité d'un code concept"
@@ -309,3 +309,17 @@ Description: "Formation Spécialisée Transversale (FST)"
 * #FST27 ^property[=].valueDateTime = "2025-12-22T12:00:00+01:00"
 * #FST27 ^property[+].code = #status
 * #FST27 ^property[=].valueCode = #active
+* #FST28 "FST Infectiologie pédiatrique"
+* #FST28 ^property[0].code = #dateValid
+* #FST28 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #FST28 ^property[+].code = #dateMaj
+* #FST28 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #FST28 ^property[+].code = #status
+* #FST28 ^property[=].valueCode = #active
+* #FST29 "FST Phoniatrie"
+* #FST29 ^property[0].code = #dateValid
+* #FST29 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #FST29 ^property[+].code = #dateMaj
+* #FST29 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #FST29 ^property[+].code = #status
+* #FST29 ^property[=].valueCode = #active
