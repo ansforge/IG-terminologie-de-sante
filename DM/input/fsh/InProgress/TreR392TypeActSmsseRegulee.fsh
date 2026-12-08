@@ -23,13 +23,13 @@ Title: "Tre R392 Type Act Smsse Regulee"
 * ^meta.versionId = "7"
 * ^meta.lastUpdated = "2026-11-02T10:29:22.201+01:00"
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
-* ^meta.tag = $v3-ObservationValue#SUBSETTED "Resource encoded in summary mode"
+* ^url = "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r392-type-act-smsse-regulee"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.1.6.1.374"
-* ^version = "20261102120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-11-02T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^caseSensitive = false
 * ^valueSet = "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r392-type-act-smsse-regulee?vs"
@@ -84271,3 +84271,18 @@ Title: "Tre R392 Type Act Smsse Regulee"
 * #81064 ^property[=].valueCoding = $tre-r404-mode-fonctionnement-activite-smsse-regulee#21
 * #81064 ^property[+].code = #public
 * #81064 ^property[=].valueCoding = $tre-r403-public-activite-smsse-regulee#835
+* #81065 "ASOCR/912/54/800"
+* #81065 ^property[0].code = #dateValid
+* #81065 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #81065 ^property[+].code = #dateMaj
+* #81065 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #81065 ^property[+].code = #status
+* #81065 ^property[=].valueCode = #active
+* #81065 ^property[+].code = #natureActivite
+* #81065 ^property[=].valueCoding = $tre-r374-nature-activite-smsse-regulee#ASOCR
+* #81065 ^property[+].code = #activiteSocialeRegulee
+* #81065 ^property[=].valueCoding = $tre-r401-activite-sociale-regulee#912
+* #81065 ^property[+].code = #modeFonctionnement
+* #81065 ^property[=].valueCoding = $tre-r404-mode-fonctionnement-activite-smsse-regulee#54
+* #81065 ^property[+].code = #public
+* #81065 ^property[=].valueCoding = $tre-r403-public-activite-smsse-regulee#800
