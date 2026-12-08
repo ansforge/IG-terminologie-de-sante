@@ -461,6 +461,23 @@ def _local_tools() -> list[dict]:
             if defn and (name != "jdv_biologie_search" or os.path.isfile(JDV_BIOLOGIE_XLSX))]
 
 
+_cisis_version: str | None = None
+
+
+async def _version_cisis(session) -> str | None:
+    """Version en cours de la terminologie CI-SIS (une seule lecture du catalogue par exécution)."""
+    global _cisis_version
+    if _cisis_version is None:
+        _cisis_version = ""
+        try:
+            res = await session.call_tool("smt_list_terminologies", {"search": "cisis", "count": 10})
+            items = (_mcp_attr(res, "structuredContent", "structured_content") or {}).get("items", [])
+            _cisis_version = next((i.get("version") or "" for i in items if i.get("url") == CISIS_URL), "")
+        except Exception:
+            pass
+    return _cisis_version or None
+
+
 async def _call_tool(session, transcript: list, step, name: str, args) -> tuple[str, dict]:
     """Appelle un outil (MCP ou local), journalise l'appel ; renvoie (texte pour Albert, contenu structuré)."""
     t0 = time.perf_counter()
@@ -473,6 +490,13 @@ async def _call_tool(session, transcript: list, step, name: str, args) -> tuple[
         sysurl = str(args.get("system", "")) if isinstance(args, dict) else ""
         if name.startswith("smt_") and (sysurl.startswith("http://snomed.info/sct/") or "SNOMED-CT" in sysurl):
             args = {**args, "system": SNOMED_URL, "version": args.get("version") or SNOMED_FR}
+        # Bug du SMT : un appel sur la terminologie CI-SIS sans version échoue (HTTP 422 « Could not compare as
+        # numbers: null and <version> ») → on ajoute la version en cours, lue dans le catalogue du SMT
+        if (name in ("smt_expand", "smt_lookup", "smt_validate_code") and isinstance(args, dict)
+                and args.get("system") == CISIS_URL and not args.get("version")):
+            version = await _version_cisis(session)
+            if version:
+                args = {**args, "version": version}
         if name.startswith("smt_") and "loinc.org" in str(args.get("system", "")):
             text = ("ERREUR : LOINC n'est pas indexé sur le SMT. Utilise tx_search_loinc (mots-clés en anglais) "
                     "ou les codes_jdv fournis.")
