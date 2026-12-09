@@ -8,18 +8,18 @@ Description: "Cette TRE hierarchique remplace les TRE actuelles TRE_R66_Categori
 * ^language = #fr-FR
 * ^extension.url = "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod"
 * ^extension.valuePeriod.start = "1979-01-01T00:00:00+01:00"
+* ^url = "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r397-categorie-entite-geographique-exercice"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.1.6.1.378"
-* ^version = "20261102120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-11-02T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FRA
 * ^caseSensitive = false
 * ^hierarchyMeaning = #is-a
 * ^content = #complete
-* ^count = 428
 * ^property[0].code = #niveau
 * ^property[=].uri = "https://smt.esante.gouv.fr/fhir/concept-properties#niveau"
 * ^property[=].description = "Permet d'indiquer le niveau hiérarchique du code"
@@ -10104,17 +10104,24 @@ Description: "Cette TRE hierarchique remplace les TRE actuelles TRE_R66_Categori
 * #699 ^property[=].valueBoolean = true
 * #699 ^property[+].code = #cisis
 * #699 ^property[=].valueBoolean = true
-* #700 "Maison sport-santé" "Catégorie créée à la demande du ROR. A date aucun enregistrement n'est prévu dans FINESS pour cette catégorie"
+* #700 "Maison sport-santé"
+* #700 ^designation[0].language = #fr-FR
+* #700 ^designation[=].use.system = "http://snomed.info/sct"
+* #700 ^designation[=].use = $sct#900000000000013009
+* #700 ^designation[=].value = "M.S.S."
 * #700 ^property[0].code = #niveau
 * #700 ^property[=].valueInteger = 4
+* #698 ^property[+].code = #domaine
+* #698 ^property[=].valueCoding.system = "https://mos.esante.gouv.fr/NOS/TRE_R62-Domaine/FHIR/TRE-R62-Domaine"
+* #698 ^property[=].valueCoding = TRE_R62_Domaine#SAN
+* #698 ^property[+].code = #parent
+* #698 ^property[=].valueCode = #2201
 * #700 ^property[+].code = #dateValid
 * #700 ^property[=].valueDateTime = "2024-07-26T12:00:00+01:00"
 * #700 ^property[+].code = #dateMaj
-* #700 ^property[=].valueDateTime = "2024-10-25T12:00:00+01:00"
+* #700 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #700 ^property[+].code = #status
 * #700 ^property[=].valueCode = #active
-* #700 ^property[+].code = #specialisationRor
-* #700 ^property[=].valueBoolean = true
 * #700 ^property[+].code = #ror
 * #700 ^property[=].valueBoolean = true
 * #700 ^property[+].code = #cisis
