@@ -73,6 +73,7 @@ Description: "Nomenclature des types de groupement Concernant les groupement de 
 * #002 ^property[+].code = #finess
 * #002 ^property[=].valueBoolean = true
 * #003 "Dispositif Intégré"
+* #003 ^property[0].code = #dateValid
 * #003 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #003 ^property[+].code = #dateMaj
 * #003 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
