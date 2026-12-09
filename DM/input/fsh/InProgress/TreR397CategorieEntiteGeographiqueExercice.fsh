@@ -10111,11 +10111,11 @@ Description: "Cette TRE hierarchique remplace les TRE actuelles TRE_R66_Categori
 * #700 ^designation[=].value = "M.S.S."
 * #700 ^property[0].code = #niveau
 * #700 ^property[=].valueInteger = 4
-* #698 ^property[+].code = #domaine
-* #698 ^property[=].valueCoding.system = "https://mos.esante.gouv.fr/NOS/TRE_R62-Domaine/FHIR/TRE-R62-Domaine"
-* #698 ^property[=].valueCoding = TRE_R62_Domaine#SAN
-* #698 ^property[+].code = #parent
-* #698 ^property[=].valueCode = #2201
+* #700 ^property[+].code = #domaine
+* #700 ^property[=].valueCoding.system = "https://mos.esante.gouv.fr/NOS/TRE_R62-Domaine/FHIR/TRE-R62-Domaine"
+* #700 ^property[=].valueCoding = TRE_R62_Domaine#SAN
+* #700 ^property[+].code = #parent
+* #700 ^property[=].valueCode = #2201
 * #700 ^property[+].code = #dateValid
 * #700 ^property[=].valueDateTime = "2024-07-26T12:00:00+01:00"
 * #700 ^property[+].code = #dateMaj
