@@ -1,6 +1,6 @@
 ValueSet: JDV_J05_SubjectRole_CISIS
 Id: JDV-J05-SubjectRole-CISIS
-Title: "JDV J05 SubjectRole CISIS"
+Title: "JDV J05 Subject Role CISIS"
 Description: "subjectRole CI-SIS"
 * ^meta.versionId = "33"
 * ^meta.lastUpdated = "2026-11-02T11:32:49.315+01:00"

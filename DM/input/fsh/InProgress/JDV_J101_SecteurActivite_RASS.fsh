@@ -1,6 +1,6 @@
 ValueSet: JDV_J101_SecteurActivite_RASS
 Id: JDV-J101-SecteurActivite-RASS
-Title: "JDV J101 SecteurActivite RASS"
+Title: "JDV J101 Secteur Activite RASS"
 Description: "Secteurs d'activité des établissements avec la même activité dans le RASS"
 * ^meta.versionId = "17"
 * ^meta.lastUpdated = "2026-07-06T19:04:39.173+02:00"

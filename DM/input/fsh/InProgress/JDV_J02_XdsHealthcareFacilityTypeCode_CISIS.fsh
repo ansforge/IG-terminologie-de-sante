@@ -1,6 +1,6 @@
 ValueSet: JDV_J02_XdsHealthcareFacilityTypeCode_CISIS
 Id: JDV-J02-XdsHealthcareFacilityTypeCode-CISIS
-Title: "JDV J02 XdsHealthcareFacilityTypeCode CISIS"
+Title: "JDV J02 Xds Healthcare Facility Type Code CISIS"
 Description: "XDS healthcareFacilityTypeCode CI-SIS"
 * ^meta.versionId = "17"
 * ^meta.lastUpdated = "2026-07-06T19:04:31.809+02:00"

@@ -1,6 +1,6 @@
 ValueSet: JDV_J108_EnsembleFonction_RASS
 Id: JDV-J108-EnsembleFonction-RASS
-Title: "JDV J108 EnsembleFonction RASS"
+Title: "JDV J108 Ensemble Fonction RASS"
 Description: "Ensemble des fonctions et rôles du RASS"
 * ^meta.versionId = "27"
 * ^meta.lastUpdated = "2026-11-02T11:32:49.904+01:00"

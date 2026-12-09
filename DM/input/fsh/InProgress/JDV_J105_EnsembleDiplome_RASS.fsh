@@ -1,6 +1,6 @@
 ValueSet: JDV_J105_EnsembleDiplome_RASS
 Id: JDV-J105-EnsembleDiplome-RASS
-Title: "JDV J105 EnsembleDiplome RASS"
+Title: "JDV J105 Ensemble Diplome RASS"
 Description: "Ensemble des diplômes et qualifications du RASS"
 * ^meta.versionId = "24"
 * ^meta.lastUpdated = "2026-11-02T10:32:52.155+01:00"

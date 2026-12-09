@@ -1,6 +1,6 @@
 ValueSet: JDV_J03_XdsContentTypeCode_CISIS
 Id: JDV-J03-XdsContentTypeCode-CISIS
-Title: "JDV J03 XdsContentTypeCode CISIS"
+Title: "JDV J03 Xds Content Type Code CISIS"
 Description: "XDS contentTypeCode CI-SIS"
 * ^meta.versionId = "18"
 * ^meta.lastUpdated = "2026-09-28T10:32:24.027+02:00"

@@ -1,6 +1,6 @@
 CodeSystem: TRE_R348_FormationSpecialiseeTransversale
 Id: TRE-R348-FormationSpecialiseeTransversale
-Title: "TRE R348 FormationSpecialiseeTransversale"
+Title: "TRE R348 Formation Specialisee Transversale"
 Description: "Formation Spécialisée Transversale (FST)"
 * ^meta.versionId = "8"
 * ^meta.lastUpdated = "2026-07-06T20:13:48.298+02:00"

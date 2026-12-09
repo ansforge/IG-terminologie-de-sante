@@ -1,6 +1,6 @@
 CodeSystem: TRE_R85_RolePriseCharge
 Id: TRE-R85-RolePriseCharge
-Title: "TRE R85 RolePriseCharge"
+Title: "TRE R85 Role Prise Charge"
 Description: "Rôle dans la prise en charge des patients ou des usagers"
 * ^meta.versionId = "28"
 * ^meta.lastUpdated = "2026-11-02T10:29:39.726+01:00"

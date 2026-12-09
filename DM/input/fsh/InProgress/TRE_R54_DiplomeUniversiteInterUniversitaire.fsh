@@ -1,6 +1,6 @@
 CodeSystem: TRE_R54_DiplomeUniversiteInterUniversitaire
 Id: TRE-R54-DiplomeUniversiteInterUniversitaire
-Title: "TRE R54 DiplômeUniversitéInterUniversitaire"
+Title: "TRE R54 Diplôme Université Inter Universitaire"
 Description: "Diplôme d'Université ou Inter-Universitaire"
 * ^meta.versionId = "11"
 * ^meta.lastUpdated = "2026-11-02T10:29:35.275+01:00"

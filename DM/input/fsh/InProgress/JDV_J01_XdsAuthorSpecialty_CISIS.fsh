@@ -1,6 +1,6 @@
 ValueSet: JDV_J01_XdsAuthorSpecialty_CISIS
 Id: JDV-J01-XdsAuthorSpecialty-CISIS
-Title: "JDV J01 XdsAuthorSpecialty CISIS"
+Title: "JDV J01 Xds Author Specialty CISIS"
 Description: "XDS authorSpecialty CI-SIS"
 * ^meta.versionId = "23"
 * ^meta.lastUpdated = "2026-11-02T10:32:48.538+01:00"
