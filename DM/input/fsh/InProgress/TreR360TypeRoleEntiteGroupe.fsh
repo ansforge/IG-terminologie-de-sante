@@ -8,17 +8,17 @@ Description: "Nomenclature des types de rôles que peuvent exercer des entités 
 * ^language = #fr-FR
 * ^extension.url = "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod"
 * ^extension.valuePeriod.start = "1900-01-01T00:00:00+01:00"
+* ^url = "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r360-type-role-entite-groupe"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.1.6.1.254"
-* ^version = "20260330120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-03-30T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FRA
 * ^caseSensitive = false
 * ^content = #complete
-* ^count = 2
 * ^property[0].code = #dateValid
 * ^property[=].uri = "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid"
 * ^property[=].description = "date de validité d'un code concept"
@@ -72,3 +72,14 @@ Description: "Nomenclature des types de rôles que peuvent exercer des entités 
 * #M ^property[=].valueCode = #active
 * #M ^property[+].code = #finess
 * #M ^property[=].valueBoolean = true
+* #P "Entité porteuse" "Rôle attribué à l'entité géographique d'exercice qui porte opérationnellement un groupement de coopération conventionnelle. Dans le cadre d'un dispositif intégré, elle constitue notamment le point d'entrée du dispositif."
+* #P ^designation.language = #fr-FR
+* #P ^designation.use = $sct#900000000000013009
+* #P ^designation.value = "Entité Porteuse"
+* #P ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #P ^property[+].code = #dateMaj
+* #P ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #P ^property[+].code = #status
+* #P ^property[=].valueCode = #active
+* #P ^property[+].code = #finess
+* #P ^property[=].valueBoolean = true

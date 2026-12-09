@@ -8,17 +8,17 @@ Description: "Nomenclature des types de groupement utilisables dans FINESS. Grou
 * ^language = #fr-FR
 * ^extension.url = "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod"
 * ^extension.valuePeriod.start = "1900-01-01T00:00:00+01:00"
+* ^url = "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r387-type-groupement"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.1.6.1.302"
-* ^version = "20260330120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-03-30T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FRA
 * ^caseSensitive = false
 * ^content = #complete
-* ^count = 2
 * ^property[0].code = #dateValid
 * ^property[=].uri = "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid"
 * ^property[=].description = "date de validité d'un code concept"
@@ -59,16 +59,15 @@ Description: "Nomenclature des types de groupement utilisables dans FINESS. Grou
 * #01 ^property[0].code = #dateValid
 * #01 ^property[=].valueDateTime = "1900-01-01T00:00:00+01:00"
 * #01 ^property[+].code = #dateMaj
-* #01 ^property[=].valueDateTime = "1900-01-01T00:00:00+01:00"
+* #01 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #01 ^property[+].code = #status
 * #01 ^property[=].valueCode = #active
 * #01 ^property[+].code = #finess
 * #01 ^property[=].valueBoolean = true
 * #01 ^property[+].code = #hasTypeRoleMember
-* #01 ^property[=].valueCoding.system = "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r360-type-role-entite-groupe"
 * #01 ^property[=].valueCoding = TreR360TypeRoleEntiteGroupe#M
 * #01 ^property[+].code = #hasTypeRoleMember
-* #01 ^property[=].valueCoding = TreR360TypeRoleEntiteGroupe#S
+* #01 ^property[=].valueCoding = TreR360TypeRoleEntiteGroupe#P
 * #02 "Groupement de coopération organique" "La coopération organique entre personnes morales se traduit par la création d’une nouvelle structure juridique dotée d’une personnalité morale. Elle s’adosse à différents supports juridiques dont par exemple le GCS (Groupement de Coopération Sanitaire) ou le Groupement de Coopération sociale et médico-sociale (GCSMS). Un GCO est donc représenté par une Personne Morale particulière dite 'tête de groupe'."
 * #02 ^designation.language = #fr-FR
 * #02 ^designation.use = $sct#900000000000013009
@@ -76,10 +75,12 @@ Description: "Nomenclature des types de groupement utilisables dans FINESS. Grou
 * #02 ^property[0].code = #dateValid
 * #02 ^property[=].valueDateTime = "1900-01-01T00:00:00+01:00"
 * #02 ^property[+].code = #dateMaj
-* #02 ^property[=].valueDateTime = "1900-01-01T00:00:00+01:00"
+* #02 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #02 ^property[+].code = #status
 * #02 ^property[=].valueCode = #active
 * #02 ^property[+].code = #finess
 * #02 ^property[=].valueBoolean = true
 * #02 ^property[+].code = #hasTypeRoleMember
 * #02 ^property[=].valueCoding = TreR360TypeRoleEntiteGroupe#M
+* #02 ^property[+].code = #hasTypeRoleMember
+* #02 ^property[=].valueCoding = TreR360TypeRoleEntiteGroupe#S
