@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J252_StatutPersonnePriseChargeESMS 
 
  
-Statut de la personne prise en charge au sein d'un ESMS 
+Statut de la personne prise en charge au sein d’un ESMS 
 
  **References** 
 

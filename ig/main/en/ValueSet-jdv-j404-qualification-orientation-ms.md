@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J404 Qualification Orientation Ms 
 
  
-La qualification de l'orientation peut être cible ou alternative. 
+La qualification de l’orientation peut être cible ou alternative. 
 
  **References** 
 

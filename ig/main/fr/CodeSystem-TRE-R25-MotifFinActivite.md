@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R25_MotifFinActivite 
 
  
-Motif de fin d'activité 
+Motif de fin d’activité 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

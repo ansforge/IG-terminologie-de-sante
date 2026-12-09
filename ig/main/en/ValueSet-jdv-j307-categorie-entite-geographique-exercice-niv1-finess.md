@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J307 Categorie Entite Geographique Exercice Niv1 Finess 
 
  
-Ce JDV contient tous les agrégats Niv1 d'EGE (JDV créé à l'image de l'ancienne TRE_R65-AgregatCategorieEtablissement) 
+Ce JDV contient tous les agrégats Niv1 d’EGE (JDV créé à l’image de l’ancienne TRE_R65-AgregatCategorieEtablissement) 
 
  **References** 
 

@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J55_CategorieEG_ROR 
 
  
-Catégories d'établissements FINESS ou hors FINESS et secteurs d'activité des cabinets 
+Catégories d’établissements FINESS ou hors FINESS et secteurs d’activité des cabinets 
 
  **References** 
 

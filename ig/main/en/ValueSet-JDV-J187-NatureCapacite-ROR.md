@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J187_NatureCapacite_ROR 
 
  
-Permet d'indiquer dans le ROR si la capacité est exprimée en lits ou en places 
+Permet d’indiquer dans le ROR si la capacité est exprimée en lits ou en places 
 
  **References** 
 

@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R386 Macro Etat Objet Administratif 
 
  
-Nomenclature des macro-etat des structures FINESS qui dérivent de l'état de l'objet. Permet de distinguer les structures actives de celles inactives. 
+Nomenclature des macro-etat des structures FINESS qui dérivent de l’état de l’objet. Permet de distinguer les structures actives de celles inactives. 
 
 This Code system is referenced in the definition of the following value sets:
 

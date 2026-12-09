@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R318_BesoinAideMobilite 
 
  
-Caractérise les besoins d'aide de la personne en matière de mobilité 
+Caractérise les besoins d’aide de la personne en matière de mobilité 
 
 This Code system is referenced in the definition of the following value sets:
 

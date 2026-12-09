@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J119_TypeActiviteLiberale_ENREG 
 
  
-Type d'activité libérale pour ENREG 
+Type d’activité libérale pour ENREG 
 
  **References** 
 

@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J197_XdsTypesIdentifiantsReferenceId_CISIS 
 
  
-Types d'identifiants utilisés dans la métadonnée XDS referenceIdList de la fiche du document dans le cadre du CISIS 
+Types d’identifiants utilisés dans la métadonnée XDS referenceIdList de la fiche du document dans le cadre du CISIS 
 
  **References** 
 

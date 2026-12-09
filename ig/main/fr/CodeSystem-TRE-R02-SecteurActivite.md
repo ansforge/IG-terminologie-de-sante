@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R02_SecteurActivite 
 
  
-Le secteur d'activité de santé est une donnée RPPS et correspond au type de service fourni par une structure. Il sert principalement à déterminer les propriétés de facturation des professionnels de ces structures vis-à-vis de l'assurance maladie 
+Le secteur d’activité de santé est une donnée RPPS et correspond au type de service fourni par une structure. Il sert principalement à déterminer les propriétés de facturation des professionnels de ces structures vis-à-vis de l’assurance maladie 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

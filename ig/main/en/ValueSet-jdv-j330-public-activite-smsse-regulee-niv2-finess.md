@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J330 Public Activite Smsse Regulee Niv2 Finess 
 
  
-Ce JDV contient tous les agregats de publics de niveau 2 (JDV créé à l'image de l'ancienne TRE_R294-AgregatClienteleNiv3) 
+Ce JDV contient tous les agregats de publics de niveau 2 (JDV créé à l’image de l’ancienne TRE_R294-AgregatClienteleNiv3) 
 
  **References** 
 

@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J15_ClasseAge_ROR 
 
  
-Classe d'âge - ROR 
+Classe d’âge - ROR 
 
  **References** 
 

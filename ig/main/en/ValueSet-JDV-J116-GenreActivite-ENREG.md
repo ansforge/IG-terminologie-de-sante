@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J116_GenreActivite_ENREG 
 
  
-Genre d'activité pour ENREG 
+Genre d’activité pour ENREG 
 
  **References** 
 

@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J216_DroitExerciceCompl_ROR 
 
  
-Droit d'exercice complémentaire 
+Droit d’exercice complémentaire 
 
  **References** 
 

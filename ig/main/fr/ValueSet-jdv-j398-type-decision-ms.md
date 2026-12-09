@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J398 Type Decision Ms 
 
  
-Type de décision transmise aux DUI(s) par la CDAPH en réponse à une demande de compensation d'un usager. 
+Type de décision transmise aux DUI(s) par la CDAPH en réponse à une demande de compensation d’un usager. 
 
  **References** 
 

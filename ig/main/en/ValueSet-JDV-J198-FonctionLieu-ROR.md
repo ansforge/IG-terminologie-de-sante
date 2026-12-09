@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J198_FonctionLieu_ROR 
 
  
-Destination d'usage du lieu pour le lieu de réalisation de l'offre. 
+Destination d’usage du lieu pour le lieu de réalisation de l’offre. 
 
  **References** 
 

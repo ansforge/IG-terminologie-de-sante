@@ -3,7 +3,7 @@
 ## ValueSet: Vs Tre R370 Role Relation Ege All 
 
  
-Jeu de valeurs ALL contenant les types de rôle existant entre les Entités Géographiques d'Exercice (EGE) au sein d'une PM-SMSSE. 
+Jeu de valeurs ALL contenant les types de rôle existant entre les Entités Géographiques d’Exercice (EGE) au sein d’une PM-SMSSE. 
 
  **References** 
 

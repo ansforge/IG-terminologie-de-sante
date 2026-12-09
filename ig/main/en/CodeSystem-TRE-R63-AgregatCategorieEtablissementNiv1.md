@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R63_AgregatCategorieEtablissementNiv1 
 
  
-Agrégats de catégories d'établissements niveau 1 
+Agrégats de catégories d’établissements niveau 1 
 
 This Code system is referenced in the definition of the following value sets:
 

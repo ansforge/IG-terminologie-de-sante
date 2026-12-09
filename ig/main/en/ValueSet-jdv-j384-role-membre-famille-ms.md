@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J384 Role Membre Famille Ms 
 
  
-Rôle d'un membre de la famille ou d'un proche de l'usager. 
+Rôle d’un membre de la famille ou d’un proche de l’usager. 
 
  **References** 
 

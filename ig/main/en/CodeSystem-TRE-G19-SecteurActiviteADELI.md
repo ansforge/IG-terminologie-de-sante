@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_G19_SecteurActiviteADELI 
 
  
-Secteur d'activité ADELI 
+Secteur d’activité ADELI 
 
 This Code system is referenced in the definition of the following value sets:
 

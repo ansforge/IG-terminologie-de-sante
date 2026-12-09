@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J153_TypeDiabete_ENS 
 
  
-JDV pour caractériser le type de diabète dans l'extension DiabetisType 
+JDV pour caractériser le type de diabète dans l’extension DiabetisType 
 
  **References** 
 

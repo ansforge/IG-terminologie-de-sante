@@ -54,7 +54,11 @@
         if (!changed) return;
         var style = doc.body.getAttribute('style');
         var body = '<body' + (style ? ' style="' + style + '"' : '') + '>' + doc.body.innerHTML + '</body>';
-        frame.setAttribute('src', prefix + toBase64(body));
+        // If the iframe is still loading its first document, Chrome ignores
+        // the new src and keeps that document; a new iframe loads it.
+        var fresh = frame.cloneNode(false);
+        fresh.setAttribute('src', prefix + toBase64(body));
+        frame.parentNode.replaceChild(fresh, frame);
       } catch (e) {
         // leave the diagram as Mermaid drew it
       }

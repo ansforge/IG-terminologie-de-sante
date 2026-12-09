@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J170_AutoriteEnregistrement_EPARS 
 
  
-Liste des autorités d'enregistrement pour EPARS 
+Liste des autorités d’enregistrement pour EPARS 
 
  **References** 
 

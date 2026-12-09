@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J121_RolePriseCharge_ENREG 
 
  
-Code des rôles et fonctions pour l'application ENREG 
+Code des rôles et fonctions pour l’application ENREG 
 
  **References** 
 

@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R355_TypeIdentifiantOffre 
 
  
-Type d'identifiant de l'offre 
+Type d’identifiant de l’offre 
 
 This Code system is referenced in the definition of the following value sets:
 

@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R260_HL7RoleClass 
 
  
-Rôle de la personne point de contact auprès d'une autre personne repris de la terminologie HL7 v3 RoleClass (https://www.hl7.org/fhir/v3/RoleClass/cs.html) 
+Rôle de la personne point de contact auprès d’une autre personne repris de la terminologie HL7 v3 RoleClass (https://www.hl7.org/fhir/v3/RoleClass/cs.html) 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

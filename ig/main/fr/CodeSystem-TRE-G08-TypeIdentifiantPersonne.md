@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_G08_TypeIdentifiantPersonne 
 
  
-Type d'identifiant de personne 
+Type d’identifiant de personne 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

@@ -5,19 +5,19 @@
  
 Type activité SMSSE régulée 
 
-### Récupération de l'ensemble des types d'activités avec leurs propriétés
+### Récupération de l’ensemble des types d’activités avec leurs propriétés
 
-La terminologie permet d'accéder aux types d'activité ainsi que leurs propriétés.
+La terminologie permet d’accéder aux types d’activité ainsi que leurs propriétés.
 
-### Récupération des propriétés pour un type d'activité
+### Récupération des propriétés pour un type d’activité
 
-Pour récupérer les propriétés d'un type d'activité, vous pouvez faire une requête de type "**$lookup**". Il faut passer en paramètre :
+Pour récupérer les propriétés d’un type d’activité, vous pouvez faire une requête de type “**$lookup**”. Il faut passer en paramètre :
 
 * system (URI de la terminologie) : https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r392-type-act-smsse-regulee
-* code : Code du type d'activité dans la terminologie
+* code : Code du type d’activité dans la terminologie
 * property : La liste des propriétés souhaitées
 
-Vous trouverez ci-dessous un exemple qui retourne les propriétés suivantes pour le code "20001" :
+Vous trouverez ci-dessous un exemple qui retourne les propriétés suivantes pour le code “20001” :
 
 * activiteSanitaireRegulee
 * modaliteActivite
@@ -30,14 +30,14 @@ https://smt.esante.gouv.fr/fhir/CodeSystem/$lookup?system=https://smt.esante.gou
 
  
 
-### Récupération des codes d'activité correspondant à des propriétés
+### Récupération des codes d’activité correspondant à des propriétés
 
-Pour récupérer les types d'activité correspondant à des propriétés, vous pouvez faire une requête de type "**$expand**". Cette requête de type "POST" prend en paramètre :
+Pour récupérer les types d’activité correspondant à des propriétés, vous pouvez faire une requête de type “**$expand**”. Cette requête de type “POST” prend en paramètre :
 
-* l'URI de la terminologie
+* l’URI de la terminologie
 * La liste des propriétés ainsi que leurs valeurs
 
-Vous trouverez ci-dessous un exemple qui retourne la liste des types d'activités pour :
+Vous trouverez ci-dessous un exemple qui retourne la liste des types d’activités pour :
 
 * activiteSanitaireRegulee = 01
 * modaliteActivite = B4

@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J171_TypeAutorisation_EPARS 
 
  
-Types d'autorisation d'exercice pour EPARS 
+Types d’autorisation d’exercice pour EPARS 
 
  **References** 
 

@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J183_Diplome_EPARS 
 
  
-Diplômes pour l'application EPARS 
+Diplômes pour l’application EPARS 
 
  **References** 
 

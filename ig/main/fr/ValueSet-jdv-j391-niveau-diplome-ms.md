@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J391 Niveau Diplome Ms 
 
  
-Niveau de diplôme permettant d'indiquer le type de formation nécessaire pour occuper un poste dans le monde professionnel. 
+Niveau de diplôme permettant d’indiquer le type de formation nécessaire pour occuper un poste dans le monde professionnel. 
 
  **References** 
 

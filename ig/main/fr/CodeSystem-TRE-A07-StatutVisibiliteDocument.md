@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_A07_StatutVisibiliteDocument 
 
  
-Restriction d'audience applicable aux objets référencés 
+Restriction d’audience applicable aux objets référencés 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

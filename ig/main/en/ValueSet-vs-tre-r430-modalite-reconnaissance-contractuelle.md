@@ -3,7 +3,7 @@
 ## ValueSet: Vs Tre R430 Modalite Reconnaissance Contractuelle 
 
  
-Jeu de valeurs ALL contenant l'ensemble des codes des modalités de reconnaissances (ASR) 
+Jeu de valeurs ALL contenant l’ensemble des codes des modalités de reconnaissances (ASR) 
 
  **References** 
 

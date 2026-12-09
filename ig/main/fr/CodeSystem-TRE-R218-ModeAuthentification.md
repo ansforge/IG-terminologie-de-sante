@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R218_ModeAuthentification 
 
  
-Mode d'authentification 
+Mode d’authentification 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

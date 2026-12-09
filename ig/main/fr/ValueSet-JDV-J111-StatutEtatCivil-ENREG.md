@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J111_StatutEtatCivil_ENREG 
 
  
-Statut de l'état civil pour ENREG 
+Statut de l’état civil pour ENREG 
 
  **References** 
 

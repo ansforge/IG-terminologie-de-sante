@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R11_CiviliteExercice 
 
  
-Civilité d'exercice 
+Civilité d’exercice 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

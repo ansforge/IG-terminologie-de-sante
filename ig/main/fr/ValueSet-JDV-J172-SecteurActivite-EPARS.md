@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J172_SecteurActivite_EPARS 
 
  
-Secteur d'activité pour EPARS 
+Secteur d’activité pour EPARS 
 
  **References** 
 

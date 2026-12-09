@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R23_ModeExercice 
 
  
-Mode d'exercice 
+Mode d’exercice 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

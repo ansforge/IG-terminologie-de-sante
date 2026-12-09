@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R53_DiplomePaysEEE 
 
  
-Diplôme d'un pays de l'EEE 
+Diplôme d’un pays de l’EEE 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

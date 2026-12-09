@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J403 Motif Fin Pag Ms 
 
  
-Motif pour l'arrêt du plan d'accompagnement global (PAG). 
+Motif pour l’arrêt du plan d’accompagnement global (PAG). 
 
  **References** 
 

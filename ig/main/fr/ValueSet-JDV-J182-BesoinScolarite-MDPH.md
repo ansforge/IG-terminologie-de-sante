@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J182_BesoinScolarite_MDPH 
 
  
-Caractérise les besoins d'aide de la personne en matière de scolarité, en lien avec les apprentissages 
+Caractérise les besoins d’aide de la personne en matière de scolarité, en lien avec les apprentissages 
 
  **References** 
 

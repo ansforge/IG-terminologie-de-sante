@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R368_StatutRessource 
 
  
-Caractérise le statut d'une ressource du médico-social au cours de son cycle de vie 
+Caractérise le statut d’une ressource du médico-social au cours de son cycle de vie 
 
 This Code system is referenced in the definition of the following value sets:
 

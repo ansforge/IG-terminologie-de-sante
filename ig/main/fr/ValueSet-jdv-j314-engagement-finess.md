@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J314 Engagement Finess 
 
  
-Jeu de valeurs FINESS contenant les engagements, de tous les types d'engagement confondus, pouvant être associés dans FINESS+ à des structures ou des activités. 
+Jeu de valeurs FINESS contenant les engagements, de tous les types d’engagement confondus, pouvant être associés dans FINESS+ à des structures ou des activités. 
 
  **References** 
 

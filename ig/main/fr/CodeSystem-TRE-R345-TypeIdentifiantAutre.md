@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R345_TypeIdentifiantAutre 
 
  
-Autre Type d'identifiant 
+Autre Type d’identifiant 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

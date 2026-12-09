@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R233_TypeFermetureEG 
 
  
-Type de fermeture de l'entité géographique FINESS 
+Type de fermeture de l’entité géographique FINESS 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

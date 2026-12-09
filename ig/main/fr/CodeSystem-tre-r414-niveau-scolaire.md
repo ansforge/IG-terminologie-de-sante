@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R414 Niveau Scolaire 
 
  
-Niveau scolaire de l'usager en France. 
+Niveau scolaire de l’usager en France. 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

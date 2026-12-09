@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R60_AutoriteEnregistrement 
 
  
-Autorité d'enregistrement 
+Autorité d’enregistrement 
 
 This Code system is referenced in the definition of the following value sets:
 

@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J76_DisciplineAutorisation_RASS 
 
  
-Discipline à laquelle l'autorisation d'exercice est restreinte dans le RASS 
+Discipline à laquelle l’autorisation d’exercice est restreinte dans le RASS 
 
  **References** 
 

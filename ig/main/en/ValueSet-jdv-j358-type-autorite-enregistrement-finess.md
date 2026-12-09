@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J358 Type Autorite Enregistrement Finess 
 
  
-Jeu de valeurs FINESS contenant les types d'autorité d'enregistrement pour Finess 
+Jeu de valeurs FINESS contenant les types d’autorité d’enregistrement pour Finess 
 
  **References** 
 

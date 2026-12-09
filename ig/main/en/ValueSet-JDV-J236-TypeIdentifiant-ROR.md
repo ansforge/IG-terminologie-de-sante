@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J236_TypeIdentifiant_ROR 
 
  
-Types d'identifiants utilisés dans le ROR 
+Types d’identifiants utilisés dans le ROR 
 
  **References** 
 

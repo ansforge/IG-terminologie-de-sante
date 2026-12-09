@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J344 Type Act Equipement Materiel Lourd Finess 
 
  
-Jeu de valeurs FINESS reprenant les types d'activité associés aux équipements matériel lourds 
+Jeu de valeurs FINESS reprenant les types d’activité associés aux équipements matériel lourds 
 
  **References** 
 

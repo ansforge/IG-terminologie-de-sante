@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R86_ProfilVIHF 
 
  
-Profil VIHF d'accès 
+Profil VIHF d’accès 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

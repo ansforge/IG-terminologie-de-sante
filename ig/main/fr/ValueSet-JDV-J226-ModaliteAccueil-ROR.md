@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J226_ModaliteAccueil_ROR 
 
  
-Modalité d'accueil 
+Modalité d’accueil 
 
  **References** 
 

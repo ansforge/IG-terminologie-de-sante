@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R343_FonctionLieu 
 
  
-Destination d'usage du lieu 
+Destination d’usage du lieu 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

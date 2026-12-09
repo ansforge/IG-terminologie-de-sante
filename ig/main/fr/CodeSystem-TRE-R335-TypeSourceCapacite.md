@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R335_TypeSourceCapacite 
 
  
-Permet d'indiquer quel type de source est à l'origine de l'information de capacité 
+Permet d’indiquer quel type de source est à l’origine de l’information de capacité 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

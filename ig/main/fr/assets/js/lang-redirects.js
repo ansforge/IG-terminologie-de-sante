@@ -1,4 +1,8 @@
-doRedirect();
+// the languages are on the redirect page's body (data-langs, comma separated): the page has no inline script
+var langs = (document.body.getAttribute('data-langs') || '').split(',').filter(function (l) { return l != ''; });
+if (langs.length > 0) {
+  doRedirect();
+}
 
 function doRedirect() {
   var userLang = navigator.language || navigator.userLanguage;

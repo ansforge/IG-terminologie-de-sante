@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R336_TypeCrise 
 
  
-Permet d'indiquer le type de crise qui permet de mobiliser le nombre de lits supplémentaires décrits 
+Permet d’indiquer le type de crise qui permet de mobiliser le nombre de lits supplémentaires décrits 
 
 This Code system is referenced in the definition of the following value sets:
 

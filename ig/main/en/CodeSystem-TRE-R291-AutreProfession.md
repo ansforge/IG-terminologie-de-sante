@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R291_AutreProfession 
 
  
-Liste de professionnels non membres d'une profession réglementée 
+Liste de professionnels non membres d’une profession réglementée 
 
 This Code system is referenced in the definition of the following value sets:
 

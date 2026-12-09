@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J374 Autorite 
 
  
-Jeu de valeurs contenant la liste des autorités quelque soit la catégorie d'autorité et quelque soir l'état de l'autorité active ou inactive) 
+Jeu de valeurs contenant la liste des autorités quelque soit la catégorie d’autorité et quelque soir l’état de l’autorité active ou inactive) 
 
  **References** 
 

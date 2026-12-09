@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R277_CategorieActiviteSanitaireRegulee 
 
  
-Types d'activités autorisées 
+Types d’activités autorisées 
 
 This Code system is referenced in the definition of the following value sets:
 

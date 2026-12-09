@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J110_StatutVisibiliteDocument_CISIS 
 
  
-Restriction d'audience applicable aux objets référencés liste - CISIS 
+Restriction d’audience applicable aux objets référencés liste - CISIS 
 
  **References** 
 

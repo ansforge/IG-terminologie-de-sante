@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R430 Modalite Reconnaissance Contractuelle 
 
  
-Modalités des activités autorisées /exercées provenant d'E-CARS 
+Modalités des activités autorisées /exercées provenant d’E-CARS 
 
 This Code system is referenced in the definition of the following value sets:
 

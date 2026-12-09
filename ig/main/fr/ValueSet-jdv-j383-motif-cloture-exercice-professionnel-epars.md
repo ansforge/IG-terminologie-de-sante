@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J383 Motif Cloture Exercice Professionnel Epars 
 
  
-Ce jeu de valeur liste les différents motifs qui peuvent justifier la clôture d'un exercice professionnel. 
+Ce jeu de valeur liste les différents motifs qui peuvent justifier la clôture d’un exercice professionnel. 
 
  **References** 
 

@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R209_TypeActivite 
 
  
-Type d'activité 
+Type d’activité 
 
 This Code system is referenced in the definition of the following value sets:
 

@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J125_MotifRejet_ENREG 
 
  
-Code des motifs de refus d'une demande d'enregistrement pour l'application ENREG 
+Code des motifs de refus d’une demande d’enregistrement pour l’application ENREG 
 
  **References** 
 

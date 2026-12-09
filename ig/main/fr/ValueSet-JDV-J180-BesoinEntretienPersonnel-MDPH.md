@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J180_BesoinEntretienPersonnel_MDPH 
 
  
-Caractérise les besoins d'aide de la personne en matière de scolarité, en lien avec l'entretien personnel 
+Caractérise les besoins d’aide de la personne en matière de scolarité, en lien avec l’entretien personnel 
 
  **References** 
 

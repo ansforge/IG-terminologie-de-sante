@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J409 Type Adresse Ms 
 
  
-Type d'adresse postale tel que "Adresse du domicile", "Adresse de livraison" pour une personne physique. 
+Type d’adresse postale tel que “Adresse du domicile”, “Adresse de livraison” pour une personne physique. 
 
  **References** 
 

@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R362 Type Budget 
 
  
-Nomenclature des types de budget associés aux Entités Géographiques d'Exercice (EGE) dans FINESS+ 
+Nomenclature des types de budget associés aux Entités Géographiques d’Exercice (EGE) dans FINESS+ 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

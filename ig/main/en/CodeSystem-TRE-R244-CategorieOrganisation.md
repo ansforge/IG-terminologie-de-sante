@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R244_CategorieOrganisation 
 
  
-Catégorie d'organisation 
+Catégorie d’organisation 
 
 This Code system is referenced in the definition of the following value sets:
 

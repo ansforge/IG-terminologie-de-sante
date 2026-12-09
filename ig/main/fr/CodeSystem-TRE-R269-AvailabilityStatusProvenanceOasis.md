@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R269_AvailabilityStatusProvenanceOasis 
 
  
-Statut de l'objet provenant de la norme Oasis 
+Statut de l’objet provenant de la norme Oasis 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

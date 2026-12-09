@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_G05_SousSectionTableauCNOP 
 
  
-Sous-Section du tableau de l'Ordre des Pharmaciens 
+Sous-Section du tableau de l’Ordre des Pharmaciens 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R90_TypeAE 
 
  
-Type Autorité d'enregistrement 
+Type Autorité d’enregistrement 
 
 This Code system is referenced in the definition of the following value sets:
 

@@ -3,7 +3,7 @@
 ## ValueSet: Vs Tre R429 Forme Reconnaissance Contractuelle 
 
  
-Jeu de valeurs ALL contenant l'ensemble des codes des formes de reconnaissances (ASR) 
+Jeu de valeurs ALL contenant l’ensemble des codes des formes de reconnaissances (ASR) 
 
  **References** 
 

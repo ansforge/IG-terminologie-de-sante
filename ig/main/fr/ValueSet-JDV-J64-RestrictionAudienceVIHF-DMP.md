@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J64_RestrictionAudienceVIHF_DMP 
 
  
-Restriction d'audience pour les traces des VIHF 
+Restriction d’audience pour les traces des VIHF 
 
  **References** 
 

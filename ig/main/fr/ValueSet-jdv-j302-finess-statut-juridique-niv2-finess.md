@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J302 Finess Statut Juridique Niv2 Finess 
 
  
-Ce JDV contient les agrégats Niv2 des statuts juridiques (JDV créé à l'image de l'ancienne TRE_R68-FinessAgregatStatutJuridiqueNiv1) 
+Ce JDV contient les agrégats Niv2 des statuts juridiques (JDV créé à l’image de l’ancienne TRE_R68-FinessAgregatStatutJuridiqueNiv1) 
 
  **References** 
 

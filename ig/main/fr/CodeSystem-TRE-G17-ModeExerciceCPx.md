@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_G17_ModeExerciceCPx 
 
  
-Mode d'exercice (CPx) 
+Mode d’exercice (CPx) 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

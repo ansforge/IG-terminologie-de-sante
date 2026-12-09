@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J386 Type Enseignement Specialise Ms 
 
  
-Type d'enseignement spécialisé. 
+Type d’enseignement spécialisé. 
 
  **References** 
 

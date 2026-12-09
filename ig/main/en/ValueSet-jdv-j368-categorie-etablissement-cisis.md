@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J368 Categorie Etablissement Cisis 
 
  
-JDV pour le CISIS reprenant l'ensemble des valeurs actives et obsolètes de niveau 4 dans la TreR397CategorieEntiteGeographiqueExercice 
+JDV pour le CISIS reprenant l’ensemble des valeurs actives et obsolètes de niveau 4 dans la TreR397CategorieEntiteGeographiqueExercice 
 
  **References** 
 

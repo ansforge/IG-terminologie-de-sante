@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J85_StatutInscription_RASS 
 
  
-Statut avancement dossier de référencement personne du RASS auprès d'un ordre 
+Statut avancement dossier de référencement personne du RASS auprès d’un ordre 
 
  **References** 
 

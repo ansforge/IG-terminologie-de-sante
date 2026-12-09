@@ -24,10 +24,10 @@ Vous trouverez ci-dessous la liste des sources :
 | name (*) | UpperLowerCase | Exemple : JdvXdsAuthorSpecialty |
 | title (*) | Title Case (Acronyme en majuscule) | Exemple : Jdv Xds Author Specialty |
 
-#### jeux de valeur représentant l'ensemble de la terminologie
+#### jeux de valeur représentant l’ensemble de la terminologie
 
 * id => {id-termino}-all
-* url => {url-termino}?vs On retrouve l'url du valuset dans la terminologie d'origine :
+* url => {url-termino}?vs On retrouve l’url du valuset dans la terminologie d’origine :
 * CodeSytem.valueSet => url
 
 ### Règles pour les terminologies (CodeSystem)

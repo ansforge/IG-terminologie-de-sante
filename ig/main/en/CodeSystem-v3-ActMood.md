@@ -3,7 +3,7 @@
 ## CodeSystem: ActMood 
 
  
-OpenIssue: In Ballot 2009May, a strong Negative vote was lodged against several of the concept definitions in the vocabulary used for Act.moodCode. The vote was found "Persuasive With Mod", with the understanding that M and M would undertake a detailed review of these concept definitions for a future release of the RIM. 
+OpenIssue: In Ballot 2009May, a strong Negative vote was lodged against several of the concept definitions in the vocabulary used for Act.moodCode. The vote was found “Persuasive With Mod”, with the understanding that M and M would undertake a detailed review of these concept definitions for a future release of the RIM. 
 
 This Code system is referenced in the definition of the following value sets:
 

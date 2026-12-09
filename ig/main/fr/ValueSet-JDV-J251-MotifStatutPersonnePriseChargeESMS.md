@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J251_MotifStatutPersonnePriseChargeESMS 
 
  
-Motif du statut de la personne prise en charge au sein d'un ESMS 
+Motif du statut de la personne prise en charge au sein d’un ESMS 
 
  **References** 
 

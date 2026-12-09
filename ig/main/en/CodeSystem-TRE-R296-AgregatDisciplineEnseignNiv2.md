@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R296_AgregatDisciplineEnseignNiv2 
 
  
-Agrégats de disciplines pour l'enseignement niveau 2 
+Agrégats de disciplines pour l’enseignement niveau 2 
 
 This Code system is referenced in the definition of the following value sets:
 

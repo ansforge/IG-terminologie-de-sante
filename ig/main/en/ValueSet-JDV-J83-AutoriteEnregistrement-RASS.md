@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J83_AutoriteEnregistrement_RASS 
 
  
-Autorités d'enregistrement des acteurs de santé du RASS 
+Autorités d’enregistrement des acteurs de santé du RASS 
 
  **References** 
 

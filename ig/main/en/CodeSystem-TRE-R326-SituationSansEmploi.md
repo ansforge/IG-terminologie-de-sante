@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R326_SituationSansEmploi 
 
  
-Caractérise la situation de la personne lorsqu'elle est sans emploi 
+Caractérise la situation de la personne lorsqu’elle est sans emploi 
 
 This Code system is referenced in the definition of the following value sets:
 

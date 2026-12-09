@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R374 Nature Activite Smsse Regulee 
 
  
-Nomenclature des grandes natures d'activité SMSSE exercées par les entités FINESS+ 
+Nomenclature des grandes natures d’activité SMSSE exercées par les entités FINESS+ 
 
 This Code system is referenced in the definition of the following value sets:
 

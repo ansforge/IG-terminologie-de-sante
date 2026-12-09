@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R55_CertificatEtudeSpeciale 
 
  
-Certificat d'Etude Spéciale 
+Certificat d’Etude Spéciale 
 
 This Code system is referenced in the definition of the following value sets:
 

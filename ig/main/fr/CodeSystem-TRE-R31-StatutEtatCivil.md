@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R31_StatutEtatCivil 
 
  
-Status de l'état civil 
+Status de l’état civil 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

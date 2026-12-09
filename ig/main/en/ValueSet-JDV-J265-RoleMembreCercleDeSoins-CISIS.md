@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J265_RoleMembreCercleDeSoins_CISIS 
 
  
-Rôles des membres d'un cercle de soins 
+Rôles des membres d’un cercle de soins 
 
  **References** 
 

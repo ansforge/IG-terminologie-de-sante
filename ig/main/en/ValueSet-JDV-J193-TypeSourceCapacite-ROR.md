@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J193_TypeSourceCapacite_ROR 
 
  
-Permet d'indiquer dans le ROR quel type de source est à l'origine de l'information de capacité 
+Permet d’indiquer dans le ROR quel type de source est à l’origine de l’information de capacité 
 
  **References** 
 

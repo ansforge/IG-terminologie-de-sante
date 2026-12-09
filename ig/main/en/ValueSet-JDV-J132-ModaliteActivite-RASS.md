@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J132_ModaliteActivite_RASS 
 
  
-Mode d'application ou type de soins encadrant une activité dans le RASS 
+Mode d’application ou type de soins encadrant une activité dans le RASS 
 
  **References** 
 

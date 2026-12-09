@@ -279,7 +279,7 @@
       <td style="text-align: right;border-left-style: hidden" title="Activez ceci pour voir les modifications depuis la dernière version officielle">
         <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Surligner les changements ?</label>
   
-        <input style="margin:0" type="checkbox" id="showChanges" onchange="toggleChanges()"/>
+        <input style="margin:0" type="checkbox" id="showChanges" data-fhir-action="toggle-changes"/>
   
       </span>
       </td>
@@ -342,19 +342,19 @@
 
 <div style="display:inline-block" markdown="1">
 
-<h3 id="récupération-de-lensemble-des-types-dactivités-avec-leurs-propriétés">Récupération de l'ensemble des types d'activités avec leurs propriétés</h3>
-<p>La terminologie permet d'accéder aux types d'activité ainsi que leurs propriétés.</p>
+<h3 id="récupération-de-lensemble-des-types-dactivités-avec-leurs-propriétés">Récupération de l’ensemble des types d’activités avec leurs propriétés</h3>
+<p>La terminologie permet d’accéder aux types d’activité ainsi que leurs propriétés.</p>
 
-<h3 id="récupération-des-propriétés-pour-un-type-dactivité">Récupération des propriétés pour un type d'activité</h3>
-<p>Pour récupérer les propriétés d'un type d'activité, vous pouvez faire une requête de type "<strong>$lookup</strong>".
+<h3 id="récupération-des-propriétés-pour-un-type-dactivité">Récupération des propriétés pour un type d’activité</h3>
+<p>Pour récupérer les propriétés d’un type d’activité, vous pouvez faire une requête de type “<strong>$lookup</strong>”.
 Il faut passer en paramètre :</p>
 <ul>
   <li>system (URI de la terminologie) : https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r392-type-act-smsse-regulee</li>
-  <li>code : Code du type d'activité dans la terminologie</li>
+  <li>code : Code du type d’activité dans la terminologie</li>
   <li>property : La liste des propriétés souhaitées</li>
 </ul>
 
-<p>Vous trouverez ci-dessous un exemple qui retourne les propriétés suivantes pour le code "20001" :</p>
+<p>Vous trouverez ci-dessous un exemple qui retourne les propriétés suivantes pour le code “20001” :</p>
 <ul>
   <li>activiteSanitaireRegulee</li>
   <li>modaliteActivite</li>
@@ -364,15 +364,15 @@ Il faut passer en paramètre :</p>
   </li>
 </ul>
 
-<h3 id="récupération-des-codes-dactivité-correspondant-à-des-propriétés">Récupération des codes d'activité correspondant à des propriétés</h3>
-<p>Pour récupérer les types d'activité correspondant à des propriétés, vous pouvez faire une requête de type "<strong>$expand</strong>".
-Cette requête de type "POST" prend en paramètre :</p>
+<h3 id="récupération-des-codes-dactivité-correspondant-à-des-propriétés">Récupération des codes d’activité correspondant à des propriétés</h3>
+<p>Pour récupérer les types d’activité correspondant à des propriétés, vous pouvez faire une requête de type “<strong>$expand</strong>”.
+Cette requête de type “POST” prend en paramètre :</p>
 <ul>
-  <li>l'URI de la terminologie</li>
+  <li>l’URI de la terminologie</li>
   <li>La liste des propriétés ainsi que leurs valeurs</li>
 </ul>
 
-<p>Vous trouverez ci-dessous un exemple qui retourne la liste des types d'activités pour :</p>
+<p>Vous trouverez ci-dessous un exemple qui retourne la liste des types d’activités pour :</p>
 <ul>
   <li>activiteSanitaireRegulee = 01</li>
   <li>modaliteActivite = B4</li>
@@ -131869,8 +131869,8 @@ Content-Type: application/fhir+json; fhirVersion=4.0;charset=UTF-8
           IG © 2020+ <a style="color:var(--footer-hyperlink-text-color)" href="https://esante.gouv.fr">ANS</a>.  
           Le package ans.fr.terminologies#1.15.0 est basé sur <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Date de génération : 
-  <span title="2026-12-08 15:09:00 +0000">
-    2026-12-08
+  <span title="2026-12-09 17:37:00 +0000">
+    2026-12-09
   </span>
 
           <br/>

@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J399 Motivation Ms 
 
  
-L'énoncé des considérations de droit ou de fait qui constituent le fondement de la proposition et de la décision de la CDAPH. 
+L’énoncé des considérations de droit ou de fait qui constituent le fondement de la proposition et de la décision de la CDAPH. 
 
  **References** 
 

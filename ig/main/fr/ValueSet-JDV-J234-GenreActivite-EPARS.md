@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J234_GenreActivite_EPARS 
 
  
-Genre d'activité pour EPARS 
+Genre d’activité pour EPARS 
 
  **References** 
 

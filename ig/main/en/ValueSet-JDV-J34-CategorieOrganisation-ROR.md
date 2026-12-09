@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J34_CategorieOrganisation_ROR 
 
  
-Catégorie d'organisation - ROR 
+Catégorie d’organisation - ROR 
 
  **References** 
 

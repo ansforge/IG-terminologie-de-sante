@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J298 Macro Etat Objet Administratif Finess 
 
  
-Jeu de valeurs FINESS contenant les macro-etat des structures FINESS qui dérivent de l'état de l'objet. Permet de distinguer les structures actives de celles inactives. 
+Jeu de valeurs FINESS contenant les macro-etat des structures FINESS qui dérivent de l’état de l’objet. Permet de distinguer les structures actives de celles inactives. 
 
  **References** 
 

@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J393 Utilisation Canal Communication Ms 
 
  
-Précise l'utilisation du canal de communication. 
+Précise l’utilisation du canal de communication. 
 
  **References** 
 

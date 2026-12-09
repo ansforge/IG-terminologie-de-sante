@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R342_XdsTypesIdentifiantsReferenceId 
 
  
-Types d'identifiants utilisés dans la métadonnée XDS referenceIdList de la fiche du document. Ces types d'identifiants sont spécifiés dans une terminologie incluse dans le profil XDS dans le Cadre Technique d'IHE IT Infrastructure. 
+Types d’identifiants utilisés dans la métadonnée XDS referenceIdList de la fiche du document. Ces types d’identifiants sont spécifiés dans une terminologie incluse dans le profil XDS dans le Cadre Technique d’IHE IT Infrastructure. 
 
 This Code system is referenced in the definition of the following value sets:
 

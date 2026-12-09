@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J21_PalierAuthentificationActeurPP 
 
  
-Palier du référentiel PGSSI-S d'authentification des professionnels 
+Palier du référentiel PGSSI-S d’authentification des professionnels 
 
  **References** 
 

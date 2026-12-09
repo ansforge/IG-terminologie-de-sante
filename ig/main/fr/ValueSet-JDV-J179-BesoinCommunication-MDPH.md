@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J179_BesoinCommunication_MDPH 
 
  
-Caractérise les besoins d'aide de la personne en matière de scolarité, en lien avec la communication 
+Caractérise les besoins d’aide de la personne en matière de scolarité, en lien avec la communication 
 
  **References** 
 

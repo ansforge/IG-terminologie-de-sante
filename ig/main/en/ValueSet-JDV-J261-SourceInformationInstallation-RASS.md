@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J261_SourceInformationInstallation_RASS 
 
  
-Sources d'information possible concernant l'installation de l'activité sociale du RASS 
+Sources d’information possible concernant l’installation de l’activité sociale du RASS 
 
  **References** 
 

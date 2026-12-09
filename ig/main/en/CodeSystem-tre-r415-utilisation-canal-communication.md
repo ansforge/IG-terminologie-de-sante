@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R415 Utilisation Canal Communication 
 
  
-Précise l'utilisation du canal de communication. 
+Précise l’utilisation du canal de communication. 
 
 This Code system is referenced in the definition of the following value sets:
 

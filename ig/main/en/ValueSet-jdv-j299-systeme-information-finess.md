@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J299 Systeme Information Finess 
 
  
-Jeu de valeurs FINESS contenant les systemes d'information en relation avec FINESS 
+Jeu de valeurs FINESS contenant les systemes d’information en relation avec FINESS 
 
  **References** 
 

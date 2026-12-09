@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R317_SituationVieQuotidienne 
 
  
-Caractérise la situation de vie de la personne : vit seule ou avec d'autres personnes 
+Caractérise la situation de vie de la personne : vit seule ou avec d’autres personnes 
 
 This Code system is referenced in the definition of the following value sets:
 

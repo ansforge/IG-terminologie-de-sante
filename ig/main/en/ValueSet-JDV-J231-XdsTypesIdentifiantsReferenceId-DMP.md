@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J231_XdsTypesIdentifiantsReferenceId_DMP 
 
  
-Types d'identifiants utilisés dans la métadonnée XDS referenceIdList de la fiche du document dans le cadre du DMP 
+Types d’identifiants utilisés dans la métadonnée XDS referenceIdList de la fiche du document dans le cadre du DMP 
 
  **References** 
 

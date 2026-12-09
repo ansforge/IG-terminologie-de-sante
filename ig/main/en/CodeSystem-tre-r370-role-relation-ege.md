@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R370 Role Relation Ege 
 
  
-Nomenclature des types de rôle existant entre les Entités Géographiques d'Exercice (EGE) au sein d'une PM-SMSSE 
+Nomenclature des types de rôle existant entre les Entités Géographiques d’Exercice (EGE) au sein d’une PM-SMSSE 
 
 This Code system is referenced in the definition of the following value sets:
 

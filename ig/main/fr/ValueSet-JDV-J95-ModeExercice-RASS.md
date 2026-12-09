@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J95_ModeExercice_RASS 
 
  
-Modes d'exercice du professionnel du RASS 
+Modes d’exercice du professionnel du RASS 
 
  **References** 
 

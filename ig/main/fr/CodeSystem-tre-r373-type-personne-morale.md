@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R373 Type Personne Morale 
 
  
-Nomenclature des types de PM-SMSSE (Personne Morale du champ Sanitaire, Médico-social, Social et Enseignement sur les professions de ces champs). Remarque : Cette TRE est juste initialisée à minima et a vocation à porter d'autres valurs. 
+Nomenclature des types de PM-SMSSE (Personne Morale du champ Sanitaire, Médico-social, Social et Enseignement sur les professions de ces champs). Remarque : Cette TRE est juste initialisée à minima et a vocation à porter d’autres valurs. 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

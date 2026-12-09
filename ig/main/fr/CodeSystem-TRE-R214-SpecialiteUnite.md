@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R214_SpecialiteUnite 
 
  
-Spécialité d'unité 
+Spécialité d’unité 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

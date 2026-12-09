@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R359_SurspecialiteTransversale 
 
  
-Surspécialité (compétence) acquise par l'interne à l'issue d'une Formation Spécialisée Transversale (FST) 
+Surspécialité (compétence) acquise par l’interne à l’issue d’une Formation Spécialisée Transversale (FST) 
 
 This Code system is referenced in the definition of the following value sets:
 

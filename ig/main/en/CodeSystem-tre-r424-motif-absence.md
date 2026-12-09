@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R424 Motif Absence 
 
  
-Motif pour lequel l'usager n'est pas présent lors d'un événement organisé par sa structure de rattachement. 
+Motif pour lequel l’usager n’est pas présent lors d’un événement organisé par sa structure de rattachement. 
 
 This Code system is referenced in the definition of the following value sets:
 

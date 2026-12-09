@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R299_AgregatDisciplineEquipSocNiv2 
 
  
-Agrégats de disciplines d'équipement pour le social niveau 2 
+Agrégats de disciplines d’équipement pour le social niveau 2 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

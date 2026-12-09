@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R66_CategorieEtablissement 
 
  
-Catégorie d'établissements 
+Catégorie d’établissements 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

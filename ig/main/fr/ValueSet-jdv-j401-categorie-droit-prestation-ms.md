@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J401 Categorie Droit Prestation Ms 
 
  
-Catégorie de droit et prestation caractérisant la décision d'orientation. 
+Catégorie de droit et prestation caractérisant la décision d’orientation. 
 
  **References** 
 

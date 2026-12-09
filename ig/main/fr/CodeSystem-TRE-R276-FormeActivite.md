@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R276_FormeActivite 
 
  
-Type d'organisation de prise en charge 
+Type d’organisation de prise en charge 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

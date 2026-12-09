@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R341_StatutCommunication 
 
  
-Permet de donner une indication pour savoir une action doit être menée ou de son résultat lorsqu'elle a été menée 
+Permet de donner une indication pour savoir une action doit être menée ou de son résultat lorsqu’elle a été menée 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

@@ -3,7 +3,7 @@
 ## ValueSet: Vs Tre R274 Activite Sanitaire Regulee All 
 
  
-Jeu de valeurs FINESS contenant les activités sanitaires soumises à une régulation de la part de l'ARS. 
+Jeu de valeurs FINESS contenant les activités sanitaires soumises à une régulation de la part de l’ARS. 
 
  **References** 
 

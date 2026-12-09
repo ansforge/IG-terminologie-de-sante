@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R349_ActionAnomalie 
 
  
-Action attendue dans le cadre de la gestion d'une anomalie 
+Action attendue dans le cadre de la gestion d’une anomalie 
 
 This Code system is referenced in the definition of the following value sets:
 

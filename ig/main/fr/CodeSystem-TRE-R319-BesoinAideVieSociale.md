@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R319_BesoinAideVieSociale 
 
  
-Caractérise les besoins d'aide de la personne en matière de vie sociale 
+Caractérise les besoins d’aide de la personne en matière de vie sociale 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J104_TypeIdentifiantStructure_RASS 
 
  
-Type d'identifiant national de structure dans le RASS 
+Type d’identifiant national de structure dans le RASS 
 
  **References** 
 

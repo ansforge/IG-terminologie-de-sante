@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J322 Type Act Enseignement Regulee Finess 
 
  
-Jeu de valeurs FINESS reprenant les types d'activité d'enseignement régulée 
+Jeu de valeurs FINESS reprenant les types d’activité d’enseignement régulée 
 
  **References** 
 

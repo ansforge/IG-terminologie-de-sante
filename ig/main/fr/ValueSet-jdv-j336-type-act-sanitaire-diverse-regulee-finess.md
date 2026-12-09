@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J336 Type Act Sanitaire Diverse Regulee Finess 
 
  
-Jeu de valeurs FINESS reprenant les types d'activité sanitaire régulée 
+Jeu de valeurs FINESS reprenant les types d’activité sanitaire régulée 
 
  **References** 
 

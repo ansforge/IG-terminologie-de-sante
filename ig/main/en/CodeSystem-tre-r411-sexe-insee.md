@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R411 Sexe Insee 
 
  
-Liste de valeurs du code Sexe pour l'INSEE - En attente de faire directement référence aux Terminologies INSEE 
+Liste de valeurs du code Sexe pour l’INSEE - En attente de faire directement référence aux Terminologies INSEE 
 
 This Code system is referenced in the definition of the following value sets:
 

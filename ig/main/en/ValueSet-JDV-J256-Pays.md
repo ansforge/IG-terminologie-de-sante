@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J256_Pays 
 
  
-Tous les codes actifs de la nomenclature du COG INSEE pays auquel on ajoute le code applicatif "non renseigné" 
+Tous les codes actifs de la nomenclature du COG INSEE pays auquel on ajoute le code applicatif “non renseigné” 
 
  **References** 
 

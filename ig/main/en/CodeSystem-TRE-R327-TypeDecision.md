@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R327_TypeDecision 
 
  
-Caractérise le type de décision prise par la CDAPH en réponse à une demande de compensation d'un usager (individu ou représentant légal), à une demande de révision par un tiers ou à un recours administratif préalable obligatoire (RAPO) d'un usager. 
+Caractérise le type de décision prise par la CDAPH en réponse à une demande de compensation d’un usager (individu ou représentant légal), à une demande de révision par un tiers ou à un recours administratif préalable obligatoire (RAPO) d’un usager. 
 
 This Code system is referenced in the definition of the following value sets:
 

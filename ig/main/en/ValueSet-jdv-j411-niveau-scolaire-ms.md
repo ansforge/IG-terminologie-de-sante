@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J411 Niveau Scolaire Ms 
 
  
-Niveau scolaire de l'usager en France. 
+Niveau scolaire de l’usager en France. 
 
  **References** 
 

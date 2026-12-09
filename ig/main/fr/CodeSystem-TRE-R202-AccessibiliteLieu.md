@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R202_AccessibiliteLieu 
 
  
-Niveaux d'accessibilité d'un établissement recevant du public (ERP) 
+Niveaux d’accessibilité d’un établissement recevant du public (ERP) 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

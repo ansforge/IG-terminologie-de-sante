@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J250_MotifStatutPersonnePriseChargeUnite 
 
  
-Motif du statut de la personne prise en charge au sein d'une unité 
+Motif du statut de la personne prise en charge au sein d’une unité 
 
  **References** 
 

@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J287 Type Autorite Regulation Finess 
 
  
-Jeu de valeurs FINESS contenant les types d'autorité de régulation pour Finess 
+Jeu de valeurs FINESS contenant les types d’autorité de régulation pour Finess 
 
  **References** 
 

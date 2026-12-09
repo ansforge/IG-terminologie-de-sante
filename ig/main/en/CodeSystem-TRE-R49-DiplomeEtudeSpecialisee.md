@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R49_DiplomeEtudeSpecialisee 
 
  
-Diplôme d'Etudes Spécialisées 
+Diplôme d’Etudes Spécialisées 
 
 This Code system is referenced in the definition of the following value sets:
 

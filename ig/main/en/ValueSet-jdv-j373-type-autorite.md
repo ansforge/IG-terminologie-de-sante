@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J373 Type Autorite 
 
  
-Jeu de valeurs contenant les différents types d'autorité (actifs ou inactifs) 
+Jeu de valeurs contenant les différents types d’autorité (actifs ou inactifs) 
 
  **References** 
 

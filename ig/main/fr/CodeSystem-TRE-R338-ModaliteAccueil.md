@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R338_ModaliteAccueil 
 
  
-Modalités d'accueil 
+Modalités d’accueil 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

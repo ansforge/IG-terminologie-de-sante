@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R78_ProfilAccesReferentiel 
 
  
-Profil d'accès aux référentiels 
+Profil d’accès aux référentiels 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R344_NiveauExpertise 
 
  
-Le niveau d'expertise atteste du niveau de ressources humaines et matérielles engagées dans la réalisation de l'offre et défini dans un cahier des charges officiel. 
+Le niveau d’expertise atteste du niveau de ressources humaines et matérielles engagées dans la réalisation de l’offre et défini dans un cahier des charges officiel. 
 
 This Code system is referenced in the definition of the following value sets:
 

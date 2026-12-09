@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J328 Public Activite Smsse Regulee Finess 
 
  
-Ce JDV contient tous les publics hors agrégat (JDV créé à l'image de l'ancienne TRE_R279-Clientele) 
+Ce JDV contient tous les publics hors agrégat (JDV créé à l’image de l’ancienne TRE_R279-Clientele) 
 
  **References** 
 

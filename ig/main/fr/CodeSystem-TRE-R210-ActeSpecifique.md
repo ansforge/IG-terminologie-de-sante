@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R210_ActeSpecifique 
 
  
-Action menée par un ou plusieurs acteur(s) de santé dans le cadre d'une activité. Cet acte peut correspondre à une technique spécialisée ou traduire une expertise discriminante dans le parcours de santé. 
+Action menée par un ou plusieurs acteur(s) de santé dans le cadre d’une activité. Cet acte peut correspondre à une technique spécialisée ou traduire une expertise discriminante dans le parcours de santé. 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

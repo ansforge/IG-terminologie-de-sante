@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J202_ESPIC_ROR 
 
  
-Etablissement de santé privé d'intérêt collectif 
+Etablissement de santé privé d’intérêt collectif 
 
  **References** 
 

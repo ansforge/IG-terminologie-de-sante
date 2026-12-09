@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R316_AutreCategorieEtablissement 
 
  
-Cette table de référence permet d'identifier des catégories d'établissements qui ne sont pas présentes dans la TRE R66 qui est une table de référence ne listant que les catégories d'établissements présentes dans le FINESS 
+Cette table de référence permet d’identifier des catégories d’établissements qui ne sont pas présentes dans la TRE R66 qui est une table de référence ne listant que les catégories d’établissements présentes dans le FINESS 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J321 Activite Enseignement Regulee Niv3 Finess 
 
  
-Jeu de valeurs FINESS contenant les activités d'enseignement régulées de niveau 3 
+Jeu de valeurs FINESS contenant les activités d’enseignement régulées de niveau 3 
 
  **References** 
 

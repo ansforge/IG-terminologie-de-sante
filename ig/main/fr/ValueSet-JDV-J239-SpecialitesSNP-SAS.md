@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J239_SpecialitesSNP_SAS 
 
  
-Professions de santé participant au Service d'Accès aux Soins 
+Professions de santé participant au Service d’Accès aux Soins 
 
  **References** 
 

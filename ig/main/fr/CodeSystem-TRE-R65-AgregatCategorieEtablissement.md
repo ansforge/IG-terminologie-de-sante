@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R65_AgregatCategorieEtablissement 
 
  
-Agrégat de catégories d'établissements 
+Agrégat de catégories d’établissements 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

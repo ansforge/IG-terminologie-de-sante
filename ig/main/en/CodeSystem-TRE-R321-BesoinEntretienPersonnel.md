@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R321_BesoinEntretienPersonnel 
 
  
-Caractérise les besoins d'aide de la personne en matière de scolarité, en lien avec l'entretien personnel 
+Caractérise les besoins d’aide de la personne en matière de scolarité, en lien avec l’entretien personnel 
 
 This Code system is referenced in the definition of the following value sets:
 

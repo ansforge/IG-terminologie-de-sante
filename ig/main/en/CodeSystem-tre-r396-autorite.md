@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R396 Autorite 
 
  
-liste des autorités structurée en plusieurs types d'autorités : Ordres, ARS, … 
+liste des autorités structurée en plusieurs types d’autorités : Ordres, ARS, … 
 
 This Code system is referenced in the definition of the following value sets:
 

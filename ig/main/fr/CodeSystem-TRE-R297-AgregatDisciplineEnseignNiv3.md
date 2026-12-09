@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R297_AgregatDisciplineEnseignNiv3 
 
  
-Agrégats de disciplines pour l'enseignement niveau 3 
+Agrégats de disciplines pour l’enseignement niveau 3 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

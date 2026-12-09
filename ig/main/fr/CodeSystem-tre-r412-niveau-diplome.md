@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R412 Niveau Diplome 
 
  
-Niveau de diplôme permettant d'indiquer le type de formation nécessaire pour occuper un poste dans le monde professionnel. 
+Niveau de diplôme permettant d’indiquer le type de formation nécessaire pour occuper un poste dans le monde professionnel. 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

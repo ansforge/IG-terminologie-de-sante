@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J238_TypeOffre_ROR 
 
  
-Prestations que peut réaliser une structure et qui permettent de répondre au besoin de santé d'une personne 
+Prestations que peut réaliser une structure et qui permettent de répondre au besoin de santé d’une personne 
 
  **References** 
 
