@@ -7,7 +7,7 @@ Diplôme de l'Etat français
 
 This Code system is referenced in the definition of the following value sets:
 
-* [JDV J105 EnsembleDiplome RASS](ValueSet-JDV-J105-EnsembleDiplome-RASS.md)
+* [JDV J105 Ensemble Diplome RASS](ValueSet-JDV-J105-EnsembleDiplome-RASS.md)
 * [JDV_J183_Diplome_EPARS](ValueSet-JDV-J183-Diplome-EPARS.md)
 
 -------

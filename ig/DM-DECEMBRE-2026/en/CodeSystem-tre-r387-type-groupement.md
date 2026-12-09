@@ -7,7 +7,7 @@ Nomenclature des types de groupement utilisables dans FINESS. Groupement de coop
 
 This Code system is referenced in the definition of the following value sets:
 
-* This CodeSystem is not used here; it may be used elsewhere (e.g. specifications and/or implementations that use this content)
+* [Jdv J305 Type Groupement Finess](ValueSet-jdv-j305-type-groupement-finess.md)
 
 -------
 
@@ -33,17 +33,17 @@ This Code system is referenced in the definition of the following value sets:
       "start" : "1900-01-01T00:00:00+01:00"
     }
   }],
-  "url" : "http://hl7.org/fhir/us/example/CodeSystem/tre-r387-type-groupement",
+  "url" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r387-type-groupement",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.6.1.302"
   }],
-  "version" : "20260330120000",
+  "version" : "20261221120000",
   "name" : "TreR387TypeGroupement",
   "title" : "Tre R387 Type Groupement",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-03-30T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Nomenclature des types de groupement utilisables dans FINESS. Groupement de coopération conventionnelle ou Groupement de coopération organique",
   "jurisdiction" : [{
@@ -122,7 +122,7 @@ This Code system is referenced in the definition of the following value sets:
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -135,15 +135,15 @@ This Code system is referenced in the definition of the following value sets:
     {
       "code" : "hasTypeRoleMember",
       "valueCoding" : {
-        "system" : "http://hl7.org/fhir/us/example/CodeSystem/tre-r360-type-role-entite-groupe",
+        "system" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r360-type-role-entite-groupe",
         "code" : "M"
       }
     },
     {
       "code" : "hasTypeRoleMember",
       "valueCoding" : {
-        "system" : "http://hl7.org/fhir/us/example/CodeSystem/tre-r360-type-role-entite-groupe",
-        "code" : "S"
+        "system" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r360-type-role-entite-groupe",
+        "code" : "P"
       }
     }]
   },
@@ -165,7 +165,7 @@ This Code system is referenced in the definition of the following value sets:
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -178,8 +178,15 @@ This Code system is referenced in the definition of the following value sets:
     {
       "code" : "hasTypeRoleMember",
       "valueCoding" : {
-        "system" : "http://hl7.org/fhir/us/example/CodeSystem/tre-r360-type-role-entite-groupe",
+        "system" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r360-type-role-entite-groupe",
         "code" : "M"
+      }
+    },
+    {
+      "code" : "hasTypeRoleMember",
+      "valueCoding" : {
+        "system" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r360-type-role-entite-groupe",
+        "code" : "S"
       }
     }]
   }]

@@ -1,6 +1,6 @@
-# JDV J02 XdsHealthcareFacilityTypeCode CISIS - Terminologies de Santé v1.15.0
+# JDV J02 Xds Healthcare Facility Type Code CISIS - Terminologies de Santé v1.15.0
 
-## ValueSet: JDV J02 XdsHealthcareFacilityTypeCode CISIS 
+## ValueSet: JDV J02 Xds Healthcare Facility Type Code CISIS 
 
  
 XDS healthcareFacilityTypeCode CI-SIS 
@@ -54,7 +54,7 @@ Requête sur le SMT
   }],
   "version" : "20261221120000",
   "name" : "JDV_J02_XdsHealthcareFacilityTypeCode_CISIS",
-  "title" : "JDV J02 XdsHealthcareFacilityTypeCode CISIS",
+  "title" : "JDV J02 Xds Healthcare Facility Type Code CISIS",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

@@ -1,16 +1,16 @@
-# TRE R85 RolePriseCharge - Terminologies de Santé v1.15.0
+# TRE R85 Role Prise Charge - Terminologies de Santé v1.15.0
 
-## CodeSystem: TRE R85 RolePriseCharge 
+## CodeSystem: TRE R85 Role Prise Charge 
 
  
 Rôle dans la prise en charge des patients ou des usagers 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV J01 XdsAuthorSpecialty CISIS](ValueSet-JDV-J01-XdsAuthorSpecialty-CISIS.md)
-* [JDV J05 SubjectRole CISIS](ValueSet-JDV-J05-SubjectRole-CISIS.md)
-* [JDV J108 EnsembleFonction RASS](ValueSet-JDV-J108-EnsembleFonction-RASS.md)
-* [JDV J121 RolePriseCharge ENREG](ValueSet-JDV-J121-RolePriseCharge-ENREG.md)
+* [JDV J01 Xds Author Specialty CISIS](ValueSet-JDV-J01-XdsAuthorSpecialty-CISIS.md)
+* [JDV J05 Subject Role CISIS](ValueSet-JDV-J05-SubjectRole-CISIS.md)
+* [JDV J108 Ensemble Fonction RASS](ValueSet-JDV-J108-EnsembleFonction-RASS.md)
+* [JDV J121 Role Prise Charge ENREG](ValueSet-JDV-J121-RolePriseCharge-ENREG.md)
 * [JDV_J186_ProfessionRessource_ROR](ValueSet-JDV-J186-ProfessionRessource-ROR.md)
 * [JDV_J47_FunctionCode_CISIS](ValueSet-JDV-J47-FunctionCode-CISIS.md)
 * [JDV_J48_ProfessionNonPS_CISIS](ValueSet-JDV-J48-ProfessionNonPS-CISIS.md)
@@ -52,7 +52,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   }],
   "version" : "20261221120000",
   "name" : "TRE_R85_RolePriseCharge",
-  "title" : "TRE R85 RolePriseCharge",
+  "title" : "TRE R85 Role Prise Charge",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

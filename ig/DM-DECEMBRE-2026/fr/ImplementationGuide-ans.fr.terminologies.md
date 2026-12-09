@@ -14,7 +14,7 @@
   "name" : "Terminologies",
   "title" : "Terminologies  de Santé",
   "status" : "active",
-  "date" : "2026-12-08T14:42:39+00:00",
+  "date" : "2026-12-09T13:39:17+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",
@@ -18850,7 +18850,7 @@
       "reference" : {
         "reference" : "ValueSet/JDV-J01-XdsAuthorSpecialty-CISIS"
       },
-      "name" : "JDV J01 XdsAuthorSpecialty CISIS",
+      "name" : "JDV J01 Xds Author Specialty CISIS",
       "description" : "XDS authorSpecialty CI-SIS",
       "exampleBoolean" : false
     },
@@ -18866,7 +18866,7 @@
       "reference" : {
         "reference" : "ValueSet/JDV-J02-XdsHealthcareFacilityTypeCode-CISIS"
       },
-      "name" : "JDV J02 XdsHealthcareFacilityTypeCode CISIS",
+      "name" : "JDV J02 Xds Healthcare Facility Type Code CISIS",
       "description" : "XDS healthcareFacilityTypeCode CI-SIS",
       "exampleBoolean" : false
     },
@@ -18882,7 +18882,7 @@
       "reference" : {
         "reference" : "ValueSet/JDV-J03-XdsContentTypeCode-CISIS"
       },
-      "name" : "JDV J03 XdsContentTypeCode CISIS",
+      "name" : "JDV J03 Xds Content Type Code CISIS",
       "description" : "XDS contentTypeCode CI-SIS",
       "exampleBoolean" : false
     },
@@ -18898,7 +18898,7 @@
       "reference" : {
         "reference" : "ValueSet/JDV-J05-SubjectRole-CISIS"
       },
-      "name" : "JDV J05 SubjectRole CISIS",
+      "name" : "JDV J05 Subject Role CISIS",
       "description" : "subjectRole CI-SIS",
       "exampleBoolean" : false
     },
@@ -18914,7 +18914,7 @@
       "reference" : {
         "reference" : "ValueSet/JDV-J101-SecteurActivite-RASS"
       },
-      "name" : "JDV J101 SecteurActivite RASS",
+      "name" : "JDV J101 Secteur Activite RASS",
       "description" : "Secteurs d'activité des établissements avec la même activité dans le RASS",
       "exampleBoolean" : false
     },
@@ -18930,7 +18930,7 @@
       "reference" : {
         "reference" : "ValueSet/JDV-J105-EnsembleDiplome-RASS"
       },
-      "name" : "JDV J105 EnsembleDiplome RASS",
+      "name" : "JDV J105 Ensemble Diplome RASS",
       "description" : "Ensemble des diplômes et qualifications du RASS",
       "exampleBoolean" : false
     },
@@ -18946,7 +18946,7 @@
       "reference" : {
         "reference" : "ValueSet/JDV-J108-EnsembleFonction-RASS"
       },
-      "name" : "JDV J108 EnsembleFonction RASS",
+      "name" : "JDV J108 Ensemble Fonction RASS",
       "description" : "Ensemble des fonctions et rôles du RASS",
       "exampleBoolean" : false
     },
@@ -18978,7 +18978,7 @@
       "reference" : {
         "reference" : "ValueSet/JDV-J121-RolePriseCharge-ENREG"
       },
-      "name" : "JDV J121 RolePriseCharge ENREG",
+      "name" : "JDV J121 Role Prise Charge ENREG",
       "description" : "Code des rôles et fonctions pour l'application ENREG",
       "exampleBoolean" : false
     },
@@ -30348,7 +30348,7 @@
       "reference" : {
         "reference" : "CodeSystem/TRE-R02-SecteurActivite"
       },
-      "name" : "TRE R02 SecteurActivite",
+      "name" : "TRE R02 Secteur Activite",
       "description" : "Le secteur d'activité de santé est une donnée RPPS et correspond au type de service fourni par une structure. Il sert principalement à déterminer les propriétés de facturation des professionnels de ces structures vis-à-vis de l'assurance maladie",
       "exampleBoolean" : false
     },
@@ -30380,7 +30380,7 @@
       "reference" : {
         "reference" : "CodeSystem/TRE-R348-FormationSpecialiseeTransversale"
       },
-      "name" : "TRE R348 FormationSpecialiseeTransversale",
+      "name" : "TRE R348 Formation Specialisee Transversale",
       "description" : "Formation Spécialisée Transversale (FST)",
       "exampleBoolean" : false
     },
@@ -30813,6 +30813,7 @@
         "reference" : "CodeSystem/tre-r392-type-act-smsse-regulee"
       },
       "name" : "Tre R392 Type Act Smsse Regulee",
+      "description" : "Type activité SMSSE régulée",
       "exampleBoolean" : false
     },
     {
@@ -31419,7 +31420,7 @@
       "reference" : {
         "reference" : "CodeSystem/TRE-R54-DiplomeUniversiteInterUniversitaire"
       },
-      "name" : "TRE R54 DiplômeUniversitéInterUniversitaire",
+      "name" : "TRE R54 Diplôme Université Inter Universitaire",
       "description" : "Diplôme d'Université ou Inter-Universitaire",
       "exampleBoolean" : false
     },
@@ -31435,7 +31436,7 @@
       "reference" : {
         "reference" : "CodeSystem/TRE-R85-RolePriseCharge"
       },
-      "name" : "TRE R85 RolePriseCharge",
+      "name" : "TRE R85 Role Prise Charge",
       "description" : "Rôle dans la prise en charge des patients ou des usagers",
       "exampleBoolean" : false
     },

@@ -1,6 +1,6 @@
-# JDV J108 EnsembleFonction RASS - Terminologies de Santé v1.15.0
+# JDV J108 Ensemble Fonction RASS - Terminologies de Santé v1.15.0
 
-## ValueSet: JDV J108 EnsembleFonction RASS 
+## ValueSet: JDV J108 Ensemble Fonction RASS 
 
  
 Ensemble des fonctions et rôles du RASS 
@@ -54,7 +54,7 @@ Requête sur le SMT
   }],
   "version" : "20261221120000",
   "name" : "JDV_J108_EnsembleFonction_RASS",
-  "title" : "JDV J108 EnsembleFonction RASS",
+  "title" : "JDV J108 Ensemble Fonction RASS",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

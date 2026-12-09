@@ -1,13 +1,13 @@
-# TRE R54 DiplômeUniversitéInterUniversitaire - Terminologies de Santé v1.15.0
+# TRE R54 Diplôme Université Inter Universitaire - Terminologies de Santé v1.15.0
 
-## CodeSystem: TRE R54 DiplômeUniversitéInterUniversitaire 
+## CodeSystem: TRE R54 Diplôme Université Inter Universitaire 
 
  
 Diplôme d'Université ou Inter-Universitaire 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV J105 EnsembleDiplome RASS](ValueSet-JDV-J105-EnsembleDiplome-RASS.md)
+* [JDV J105 Ensemble Diplome RASS](ValueSet-JDV-J105-EnsembleDiplome-RASS.md)
 * [JDV_J183_Diplome_EPARS](ValueSet-JDV-J183-Diplome-EPARS.md)
 
 -------
@@ -40,7 +40,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   }],
   "version" : "20261221120000",
   "name" : "TRE_R54_DiplomeUniversiteInterUniversitaire",
-  "title" : "TRE R54 DiplômeUniversitéInterUniversitaire",
+  "title" : "TRE R54 Diplôme Université Inter Universitaire",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

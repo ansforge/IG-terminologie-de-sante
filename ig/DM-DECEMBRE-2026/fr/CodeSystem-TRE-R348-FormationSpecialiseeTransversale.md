@@ -1,13 +1,13 @@
-# TRE R348 FormationSpecialiseeTransversale - Terminologies de Santé v1.15.0
+# TRE R348 Formation Specialisee Transversale - Terminologies de Santé v1.15.0
 
-## CodeSystem: TRE R348 FormationSpecialiseeTransversale 
+## CodeSystem: TRE R348 Formation Specialisee Transversale 
 
  
 Formation Spécialisée Transversale (FST) 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV J105 EnsembleDiplome RASS](ValueSet-JDV-J105-EnsembleDiplome-RASS.md)
+* [JDV J105 Ensemble Diplome RASS](ValueSet-JDV-J105-EnsembleDiplome-RASS.md)
 
 -------
 
@@ -39,7 +39,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   }],
   "version" : "20261221120000",
   "name" : "TRE_R348_FormationSpecialiseeTransversale",
-  "title" : "TRE R348 FormationSpecialiseeTransversale",
+  "title" : "TRE R348 Formation Specialisee Transversale",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

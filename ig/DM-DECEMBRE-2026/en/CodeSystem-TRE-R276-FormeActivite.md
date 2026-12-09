@@ -7,7 +7,7 @@ Type d'organisation de prise en charge
 
 This Code system is referenced in the definition of the following value sets:
 
-* [JDV J03 XdsContentTypeCode CISIS](ValueSet-JDV-J03-XdsContentTypeCode-CISIS.md)
+* [JDV J03 Xds Content Type Code CISIS](ValueSet-JDV-J03-XdsContentTypeCode-CISIS.md)
 * [JDV_J134_FormeActivite_RASS](ValueSet-JDV-J134-FormeActivite-RASS.md)
 * [JDV_J59_ContentTypeCode_DMP](ValueSet-JDV-J59-ContentTypeCode-DMP.md)
 

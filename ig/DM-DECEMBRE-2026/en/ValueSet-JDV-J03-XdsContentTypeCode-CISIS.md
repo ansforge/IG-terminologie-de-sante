@@ -1,6 +1,6 @@
-# JDV J03 XdsContentTypeCode CISIS - Terminologies de Santé v1.15.0
+# JDV J03 Xds Content Type Code CISIS - Terminologies de Santé v1.15.0
 
-## ValueSet: JDV J03 XdsContentTypeCode CISIS 
+## ValueSet: JDV J03 Xds Content Type Code CISIS 
 
  
 XDS contentTypeCode CI-SIS 
@@ -54,7 +54,7 @@ Requête sur le SMT
   }],
   "version" : "20261221120000",
   "name" : "JDV_J03_XdsContentTypeCode_CISIS",
-  "title" : "JDV J03 XdsContentTypeCode CISIS",
+  "title" : "JDV J03 Xds Content Type Code CISIS",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

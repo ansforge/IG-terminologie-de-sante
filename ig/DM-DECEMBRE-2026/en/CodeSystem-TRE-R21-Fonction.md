@@ -7,8 +7,8 @@ Fonction
 
 This Code system is referenced in the definition of the following value sets:
 
-* [JDV J05 SubjectRole CISIS](ValueSet-JDV-J05-SubjectRole-CISIS.md)
-* [JDV J108 EnsembleFonction RASS](ValueSet-JDV-J108-EnsembleFonction-RASS.md)
+* [JDV J05 Subject Role CISIS](ValueSet-JDV-J05-SubjectRole-CISIS.md)
+* [JDV J108 Ensemble Fonction RASS](ValueSet-JDV-J108-EnsembleFonction-RASS.md)
 * [JDV_J65_SubjectRole_DMP](ValueSet-JDV-J65-SubjectRole-DMP.md)
 
 -------

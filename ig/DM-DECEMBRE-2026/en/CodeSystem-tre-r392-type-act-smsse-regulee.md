@@ -2,6 +2,9 @@
 
 ## CodeSystem: Tre R392 Type Act Smsse Regulee 
 
+ 
+Type activité SMSSE régulée 
+
 ### Récupération de l'ensemble des types d'activités avec leurs propriétés
 
 La terminologie permet d'accéder aux types d'activité ainsi que leurs propriétés.
@@ -119,6 +122,7 @@ This Code system is referenced in the definition of the following value sets:
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
+  "description" : "Type activité SMSSE régulée",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

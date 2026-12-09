@@ -7,7 +7,7 @@ Nomenclature des types de rôles que peuvent exercer des entités participants �
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* Cette terminologie de référence (CodeSystem) n'est pas utilisée ici; elle peut être utilisée ailleurs (par exemple spécifications et/ou implémentations qui utilisent ce contenu)
+* [Jdv J296 Type Role Entite Groupe Finess](ValueSet-jdv-j296-type-role-entite-groupe-finess.md)
 
 -------
 
@@ -33,17 +33,17 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
       "start" : "1900-01-01T00:00:00+01:00"
     }
   }],
-  "url" : "http://hl7.org/fhir/us/example/CodeSystem/tre-r360-type-role-entite-groupe",
+  "url" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r360-type-role-entite-groupe",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.6.1.254"
   }],
-  "version" : "20260330120000",
+  "version" : "20261221120000",
   "name" : "TreR360TypeRoleEntiteGroupe",
   "title" : "Tre R360 Type Role Entite Groupe",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-03-30T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Nomenclature des types de rôles que peuvent exercer des entités participants à des groupements",
   "jurisdiction" : [{
@@ -55,7 +55,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   }],
   "caseSensitive" : false,
   "content" : "complete",
-  "count" : 2,
+  "count" : 3,
   "property" : [{
     "code" : "dateValid",
     "uri" : "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid",
@@ -144,6 +144,35 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     {
       "code" : "dateMaj",
       "valueDateTime" : "1900-01-01T00:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    },
+    {
+      "code" : "finess",
+      "valueBoolean" : true
+    }]
+  },
+  {
+    "code" : "P",
+    "display" : "Entité porteuse",
+    "definition" : "Rôle attribué à l'entité géographique d'exercice qui porte opérationnellement un groupement de coopération conventionnelle. Dans le cadre d'un dispositif intégré, elle constitue notamment le point d'entrée du dispositif.",
+    "designation" : [{
+      "language" : "fr-FR",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
+      "value" : "Entité Porteuse"
+    }],
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",

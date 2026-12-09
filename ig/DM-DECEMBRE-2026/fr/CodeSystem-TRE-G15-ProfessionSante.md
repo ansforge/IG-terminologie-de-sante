@@ -7,7 +7,7 @@ Professions de santé définies par le code de la santé publique : professions 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV J05 SubjectRole CISIS](ValueSet-JDV-J05-SubjectRole-CISIS.md)
+* [JDV J05 Subject Role CISIS](ValueSet-JDV-J05-SubjectRole-CISIS.md)
 * [JDV_J106_EnsembleProfession_RASS](ValueSet-JDV-J106-EnsembleProfession-RASS.md)
 * [JDV_J166_Profession_EPARS](ValueSet-JDV-J166-Profession-EPARS.md)
 * [JDV_J186_ProfessionRessource_ROR](ValueSet-JDV-J186-ProfessionRessource-ROR.md)

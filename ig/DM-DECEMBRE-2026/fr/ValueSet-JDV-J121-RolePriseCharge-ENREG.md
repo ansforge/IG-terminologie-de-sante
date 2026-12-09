@@ -1,6 +1,6 @@
-# JDV J121 RolePriseCharge ENREG - Terminologies de Santé v1.15.0
+# JDV J121 Role Prise Charge ENREG - Terminologies de Santé v1.15.0
 
-## ValueSet: JDV J121 RolePriseCharge ENREG 
+## ValueSet: JDV J121 Role Prise Charge ENREG 
 
  
 Code des rôles et fonctions pour l'application ENREG 
@@ -54,7 +54,7 @@ Requête sur le SMT
   }],
   "version" : "20261221120000",
   "name" : "JDV_J121_RolePriseCharge_ENREG",
-  "title" : "JDV J121 RolePriseCharge ENREG",
+  "title" : "JDV J121 Role Prise Charge ENREG",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

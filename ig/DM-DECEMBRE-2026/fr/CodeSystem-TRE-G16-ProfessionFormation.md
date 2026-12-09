@@ -7,7 +7,7 @@ Professions en formation (carte CPF)
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV J05 SubjectRole CISIS](ValueSet-JDV-J05-SubjectRole-CISIS.md)
+* [JDV J05 Subject Role CISIS](ValueSet-JDV-J05-SubjectRole-CISIS.md)
 * [JDV_J65_SubjectRole_DMP](ValueSet-JDV-J65-SubjectRole-DMP.md)
 
 -------

@@ -7,7 +7,7 @@ Diplôme de 2ième cycle non qualifiant
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV J105 EnsembleDiplome RASS](ValueSet-JDV-J105-EnsembleDiplome-RASS.md)
+* [JDV J105 Ensemble Diplome RASS](ValueSet-JDV-J105-EnsembleDiplome-RASS.md)
 
 -------
 

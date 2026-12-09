@@ -7,7 +7,7 @@ Profession et savoir-faire CI-SIS
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV J01 XdsAuthorSpecialty CISIS](ValueSet-JDV-J01-XdsAuthorSpecialty-CISIS.md)
+* [JDV J01 Xds Author Specialty CISIS](ValueSet-JDV-J01-XdsAuthorSpecialty-CISIS.md)
 * [JDV_J56_AuthorSpecialty_DMP](ValueSet-JDV-J56-AuthorSpecialty-DMP.md)
 * [JDV Avis Medical Complementaire CISIS](ValueSet-jdv-avis-medical-complementaire-cisis.md)
 * [JDV Patient adresse par CISIS](ValueSet-jdv-patient-adresse-par-cisis.md)

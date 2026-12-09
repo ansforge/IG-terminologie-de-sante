@@ -1,15 +1,15 @@
-# TRE R02 SecteurActivite - Terminologies de Santé v1.15.0
+# TRE R02 Secteur Activite - Terminologies de Santé v1.15.0
 
-## CodeSystem: TRE R02 SecteurActivite 
+## CodeSystem: TRE R02 Secteur Activite 
 
  
 Le secteur d'activité de santé est une donnée RPPS et correspond au type de service fourni par une structure. Il sert principalement à déterminer les propriétés de facturation des professionnels de ces structures vis-à-vis de l'assurance maladie 
 
 This Code system is referenced in the definition of the following value sets:
 
-* [JDV J02 XdsHealthcareFacilityTypeCode CISIS](ValueSet-JDV-J02-XdsHealthcareFacilityTypeCode-CISIS.md)
-* [JDV J03 XdsContentTypeCode CISIS](ValueSet-JDV-J03-XdsContentTypeCode-CISIS.md)
-* [JDV J101 SecteurActivite RASS](ValueSet-JDV-J101-SecteurActivite-RASS.md)
+* [JDV J02 Xds Healthcare Facility Type Code CISIS](ValueSet-JDV-J02-XdsHealthcareFacilityTypeCode-CISIS.md)
+* [JDV J03 Xds Content Type Code CISIS](ValueSet-JDV-J03-XdsContentTypeCode-CISIS.md)
+* [JDV J101 Secteur Activite RASS](ValueSet-JDV-J101-SecteurActivite-RASS.md)
 * [JDV_J126_SecteurActivite_ENREG](ValueSet-JDV-J126-SecteurActivite-ENREG.md)
 * [JDV_J172_SecteurActivite_EPARS](ValueSet-JDV-J172-SecteurActivite-EPARS.md)
 * [JDV_J55_CategorieEG_ROR](ValueSet-JDV-J55-CategorieEG-ROR.md)
@@ -48,7 +48,7 @@ This Code system is referenced in the definition of the following value sets:
   }],
   "version" : "20261221120000",
   "name" : "TRE_R02_SecteurActivite",
-  "title" : "TRE R02 SecteurActivite",
+  "title" : "TRE R02 Secteur Activite",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

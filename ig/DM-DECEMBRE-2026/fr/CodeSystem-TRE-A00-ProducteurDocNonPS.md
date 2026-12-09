@@ -7,11 +7,11 @@ Producteur de document non PS
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV J01 XdsAuthorSpecialty CISIS](ValueSet-JDV-J01-XdsAuthorSpecialty-CISIS.md)
-* [JDV J02 XdsHealthcareFacilityTypeCode CISIS](ValueSet-JDV-J02-XdsHealthcareFacilityTypeCode-CISIS.md)
-* [JDV J03 XdsContentTypeCode CISIS](ValueSet-JDV-J03-XdsContentTypeCode-CISIS.md)
+* [JDV J01 Xds Author Specialty CISIS](ValueSet-JDV-J01-XdsAuthorSpecialty-CISIS.md)
+* [JDV J02 Xds Healthcare Facility Type Code CISIS](ValueSet-JDV-J02-XdsHealthcareFacilityTypeCode-CISIS.md)
+* [JDV J03 Xds Content Type Code CISIS](ValueSet-JDV-J03-XdsContentTypeCode-CISIS.md)
 * [JDV_J04_XdsPracticeSettingCode_CISIS](ValueSet-JDV-J04-XdsPracticeSettingCode-CISIS.md)
-* [JDV J05 SubjectRole CISIS](ValueSet-JDV-J05-SubjectRole-CISIS.md)
+* [JDV J05 Subject Role CISIS](ValueSet-JDV-J05-SubjectRole-CISIS.md)
 * [JDV_J56_AuthorSpecialty_DMP](ValueSet-JDV-J56-AuthorSpecialty-DMP.md)
 * [JDV_J59_ContentTypeCode_DMP](ValueSet-JDV-J59-ContentTypeCode-DMP.md)
 * [JDV_J61_HealthcareFacilityTypeCode_DMP](ValueSet-JDV-J61-HealthcareFacilityTypeCode-DMP.md)

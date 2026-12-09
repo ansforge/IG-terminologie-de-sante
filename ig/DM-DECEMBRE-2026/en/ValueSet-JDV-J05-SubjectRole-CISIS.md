@@ -1,6 +1,6 @@
-# JDV J05 SubjectRole CISIS - Terminologies de Santé v1.15.0
+# JDV J05 Subject Role CISIS - Terminologies de Santé v1.15.0
 
-## ValueSet: JDV J05 SubjectRole CISIS 
+## ValueSet: JDV J05 Subject Role CISIS 
 
  
 subjectRole CI-SIS 
@@ -54,7 +54,7 @@ Requête sur le SMT
   }],
   "version" : "20261221120000",
   "name" : "JDV_J05_SubjectRole_CISIS",
-  "title" : "JDV J05 SubjectRole CISIS",
+  "title" : "JDV J05 Subject Role CISIS",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

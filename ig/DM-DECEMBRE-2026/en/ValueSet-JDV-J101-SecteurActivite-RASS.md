@@ -1,6 +1,6 @@
-# JDV J101 SecteurActivite RASS - Terminologies de Santé v1.15.0
+# JDV J101 Secteur Activite RASS - Terminologies de Santé v1.15.0
 
-## ValueSet: JDV J101 SecteurActivite RASS 
+## ValueSet: JDV J101 Secteur Activite RASS 
 
  
 Secteurs d'activité des établissements avec la même activité dans le RASS 
@@ -54,7 +54,7 @@ Requête sur le SMT
   }],
   "version" : "20261221120000",
   "name" : "JDV_J101_SecteurActivite_RASS",
-  "title" : "JDV J101 SecteurActivite RASS",
+  "title" : "JDV J101 Secteur Activite RASS",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

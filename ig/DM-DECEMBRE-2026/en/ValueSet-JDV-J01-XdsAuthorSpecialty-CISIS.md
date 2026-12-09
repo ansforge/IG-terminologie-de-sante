@@ -1,6 +1,6 @@
-# JDV J01 XdsAuthorSpecialty CISIS - Terminologies de Santé v1.15.0
+# JDV J01 Xds Author Specialty CISIS - Terminologies de Santé v1.15.0
 
-## ValueSet: JDV J01 XdsAuthorSpecialty CISIS 
+## ValueSet: JDV J01 Xds Author Specialty CISIS 
 
  
 XDS authorSpecialty CI-SIS 
@@ -54,7 +54,7 @@ Requête sur le SMT
   }],
   "version" : "20261221120000",
   "name" : "JDV_J01_XdsAuthorSpecialty_CISIS",
-  "title" : "JDV J01 XdsAuthorSpecialty CISIS",
+  "title" : "JDV J01 Xds Author Specialty CISIS",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

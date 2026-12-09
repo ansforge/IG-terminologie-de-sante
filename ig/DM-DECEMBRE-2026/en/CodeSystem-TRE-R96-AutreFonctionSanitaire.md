@@ -7,7 +7,7 @@ Autres fonctions du domaine sanitaire
 
 This Code system is referenced in the definition of the following value sets:
 
-* [JDV J108 EnsembleFonction RASS](ValueSet-JDV-J108-EnsembleFonction-RASS.md)
+* [JDV J108 Ensemble Fonction RASS](ValueSet-JDV-J108-EnsembleFonction-RASS.md)
 * [JDV_J186_ProfessionRessource_ROR](ValueSet-JDV-J186-ProfessionRessource-ROR.md)
 * [JDV_J54_Profession_ROR](ValueSet-JDV-J54-Profession-ROR.md)
 

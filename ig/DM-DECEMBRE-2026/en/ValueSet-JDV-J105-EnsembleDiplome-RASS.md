@@ -1,6 +1,6 @@
-# JDV J105 EnsembleDiplome RASS - Terminologies de Santé v1.15.0
+# JDV J105 Ensemble Diplome RASS - Terminologies de Santé v1.15.0
 
-## ValueSet: JDV J105 EnsembleDiplome RASS 
+## ValueSet: JDV J105 Ensemble Diplome RASS 
 
  
 Ensemble des diplômes et qualifications du RASS 
@@ -54,7 +54,7 @@ Requête sur le SMT
   }],
   "version" : "20261221120000",
   "name" : "JDV_J105_EnsembleDiplome_RASS",
-  "title" : "JDV J105 EnsembleDiplome RASS",
+  "title" : "JDV J105 Ensemble Diplome RASS",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",
