@@ -20,6 +20,7 @@ Alias: $tre-r430-modalite-reconnaissance-contractuelle = https://smt.esante.gouv
 CodeSystem: TreR392TypeActSmsseRegulee
 Id: tre-r392-type-act-smsse-regulee
 Title: "Tre R392 Type Act Smsse Regulee"
+Description: "Type activité SMSSE régulée"
 * ^meta.versionId = "7"
 * ^meta.lastUpdated = "2026-11-02T10:29:22.201+01:00"
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
