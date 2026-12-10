@@ -75,7 +75,7 @@ Description: "Nomenclature des types de rôles que peuvent exercer des entités 
 * #P "Entité porteuse" "Rôle attribué à l'entité géographique d'exercice qui porte opérationnellement un groupement de coopération conventionnelle. Dans le cadre d'un dispositif intégré, elle constitue notamment le point d'entrée du dispositif."
 * #P ^designation.language = #fr-FR
 * #P ^designation.use = $sct#900000000000013009
-* #P ^designation.value = "Entité Porteuse"
+* #P ^designation.value = "Porteuse"
 * #P ^property[0].code = #dateValid
 * #P ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #P ^property[+].code = #dateMaj
