@@ -705,7 +705,7 @@ Description: "Le secteur d'activité de santé est une donnée RPPS et correspon
 * #SA66 ^property[=].valueDateTime = "2024-05-31T12:00:00+01:00"
 * #SA66 ^property[+].code = #status
 * #SA66 ^property[=].valueCode = #active
-* #SA67 "Lieu de soins non programmés"
+* #SA67 "Lieu de soins non programmés" "Un lieu de soins non programmés est un lieu fixe dédié à la médecine générale, ouvert uniquement pendant les périodes de permanence des soins : soirées, nuits, week-ends et jours fériés."
 * #SA67 ^designation[0].language = #fr-FR
 * #SA67 ^designation[=].use.system = "http://snomed.info/sct"
 * #SA67 ^designation[=].use = $sct#900000000000013009
