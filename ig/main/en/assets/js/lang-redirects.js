@@ -2,6 +2,8 @@
 var langs = (document.body.getAttribute('data-langs') || '').split(',').filter(function (l) { return l != ''; });
 if (langs.length > 0) {
   doRedirect();
+} else if (window.console && console.warn) {
+  console.warn('lang-redirects.js: no languages in <body data-langs>, so no redirect. This page needs an IG Publisher version that sets data-langs.');
 }
 
 function doRedirect() {

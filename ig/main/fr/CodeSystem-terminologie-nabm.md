@@ -22,8 +22,8 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   "resourceType" : "CodeSystem",
   "id" : "terminologie-nabm",
   "meta" : {
-    "versionId" : "20",
-    "lastUpdated" : "2026-11-17T11:10:58.585+01:00",
+    "versionId" : "22",
+    "lastUpdated" : "2026-12-10T14:38:02.472+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
   "url" : "https://smt.esante.gouv.fr/terminologie-nabm",
@@ -37,12 +37,12 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "system" : "https://smt.esante.gouv.fr/",
     "value" : "terminologie-nabm"
   }],
-  "version" : "V106",
+  "version" : "V107",
   "name" : "NABM",
   "title" : "Nomenclature des actes de biologie médicale",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-06T00:00:00+00:00",
+  "date" : "2026-12-02T00:00:00+00:00",
   "publisher" : "Agence du numérique en santé",
   "description" : "La NABM est la terminologie de facturation des actes de biologie médicale. Elle décrit la liste des actes de biologie dans une arborescence en chapitres et sous-chapitres ainsi que des règles de facturation.",
   "jurisdiction" : [{
@@ -45997,7 +45997,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "modified",
-      "valueDateTime" : "2022-12-23T00:00:00+00:00"
+      "valueDateTime" : "2026-12-15T00:00:00+00:00"
     },
     {
       "code" : "type",
@@ -46033,11 +46033,11 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "aPourContingenceTechnique",
-      "valueCode" : "CONTINGENCE_3"
+      "valueCode" : "CONTINGENCE_4"
     },
     {
       "code" : "initativeBiologistePossible",
-      "valueBoolean" : false
+      "valueBoolean" : true
     },
     {
       "code" : "acteReserve",
@@ -57250,7 +57250,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   },
   {
     "code" : "4103",
-    "display" : "IGRA:TEST DE DETECTION DE LA PRODUCTION D'INTERFERON GAMMA",
+    "display" : "IGRA: TEST DE DETECTION DE LA PRODUCTION D'INTERFERON GAMMA",
     "property" : [{
       "code" : "parent",
       "valueCode" : "07-04"
@@ -57261,7 +57261,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "modified",
-      "valueDateTime" : "2025-08-21T00:00:00+00:00"
+      "valueDateTime" : "2026-12-15T00:00:00+00:00"
     },
     {
       "code" : "type",
@@ -57301,7 +57301,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "initativeBiologistePossible",
-      "valueBoolean" : false
+      "valueBoolean" : true
     },
     {
       "code" : "acteReserve",
