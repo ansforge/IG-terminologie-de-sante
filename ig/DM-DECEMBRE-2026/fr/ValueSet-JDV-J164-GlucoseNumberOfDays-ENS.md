@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J164_GlucoseNumberOfDays_ENS 
 
  
-Liste fermée des codes utilisables pour la mesure du taux de glucose interstitiel et de l'index de gestion de glycémie (IGG) avec le profil ENS_ObservationGlucose 
+Liste fermée des codes utilisables pour la mesure du taux de glucose interstitiel et de l’index de gestion de glycémie (IGG) avec le profil ENS_ObservationGlucose 
 
  **References** 
 

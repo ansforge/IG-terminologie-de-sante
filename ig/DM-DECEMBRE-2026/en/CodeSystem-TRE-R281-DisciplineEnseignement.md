@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R281_DisciplineEnseignement 
 
  
-Disciplines pour l'enseignement 
+Disciplines pour l’enseignement 
 
 This Code system is referenced in the definition of the following value sets:
 

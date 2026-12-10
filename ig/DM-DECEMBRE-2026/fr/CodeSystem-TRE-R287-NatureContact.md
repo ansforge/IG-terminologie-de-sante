@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R287_NatureContact 
 
  
-Un service ou un guichet assurant le contact au sein de l'organisation 
+Un service ou un guichet assurant le contact au sein de l’organisation 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

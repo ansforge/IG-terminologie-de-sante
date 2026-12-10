@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R408 Type Enseignement Specialise 
 
  
-Type d'enseignement spécialisé. 
+Type d’enseignement spécialisé. 
 
 This Code system is referenced in the definition of the following value sets:
 

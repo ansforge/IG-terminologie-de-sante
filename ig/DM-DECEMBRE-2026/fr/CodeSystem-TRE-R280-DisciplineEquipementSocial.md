@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R280_DisciplineEquipementSocial 
 
  
-Disciplines d'équipement pour le social 
+Disciplines d’équipement pour le social 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

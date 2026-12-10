@@ -3,7 +3,7 @@
 ## CodeSystem: TerminologieCISIS - Terminologie des concepts non trouvés dans les autres terminologies (Expérimental) 
 
  
-Terminologie multi-domaines créée et maintenue par l'ANS contenant les termes non trouvés dans les autres terminologies internationales ou nationales. 
+Terminologie multi-domaines créée et maintenue par l’ANS contenant les termes non trouvés dans les autres terminologies internationales ou nationales. 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

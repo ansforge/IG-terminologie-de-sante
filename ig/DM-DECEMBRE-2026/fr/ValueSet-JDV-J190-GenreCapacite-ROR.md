@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J190_GenreCapacite_ROR 
 
  
-Permet d'indiquer dans le ROR le genre des patients qui peuvent être installés dans des lits disponibles 
+Permet d’indiquer dans le ROR le genre des patients qui peuvent être installés dans des lits disponibles 
 
  **References** 
 

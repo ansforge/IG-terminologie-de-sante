@@ -3,7 +3,7 @@
 ## ValueSet: Vs Tre R428 Activite Reconnaissance Contractuelle 
 
  
-Jeu de valeurs ALL contenant l'ensemble des codes des activités soumises à reconnaissances (ASR) 
+Jeu de valeurs ALL contenant l’ensemble des codes des activités soumises à reconnaissances (ASR) 
 
  **References** 
 

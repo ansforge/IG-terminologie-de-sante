@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R322_BesoinMobilite 
 
  
-Caractérise les besoins d'aide de la personne en matière de scolarité, en lien avec la mobilité 
+Caractérise les besoins d’aide de la personne en matière de scolarité, en lien avec la mobilité 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

@@ -275,7 +275,7 @@
       <td style="text-align: right;border-left-style: hidden" title="Activez ceci pour voir les modifications depuis la dernière version officielle">
         <span id="toggle-change-display"><label for="showChanges" style="margin:0;font-weight:normal">Surligner les changements ?</label>
   
-        <input onchange="toggleChanges()" style="margin:0" id="showChanges" type="checkbox"/>
+        <input data-fhir-action="toggle-changes" style="margin:0" id="showChanges" type="checkbox"/>
   
       </span>
       </td>
@@ -339,7 +339,7 @@
 
 <p>Conceptually, the Act.code must be a specialization of the Act.classCode. This is why the structure of ActClass domain should be reflected in the superstructure of the ActCode domain and then individual codes or externally referenced vocabularies subordinated under these domains that reflect the ActClass structure.</p>
 
-<p>Act.classCode and Act.code are not modifiers of each other but the Act.code concept should really imply the Act.classCode concept. For a negative example, it is not appropriate to use an Act.code "potassium" together with and Act.classCode for "laboratory observation" to somehow mean "potassium laboratory observation" and then use the same Act.code for "potassium" together with Act.classCode for "medication" to mean "substitution of potassium". This mutually modifying use of Act.code and Act.classCode is not permitted.</p>
+<p>Act.classCode and Act.code are not modifiers of each other but the Act.code concept should really imply the Act.classCode concept. For a negative example, it is not appropriate to use an Act.code “potassium” together with and Act.classCode for “laboratory observation” to somehow mean “potassium laboratory observation” and then use the same Act.code for “potassium” together with Act.classCode for “medication” to mean “substitution of potassium”. This mutually modifying use of Act.code and Act.classCode is not permitted.</p>
 
 </p>
 
@@ -16982,8 +16982,8 @@
           IG &copy; 2020+ <a style="color:var(--footer-hyperlink-text-color)" href="https://esante.gouv.fr">ANS</a>.  
           Le package ans.fr.terminologies#1.15.0 est basé sur <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Date de génération : 
-  <span title="2026-12-09 13:39:00 +0000">
-    2026-12-09
+  <span title="2026-12-10 14:29:00 +0000">
+    2026-12-10
   </span>
 
           <br/>

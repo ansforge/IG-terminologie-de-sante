@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J137_Clientele_RASS 
 
  
-Population prise en charge par l'établissement dans le cadre 
+Population prise en charge par l’établissement dans le cadre 
 
  **References** 
 

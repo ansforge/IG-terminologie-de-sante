@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R30_RegionOM 
 
  
-Référentiel des codes régions et collectivités d'outre-mer provenant du COG INSEE + Monaco 
+Référentiel des codes régions et collectivités d’outre-mer provenant du COG INSEE + Monaco 
 
 This Code system is referenced in the definition of the following value sets:
 

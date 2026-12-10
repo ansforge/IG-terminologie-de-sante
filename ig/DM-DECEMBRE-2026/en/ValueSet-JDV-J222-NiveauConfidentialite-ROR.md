@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J222_NiveauConfidentialite_ROR 
 
  
-Niveau de restriction d'accès 
+Niveau de restriction d’accès 
 
  **References** 
 

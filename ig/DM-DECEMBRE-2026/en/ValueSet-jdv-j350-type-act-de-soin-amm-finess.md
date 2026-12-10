@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J350 Type Act De Soin Amm Finess 
 
  
-Jeu de valeurs FINESS reprenant les types d'activité de soin AMM 
+Jeu de valeurs FINESS reprenant les types d’activité de soin AMM 
 
  **References** 
 

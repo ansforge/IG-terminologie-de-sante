@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J310 Categorie Entite Geographique Exercice Finess 
 
  
-Ce JDV contient toutes les catégories d'EGE hors agrégat (JDV crée à l'image de l'ancienne TRE R66) 
+Ce JDV contient toutes les catégories d’EGE hors agrégat (JDV crée à l’image de l’ancienne TRE R66) 
 
  **References** 
 

@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R64_AgregatCategorieEtablissementNiv2 
 
  
-Agrégats de catégories d'établissements niveau 2 
+Agrégats de catégories d’établissements niveau 2 
 
 This Code system is referenced in the definition of the following value sets:
 

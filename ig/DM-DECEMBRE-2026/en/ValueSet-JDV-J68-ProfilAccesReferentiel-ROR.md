@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J68_ProfilAccesReferentiel_ROR 
 
  
-Liste des rôles métiers définis dans la politique d'accès au ROR 
+Liste des rôles métiers définis dans la politique d’accès au ROR 
 
  **References** 
 

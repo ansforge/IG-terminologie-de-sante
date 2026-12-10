@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R22_GenreActivite 
 
  
-Genre d'activité 
+Genre d’activité 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

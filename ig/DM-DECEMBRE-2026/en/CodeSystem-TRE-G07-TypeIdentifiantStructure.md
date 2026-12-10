@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_G07_TypeIdentifiantStructure 
 
  
-Type d'identifiant de structure 
+Type d’identifiant de structure 
 
 This Code system is referenced in the definition of the following value sets:
 

@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J79_CiviliteExercice_RASS 
 
  
-Civilités d'exercice d'un professionnel du RASS 
+Civilités d’exercice d’un professionnel du RASS 
 
  **References** 
 

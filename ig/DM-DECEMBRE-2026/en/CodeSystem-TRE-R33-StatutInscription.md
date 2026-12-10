@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R33_StatutInscription 
 
  
-Statut de l'inscription 
+Statut de l’inscription 
 
 This Code system is referenced in the definition of the following value sets:
 

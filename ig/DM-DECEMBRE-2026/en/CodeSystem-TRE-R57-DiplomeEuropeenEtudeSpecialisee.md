@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R57_DiplomeEuropeenEtudeSpecialisee 
 
  
-Diplôme Européen d'Etudes Spécialisées 
+Diplôme Européen d’Etudes Spécialisées 
 
 This Code system is referenced in the definition of the following value sets:
 

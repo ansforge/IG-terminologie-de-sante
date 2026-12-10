@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J293 Type Engagement Finess 
 
  
-Jeu de valeurs FINESS contenant les grands types d'engagement pouvant être associés dans FINESS+ à des structures ou des activités. 
+Jeu de valeurs FINESS contenant les grands types d’engagement pouvant être associés dans FINESS+ à des structures ou des activités. 
 
  **References** 
 

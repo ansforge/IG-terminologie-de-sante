@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R275_ModaliteActivite 
 
  
-Mode d'application ou type de soins encadrant une activité 
+Mode d’application ou type de soins encadrant une activité 
 
 This Code system is referenced in the definition of the following value sets:
 

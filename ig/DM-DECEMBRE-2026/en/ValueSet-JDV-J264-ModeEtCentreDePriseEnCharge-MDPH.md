@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J264_ModeEtCentreDePriseEnCharge_MDPH 
 
  
-Les modes de prise en charge en établissements ESMS qui sont possibles pour l'usager est validées en commission par la CDAPH 
+Les modes de prise en charge en établissements ESMS qui sont possibles pour l’usager est validées en commission par la CDAPH 
 
  **References** 
 

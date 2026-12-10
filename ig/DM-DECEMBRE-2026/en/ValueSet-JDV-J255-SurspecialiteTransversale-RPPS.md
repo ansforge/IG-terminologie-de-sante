@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J255_SurspecialiteTransversale_RPPS 
 
  
-Surspécialité (compétence) acquise par l'interne à l'issue d'une Formation Spécialisée Transversale (FST) 
+Surspécialité (compétence) acquise par l’interne à l’issue d’une Formation Spécialisée Transversale (FST) 
 
  **References** 
 

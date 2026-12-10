@@ -3,7 +3,7 @@
 ## ValueSet: JDV J101 Secteur Activite RASS 
 
  
-Secteurs d'activité des établissements avec la même activité dans le RASS 
+Secteurs d’activité des établissements avec la même activité dans le RASS 
 
  **References** 
 

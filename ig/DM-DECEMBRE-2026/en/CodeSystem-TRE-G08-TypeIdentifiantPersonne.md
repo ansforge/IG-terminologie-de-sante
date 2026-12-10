@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_G08_TypeIdentifiantPersonne 
 
  
-Type d'identifiant de personne 
+Type d’identifiant de personne 
 
 This Code system is referenced in the definition of the following value sets:
 

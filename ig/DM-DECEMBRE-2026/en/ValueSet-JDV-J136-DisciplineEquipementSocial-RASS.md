@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J136_DisciplineEquipementSocial_RASS 
 
  
-Disciplines d'équipement pour le social dans le RASS 
+Disciplines d’équipement pour le social dans le RASS 
 
  **References** 
 

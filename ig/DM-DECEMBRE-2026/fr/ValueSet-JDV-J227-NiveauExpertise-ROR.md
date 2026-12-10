@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J227_NiveauExpertise_ROR 
 
  
-Niveau de ressources humaines et matérielles utiles pour la réalisation de l'offre 
+Niveau de ressources humaines et matérielles utiles pour la réalisation de l’offre 
 
  **References** 
 

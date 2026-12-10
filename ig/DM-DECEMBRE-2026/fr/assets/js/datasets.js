@@ -35,12 +35,20 @@ function hasSearchParams(params) {
   return config.searchParams.some(param => params[param]);
 }
 
-// Escape HTML
+// Escape HTML, for text and for attribute values ("" too, which serializing a text node doesn't escape)
 function escapeHtml(text) {
-  if (!text) return '';
-  const div = document.createElement('div');
-  div.textContent = text;
-  return div.innerHTML;
+  if (text === null || text === undefined) return '';
+  return String(text).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+}
+
+// The detail page comes from the IG's dataset configuration: only ever a page in the IG (the publisher
+// checks this too), never a url with a scheme such as javascript:
+function detailPageUrl(id) {
+  const page = String(config.detailPage || '');
+  if (!/^[A-Za-z0-9][A-Za-z0-9_.-]*\.html?$/.test(page) || page.includes('..')) {
+    return null;
+  }
+  return page + '?id=' + encodeURIComponent(id);
 }
 
 // Get value from a resource row, resolving dictionary references
@@ -142,8 +150,8 @@ function performSearch(params) {
       const value = getStringValue(row, col.key);
       
       if (col.isLink && value) {
-        const id = getStringValue(row, 'id');
-        html += `<td><a href="${config.detailPage}?id=${encodeURIComponent(id)}">${escapeHtml(value)}</a></td>`;
+        const url = detailPageUrl(getStringValue(row, 'id'));
+        html += url ? `<td><a href="${escapeHtml(url)}">${escapeHtml(value)}</a></td>` : `<td>${escapeHtml(value)}</td>`;
       } else {
         html += `<td>${escapeHtml(value)}</td>`;
       }
@@ -241,6 +249,8 @@ function toggleJson() {
 
 // Render resource details
 function renderResource(res) {
+  // the publisher generated this narrative, and checks the html in the data file (NAME-data.js) the same way as
+  // the html in a page, because nothing else sees what this script puts into the page
   const narrativeHtml = res.text?.div || '<p>No narrative available</p>';
   
   return `
@@ -249,7 +259,7 @@ function renderResource(res) {
     </div>
     
     <div class="json-section">
-      <div class="json-header" onclick="toggleJson()">
+      <div class="json-header" data-fhir-action="toggle-json">
         <span class="json-title">Raw JSON</span>
         <span class="json-toggle" id="jsonToggle">Show</span>
       </div>

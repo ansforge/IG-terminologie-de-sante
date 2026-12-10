@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J402 Type Droit Prestation Ms 
 
  
-Type de droit et prestation caractérisant la décision d'orientation. 
+Type de droit et prestation caractérisant la décision d’orientation. 
 
  **References** 
 

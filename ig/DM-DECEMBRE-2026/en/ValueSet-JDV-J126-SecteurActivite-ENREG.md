@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J126_SecteurActivite_ENREG 
 
  
-Table des Secteur d'activité des structures Siret uniquement utilisé par ENREG pour enregistrer les structures absentes des référentiels de l'ANS. 
+Table des Secteur d’activité des structures Siret uniquement utilisé par ENREG pour enregistrer les structures absentes des référentiels de l’ANS. 
 
  **References** 
 

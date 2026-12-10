@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R283_NiveauConfidentialite 
 
  
-Niveau de restriction d'accès 
+Niveau de restriction d’accès 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

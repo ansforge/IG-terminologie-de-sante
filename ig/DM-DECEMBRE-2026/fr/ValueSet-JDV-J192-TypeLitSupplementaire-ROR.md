@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J192_TypeLitSupplementaire_ROR 
 
  
-Permet d'indiquer dans le ROR le statut de lits supplémentaires, pour identifier le nombre de lits supplémentaires déjà mobilisés et, par typologie de mobilisation possible, le nombre de lits qui ne le sont pas encore 
+Permet d’indiquer dans le ROR le statut de lits supplémentaires, pour identifier le nombre de lits supplémentaires déjà mobilisés et, par typologie de mobilisation possible, le nombre de lits qui ne le sont pas encore 
 
  **References** 
 

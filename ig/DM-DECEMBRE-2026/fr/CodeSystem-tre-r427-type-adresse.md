@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R427 Type Adresse 
 
  
-Type d'adresse postale tel que "Adresse du domicile", "Adresse de livraison" pour une personne physique. 
+Type d’adresse postale tel que “Adresse du domicile”, “Adresse de livraison” pour une personne physique. 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

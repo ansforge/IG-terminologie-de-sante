@@ -3,7 +3,7 @@
 ## ValueSet: Vs Tre R374 Nature Activite Smsse Regulee All 
 
  
-Jeu de valeurs ALL contenant les grandes natures d'activité SMSSE exercées par les entités FINESS+. 
+Jeu de valeurs ALL contenant les grandes natures d’activité SMSSE exercées par les entités FINESS+. 
 
  **References** 
 

@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J148_ReferenceRangeAppliesTo_CISIS 
 
  
-JDV pour le champ d'application de l'intervalle de référence 
+JDV pour le champ d’application de l’intervalle de référence 
 
  **References** 
 

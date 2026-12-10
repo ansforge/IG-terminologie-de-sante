@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J39_ConditionTarifaire_ROR 
 
  
-Conditions d'accès à un tarif modulé 
+Conditions d’accès à un tarif modulé 
 
  **References** 
 

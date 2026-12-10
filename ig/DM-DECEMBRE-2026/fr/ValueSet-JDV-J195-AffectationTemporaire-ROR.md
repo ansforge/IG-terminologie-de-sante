@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J195_AffectationTemporaire_ROR 
 
  
-Permet d'indiquer dans le ROR la réservation de tout ou partie des lits d'une zone d'hébergement pour des patients selon qu'ils soient -ou non- concernés par une pathologie (Covid+, Covid-, …) ou un évènement (catastrophe naturelle, attentat, …) 
+Permet d’indiquer dans le ROR la réservation de tout ou partie des lits d’une zone d’hébergement pour des patients selon qu’ils soient -ou non- concernés par une pathologie (Covid+, Covid-, …) ou un évènement (catastrophe naturelle, attentat, …) 
 
  **References** 
 

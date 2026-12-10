@@ -3,7 +3,7 @@
 ## CodeSystem: TRE R54 Diplôme Université Inter Universitaire 
 
  
-Diplôme d'Université ou Inter-Universitaire 
+Diplôme d’Université ou Inter-Universitaire 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J138_TypeActivite_RASS 
 
  
-Type d'activité dans le RASS 
+Type d’activité dans le RASS 
 
  **References** 
 

@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R232_TypeFermetureEJ 
 
  
-Type de fermeture de l'entité juridique FINESS 
+Type de fermeture de l’entité juridique FINESS 
 
 This Code system is referenced in the definition of the following value sets:
 

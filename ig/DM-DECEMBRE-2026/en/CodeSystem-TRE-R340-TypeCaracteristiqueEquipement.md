@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R340_TypeCaracteristiqueEquipement 
 
  
-Type de caractéristique de l'équipement 
+Type de caractéristique de l’équipement 
 
 This Code system is referenced in the definition of the following value sets:
 

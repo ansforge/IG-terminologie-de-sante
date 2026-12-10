@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J162_ESPIC_RASS 
 
  
-Etablissement de santé privée d'intérêt collectif dans le RASS 
+Etablissement de santé privée d’intérêt collectif dans le RASS 
 
  **References** 
 

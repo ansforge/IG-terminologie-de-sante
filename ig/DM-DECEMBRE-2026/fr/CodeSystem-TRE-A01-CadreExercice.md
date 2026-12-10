@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_A01_CadreExercice 
 
  
-Cadre d'exercice 
+Cadre d’exercice 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

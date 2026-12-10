@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R334_TypeLitSupplementaire 
 
  
-Permet d'indiquer le statut de lits supplémentaires, pour identifier le nombre de lits supplémentaires déjà mobilisés et, par typologie de mobilisation possible, le nombre de lits qui ne le sont pas encore 
+Permet d’indiquer le statut de lits supplémentaires, pour identifier le nombre de lits supplémentaires déjà mobilisés et, par typologie de mobilisation possible, le nombre de lits qui ne le sont pas encore 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

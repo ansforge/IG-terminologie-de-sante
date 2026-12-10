@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J20_ChampActivite_ROR 
 
  
-Champ d'activité - ROR 
+Champ d’activité - ROR 
 
  **References** 
 

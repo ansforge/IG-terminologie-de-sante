@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R332_GenreCapacite 
 
  
-Permet d'indiquer le genre des patients qui peuvent être installés dans des lits disponibles 
+Permet d’indiquer le genre des patients qui peuvent être installés dans des lits disponibles 
 
 This Code system is referenced in the definition of the following value sets:
 

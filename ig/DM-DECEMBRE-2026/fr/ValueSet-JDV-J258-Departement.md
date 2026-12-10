@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J258_Departement 
 
  
-Tous les codes actifs des départements et collectivités d'outre-mer actives + Monaco du COG INSEE 
+Tous les codes actifs des départements et collectivités d’outre-mer actives + Monaco du COG INSEE 
 
  **References** 
 

@@ -22,7 +22,19 @@ document.addEventListener('DOMContentLoaded', function(){
   function escapeHtml(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
     return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
   }); }
-  function htmlToText(s){ return jQuery('<div/>').html(s || '').text(); }
+  // DOMParser runs nothing in the html it parses (AUTHOR-RULES.md rule 21)
+  function htmlToText(s){
+    if (!s) return '';
+    return new DOMParser().parseFromString(String(s), 'text/html').body.textContent || '';
+  }
+  // The artifact page comes from the IG (implementationguide-page): only ever a page in the IG, never a
+  // url with a scheme such as javascript: (AUTHOR-RULES.md rules 19 and 21 - the publisher cannot check
+  // the html this script builds). The pattern has no / \ : or %, so a path or a scheme can't get through;
+  // a resource id may contain '..', so that isn't refused as it is in datasets.js
+  function artifactPageUrl(u){
+    var page = String(u == null ? '' : u);
+    return /^[A-Za-z0-9][A-Za-z0-9_.-]*\.html?$/.test(page) ? page : null;
+  }
   function regexEscape(s){ return String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
   function buildSearchPattern(values){ return values.length ? '^(' + values.map(regexEscape).join('|') + ')$' : ''; }
 
@@ -44,7 +56,10 @@ document.addEventListener('DOMContentLoaded', function(){
     { data: 'g', visible: false },
     { data: 'n', render: function(d, t, row){
         if (t === 'display') {
-          return '<a href="' + encodeURI(row.u) + '" title="' + escapeHtml(row.r) + '">' + escapeHtml(d) + '</a>';
+          var url = artifactPageUrl(row.u);
+          return url
+            ? '<a href="' + escapeHtml(url) + '" title="' + escapeHtml(row.r) + '">' + escapeHtml(d) + '</a>'
+            : escapeHtml(d);
         }
         return d;
       }
@@ -53,7 +68,10 @@ document.addEventListener('DOMContentLoaded', function(){
         return t === 'display' ? escapeHtml(d) : d;
       }
     },
-    { data: 't' },
+    { data: 't', render: function(d, t){
+        return t === 'display' ? escapeHtml(d) : d;
+      }
+    },
     { data: 'd', render: function(d, t){
         if (t === 'display') return d;
         return htmlToText(d);

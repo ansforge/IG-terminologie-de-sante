@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J319 Activite Enseignement Regulee Niv1 Finess 
 
  
-Jeu de valeurs FINESS contenant les activités d'enseignement régulées de niveau 1 
+Jeu de valeurs FINESS contenant les activités d’enseignement régulées de niveau 1 
 
  **References** 
 

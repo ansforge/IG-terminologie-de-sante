@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J300 Type Objet Finess 
 
  
-Jeu de valeurs FINESS contenant les types d'objet enregistrés et manipulés dans FINESS+. 
+Jeu de valeurs FINESS contenant les types d’objet enregistrés et manipulés dans FINESS+. 
 
  **References** 
 

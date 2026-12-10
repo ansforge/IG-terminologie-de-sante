@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J24_ProfessionAuteurNote_CISIS 
 
  
-Profession de l'auteur de la note du cahier de liaison - CI-SIS 
+Profession de l’auteur de la note du cahier de liaison - CI-SIS 
 
  **References** 
 

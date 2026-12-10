@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R295_AgregatDisciplineEnseignNiv1 
 
  
-Agrégats de disciplines pour l'enseignement niveau 1 
+Agrégats de disciplines pour l’enseignement niveau 1 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J331 Type Act Sociale Regulee Finess 
 
  
-Jeu de valeurs FINESS reprenant les types d'activité sociale régulée 
+Jeu de valeurs FINESS reprenant les types d’activité sociale régulée 
 
  **References** 
 

@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J50_AccessibiliteLieu_ROR 
 
  
-Niveaux d'accessibilité d'un établissement recevant du public (ERP) - ROR 
+Niveaux d’accessibilité d’un établissement recevant du public (ERP) - ROR 
 
  **References** 
 

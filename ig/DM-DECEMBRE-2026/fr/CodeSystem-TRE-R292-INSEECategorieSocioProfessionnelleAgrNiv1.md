@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R292_INSEECategorieSocioProfessionnelleAgrNiv1 
 
  
-Codes de niveau 1 des catégories socio-professionnelles de l'INSEE 
+Codes de niveau 1 des catégories socio-professionnelles de l’INSEE 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

@@ -3,7 +3,7 @@
 ## ValueSet: Vs Tre R362 Type Budget All 
 
  
-Jeu de valeurs ALL contenant les types de budget associés aux Entités Géographiques d'Exercice (EGE) dans FINESS+. 
+Jeu de valeurs ALL contenant les types de budget associés aux Entités Géographiques d’Exercice (EGE) dans FINESS+. 
 
  **References** 
 

@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R248_ModeAcces 
 
  
-Mode d'accès pour accéder à un SI santé avec données patients 
+Mode d’accès pour accéder à un SI santé avec données patients 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

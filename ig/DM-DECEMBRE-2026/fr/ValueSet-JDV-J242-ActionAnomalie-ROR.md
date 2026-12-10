@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J242_ActionAnomalie_ROR 
 
  
-Action attendue dans le cadre de la gestion d'une anomalie de donnée dans le ROR 
+Action attendue dans le cadre de la gestion d’une anomalie de donnée dans le ROR 
 
  **References** 
 

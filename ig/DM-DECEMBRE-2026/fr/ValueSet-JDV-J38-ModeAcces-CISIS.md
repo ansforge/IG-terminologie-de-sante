@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J38_ModeAcces_CISIS 
 
  
-Mode d'accès pour accéder à un SI santé avec données patients - CI-SIS 
+Mode d’accès pour accéder à un SI santé avec données patients - CI-SIS 
 
  **References** 
 

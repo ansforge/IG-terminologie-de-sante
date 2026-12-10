@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J133_ActiviteSanitaireRegulee_RASS 
 
  
-Activités sanitaires soumises à une régulation de la part de l'ARS dans le RASS 
+Activités sanitaires soumises à une régulation de la part de l’ARS dans le RASS 
 
  **References** 
 

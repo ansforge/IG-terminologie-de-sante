@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R355_TypeIdentifiantOffre 
 
  
-Type d'identifiant de l'offre 
+Type d’identifiant de l’offre 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

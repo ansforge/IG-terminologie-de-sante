@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R429 Forme Reconnaissance Contractuelle 
 
  
-Formes des activités autorisées /exercées provenant d'E-CARS 
+Formes des activités autorisées /exercées provenant d’E-CARS 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

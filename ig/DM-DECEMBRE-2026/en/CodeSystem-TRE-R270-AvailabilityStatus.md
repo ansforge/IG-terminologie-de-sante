@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R270_AvailabilityStatus 
 
  
-Statut de l'objet 
+Statut de l’objet 
 
 This Code system is referenced in the definition of the following value sets:
 

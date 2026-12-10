@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R251_FonctionContact 
 
  
-Un titre, une position, une fonction de la personne contact dans l'organisation 
+Un titre, une position, une fonction de la personne contact dans l’organisation 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

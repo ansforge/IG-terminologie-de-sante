@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J191_TypeFermetureCapacite_ROR 
 
  
-Permet d'indiquer dans le ROR le statut de lits fermés, afin d'identifier le nombre de lits fermés qui peuvent être réactivés en cas de besoin et le nombre de ceux qui ne peuvent pas l'être 
+Permet d’indiquer dans le ROR le statut de lits fermés, afin d’identifier le nombre de lits fermés qui peuvent être réactivés en cas de besoin et le nombre de ceux qui ne peuvent pas l’être 
 
  **References** 
 

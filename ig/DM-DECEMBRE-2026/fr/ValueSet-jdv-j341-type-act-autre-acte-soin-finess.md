@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J341 Type Act Autre Acte Soin Finess 
 
  
-Jeu de valeurs FINESS reprenant les types d'activité pour les autres actes de soin 
+Jeu de valeurs FINESS reprenant les types d’activité pour les autres actes de soin 
 
  **References** 
 

@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R333_TypeFermetureCapacite 
 
  
-Permet d'indiquer le statut de lits fermés, afin d'identifier le nombre de lits fermés qui peuvent être réactivés en cas de besoin et le nombre de ceux qui ne peuvent pas l'être 
+Permet d’indiquer le statut de lits fermés, afin d’identifier le nombre de lits fermés qui peuvent être réactivés en cas de besoin et le nombre de ceux qui ne peuvent pas l’être 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

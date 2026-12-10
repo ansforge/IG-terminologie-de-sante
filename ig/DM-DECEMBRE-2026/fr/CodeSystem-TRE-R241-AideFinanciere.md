@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R241_AideFinanciere 
 
  
-Habilit. de l'EG permettant aux pers. accueillies d'avoir des aides financières 
+Habilit. de l’EG permettant aux pers. accueillies d’avoir des aides financières 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

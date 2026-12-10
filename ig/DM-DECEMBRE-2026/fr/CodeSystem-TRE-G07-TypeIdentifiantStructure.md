@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_G07_TypeIdentifiantStructure 
 
  
-Type d'identifiant de structure 
+Type d’identifiant de structure 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

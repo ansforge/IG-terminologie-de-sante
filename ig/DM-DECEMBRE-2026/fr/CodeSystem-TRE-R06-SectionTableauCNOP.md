@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R06_SectionTableauCNOP 
 
  
-Section du tableau de l'Ordre des Pharmaciens 
+Section du tableau de l’Ordre des Pharmaciens 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

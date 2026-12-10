@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J176_SituationVieQuotidienne_MDPH 
 
  
-Caractérise la situation de vie de la personne : vit seule ou avec d'autres 
+Caractérise la situation de vie de la personne : vit seule ou avec d’autres 
 
  **References** 
 

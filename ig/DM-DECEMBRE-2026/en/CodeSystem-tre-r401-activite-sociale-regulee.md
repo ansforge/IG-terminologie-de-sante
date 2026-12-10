@@ -5,8 +5,8 @@
  
 Cette TRE hiérarchique remplace les éléments suivants : TRE_R280-DisciplineEquipementSocial, TRE_R298-AgregatDisciplineEquipSocNiv1, TRE_R299-AgregatDisciplineEquipSocNiv2, TRE_R300-AgregatDisciplineEquipSocNiv3 et ASS_X14_AgregatDisciplineEquipementSocial. 
 Cette TRE possède des propriétés spécifiques : 
-1. Le niveau d'agrégat des ASOCR de 1 à 4 (du plus large au plus fin)
-1. Le parent d'un agrégat d'ASOCR ou d'une ASOCR
+1. Le niveau d’agrégat des ASOCR de 1 à 4 (du plus large au plus fin)
+1. Le parent d’un agrégat d’ASOCR ou d’une ASOCR
 1. Les relations nécessaires à la construction des JDV dynamiques associés
  
 

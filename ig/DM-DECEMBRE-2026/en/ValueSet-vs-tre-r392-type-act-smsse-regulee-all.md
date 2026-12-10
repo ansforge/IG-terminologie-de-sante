@@ -3,7 +3,7 @@
 ## ValueSet: Vs Tre R392 Type Act Smsse Regulee All 
 
  
-Jeu de valeurs ALL contenant l'ensemble des codes pour les types d'activitées SMSSE régulées 
+Jeu de valeurs ALL contenant l’ensemble des codes pour les types d’activitées SMSSE régulées 
 
  **References** 
 

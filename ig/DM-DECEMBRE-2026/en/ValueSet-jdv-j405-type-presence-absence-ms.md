@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J405 Type Presence Absence Ms 
 
  
-Déclaration du type de présence absence de l'usager lors d'un événement organisé par sa structure de rattachement. 
+Déclaration du type de présence absence de l’usager lors d’un événement organisé par sa structure de rattachement. 
 
  **References** 
 

@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R324_BesoinSoutienProjetProfessionnel 
 
  
-Cette nomenclature permet de préciser le besoin du demandeur quant à l'établissement de son ou ses projet(s) professionnel(s) 
+Cette nomenclature permet de préciser le besoin du demandeur quant à l’établissement de son ou ses projet(s) professionnel(s) 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

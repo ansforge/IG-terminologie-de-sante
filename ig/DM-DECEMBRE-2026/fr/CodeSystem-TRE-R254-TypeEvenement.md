@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R254_TypeEvenement 
 
  
-Liste de types d'évènement 
+Liste de types d’évènement 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R261_AutreSalarieStructureSante 
 
  
-Autre salariés d'une structure de santé 
+Autre salariés d’une structure de santé 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

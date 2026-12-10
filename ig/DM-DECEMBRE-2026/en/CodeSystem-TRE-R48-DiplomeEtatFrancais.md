@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R48_DiplomeEtatFrancais 
 
  
-Diplôme de l'Etat français 
+Diplôme de l’Etat français 
 
 This Code system is referenced in the definition of the following value sets:
 

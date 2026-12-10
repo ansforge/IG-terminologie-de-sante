@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R423 Type Presence Absence 
 
  
-Déclaration du type de présence absence de l'usager lors d'un événement organisé par sa structure de rattachement. 
+Déclaration du type de présence absence de l’usager lors d’un événement organisé par sa structure de rattachement. 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

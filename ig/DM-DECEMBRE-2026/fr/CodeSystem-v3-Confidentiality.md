@@ -3,7 +3,7 @@
 ## CodeSystem: Confidentiality 
 
  
-A set of codes specifying the security classification of acts and roles in accordance with the definition for concept domain "Confidentiality". 
+A set of codes specifying the security classification of acts and roles in accordance with the definition for concept domain “Confidentiality”. 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

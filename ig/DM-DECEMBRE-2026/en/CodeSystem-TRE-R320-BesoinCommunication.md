@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R320_BesoinCommunication 
 
  
-Caractérise les besoins d'aide de la personne en matière de scolarité, en lien avec la communication 
+Caractérise les besoins d’aide de la personne en matière de scolarité, en lien avec la communication 
 
 This Code system is referenced in the definition of the following value sets:
 

@@ -3,7 +3,7 @@
 ## CodeSystem: TRE R02 Secteur Activite 
 
  
-Le secteur d'activité de santé est une donnée RPPS et correspond au type de service fourni par une structure. Il sert principalement à déterminer les propriétés de facturation des professionnels de ces structures vis-à-vis de l'assurance maladie 
+Le secteur d’activité de santé est une donnée RPPS et correspond au type de service fourni par une structure. Il sert principalement à déterminer les propriétés de facturation des professionnels de ces structures vis-à-vis de l’assurance maladie 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -1561,6 +1561,7 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "SA67",
     "display" : "Lieu de soins non programmés",
+    "definition" : "Un lieu de soins non programmés est un lieu fixe dédié à la médecine générale, ouvert uniquement pendant les périodes de permanence des soins : soirées, nuits, week-ends et jours fériés.",
     "designation" : [{
       "language" : "fr-FR",
       "use" : {

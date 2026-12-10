@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J27_GroupeTarifaireDependance_ROR 
 
  
-Niveau de dépendance associé à un tarif d'un ESMS - ROR 
+Niveau de dépendance associé à un tarif d’un ESMS - ROR 
 
  **References** 
 

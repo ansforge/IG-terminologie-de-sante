@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R323_BesoinScolarite 
 
  
-Caractérise les besoins d'aide de la personne en matière de scolarité, en lien avec les apprentissages 
+Caractérise les besoins d’aide de la personne en matière de scolarité, en lien avec les apprentissages 
 
 This Code system is referenced in the definition of the following value sets:
 

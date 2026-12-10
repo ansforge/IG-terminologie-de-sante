@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R250_ConditionTarifaire 
 
  
-Les conditions d'accès à un tarif modulé 
+Les conditions d’accès à un tarif modulé 
 
 This Code system is referenced in the definition of the following value sets:
 

@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R354_TypeIdentifiantRessourceOperationnelle 
 
  
-Type d'identifiant des ressources opérationnelles 
+Type d’identifiant des ressources opérationnelles 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

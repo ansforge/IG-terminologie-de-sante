@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J124_Commune 
 
  
-Toute la nomenclature des codes actuels communes auquel on ajoute le code applicatif "Non renseigné" 
+Toute la nomenclature des codes actuels communes auquel on ajoute le code applicatif “Non renseigné” 
 
  **References** 
 

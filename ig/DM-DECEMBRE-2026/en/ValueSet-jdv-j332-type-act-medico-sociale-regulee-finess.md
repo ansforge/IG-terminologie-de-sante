@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J332 Type Act Medico Sociale Regulee Finess 
 
  
-Jeu de valeurs FINESS reprenant les types d'activité médico sociale régulée 
+Jeu de valeurs FINESS reprenant les types d’activité médico sociale régulée 
 
  **References** 
 

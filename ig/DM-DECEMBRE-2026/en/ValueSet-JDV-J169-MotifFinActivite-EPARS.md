@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J169_MotifFinActivite_EPARS 
 
  
-Motifs de fin d'activités pour EPARS 
+Motifs de fin d’activités pour EPARS 
 
  **References** 
 

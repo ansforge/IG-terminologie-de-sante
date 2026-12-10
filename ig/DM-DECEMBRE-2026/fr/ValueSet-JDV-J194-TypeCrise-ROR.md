@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J194_TypeCrise_ROR 
 
  
-Permet d'indiquer dans le ROR le type de crise qui permet de mobiliser le nombre de lits supplémentaires décrits 
+Permet d’indiquer dans le ROR le type de crise qui permet de mobiliser le nombre de lits supplémentaires décrits 
 
  **References** 
 

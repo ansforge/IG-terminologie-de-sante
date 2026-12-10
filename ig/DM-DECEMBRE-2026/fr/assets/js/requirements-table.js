@@ -40,6 +40,31 @@ $(function () {
     return text.replace(/\s+/g, " ").trim();
   }
 
+  /* The text of each part of a cell, split at its <br/> elements. Read from the DOM: never turn the cell's
+     content back into html and parse it again - text such as &lt;img onerror=..&gt; would become markup, and
+     splitting serialized html can cut through an attribute */
+  function cellParts($cell) {
+    const parts = [];
+    let current = "";
+    function walk(node) {
+      for (const c of node.childNodes) {
+        if (c.nodeType === Node.ELEMENT_NODE && c.nodeName.toLowerCase() === "br") {
+          parts.push(current);
+          current = "";
+        } else if (c.nodeType === Node.TEXT_NODE) {
+          current += c.nodeValue;
+        } else if (c.nodeType === Node.ELEMENT_NODE) {
+          walk(c);
+        }
+      }
+    }
+    if ($cell.length) {
+      walk($cell[0]);
+    }
+    parts.push(current);
+    return parts;
+  }
+
   function applyFilters() {
 
     const idFilter   = normalize($("input[name='filterid']").val() || "").toLowerCase();
@@ -79,10 +104,8 @@ $(function () {
       const hasConditionalX = /\bX\b/.test(condText);
 
       /* Extract expectation tokens (split on <br/>) */
-      const rowExpectations = $cells.eq(colExpect)
-        .html()
-        .split(/<br\s*\/?>/i)
-        .map(e => normalize($("<div>").html(e).text()))
+      const rowExpectations = cellParts($cells.eq(colExpect))
+        .map(e => normalize(e))
         .filter(Boolean);
 
       /* Extract actors (exact anchor match) */
@@ -95,10 +118,8 @@ $(function () {
       /* Extract categories (exact tokens) */
       rowCategories = [];
       if (colCat != -1) {
-        rowCategories = $cells.eq(colCat)
-          .text()
-          .split(/<br\s*\/?>/i)
-          .map(c => $("<div>").html(c).text().trim())
+        rowCategories = cellParts($cells.eq(colCat))
+          .map(c => c.trim())
           .filter(Boolean);
       }
 

@@ -7,10 +7,7 @@ Nomenclature hiérarchique des engagements associés dans FINESS+ aux Personnes 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [Jdv J293 Type Engagement Finess](ValueSet-jdv-j293-type-engagement-finess.md)
-* [Jdv J314 Engagement Finess](ValueSet-jdv-j314-engagement-finess.md)
-* [Jdv J372 Convention Rass](ValueSet-jdv-j372-convention-rass.md)
-* [Jdv J408 Orientation Ms](ValueSet-jdv-j408-orientation-ms.md)
+* Cette terminologie de référence (CodeSystem) n'est pas utilisée ici; elle peut être utilisée ailleurs (par exemple spécifications et/ou implémentations qui utilisent ce contenu)
 
 -------
 
@@ -36,7 +33,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
       "start" : "2025-07-16T12:00:00+01:00"
     }
   }],
-  "url" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r395-engagement",
+  "url" : "http://hl7.org/fhir/us/example/CodeSystem/tre-r395-engagement",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.6.1.376"

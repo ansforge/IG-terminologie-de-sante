@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J387 Role Participant Ms 
 
  
-Rôle du participant vis à vis de l'événement (mandataire judiciaire, structure en charge de l'événement). 
+Rôle du participant vis à vis de l’événement (mandataire judiciaire, structure en charge de l’événement). 
 
  **References** 
 

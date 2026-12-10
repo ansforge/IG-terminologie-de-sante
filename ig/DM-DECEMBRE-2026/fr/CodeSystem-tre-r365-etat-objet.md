@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R365 Etat Objet 
 
  
-Nomenclature des états élémentaires d'un objet du MOS organisés en etat actifs et en etats inactifs. Remarque : Cette nomenclature est initialisée avec les états que peuvent porter les entités et activités FINESS+ 
+Nomenclature des états élémentaires d’un objet du MOS organisés en etat actifs et en etats inactifs. Remarque : Cette nomenclature est initialisée avec les états que peuvent porter les entités et activités FINESS+ 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

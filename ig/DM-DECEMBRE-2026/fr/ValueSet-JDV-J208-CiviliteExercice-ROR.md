@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J208_CiviliteExercice_ROR 
 
  
-Civilité d'exercice 
+Civilité d’exercice 
 
  **References** 
 

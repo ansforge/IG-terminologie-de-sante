@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J92_MotifFinActivite_RASS 
 
  
-Motifs de fin d'activité d'un professionnel du RASS 
+Motifs de fin d’activité d’un professionnel du RASS 
 
  **References** 
 

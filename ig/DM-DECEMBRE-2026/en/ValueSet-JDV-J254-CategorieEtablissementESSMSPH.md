@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J254_CategorieEtablissementESSMSPH 
 
  
-Liste les catégories d'établissements ESSMS (Etablissement ou Service Social ou Médico-Social) pour les personnes porteurs d'handicap 
+Liste les catégories d’établissements ESSMS (Etablissement ou Service Social ou Médico-Social) pour les personnes porteurs d’handicap 
 
  **References** 
 

@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R329_NatureCapacite 
 
  
-Permet d'indiquer si la capacité est exprimée en lits ou en places 
+Permet d’indiquer si la capacité est exprimée en lits ou en places 
 
 This Code system is referenced in the definition of the following value sets:
 

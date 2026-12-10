@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R227_ChampActivite 
 
  
-Champ d'activité 
+Champ d’activité 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

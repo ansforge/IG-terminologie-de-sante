@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J75_TypeAutorisation_RASS 
 
  
-Type d'autorisation d'exercice pour accès à l'exercice de la profession du RASS 
+Type d’autorisation d’exercice pour accès à l’exercice de la profession du RASS 
 
  **References** 
 

@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R274_ActiviteSanitaireRegulee 
 
  
-Activités sanitaires soumises à une régulation de la part de l'ARS 
+Activités sanitaires soumises à une régulation de la part de l’ARS 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

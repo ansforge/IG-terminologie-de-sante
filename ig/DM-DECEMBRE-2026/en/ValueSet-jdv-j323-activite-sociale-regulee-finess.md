@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J323 Activite Sociale Regulee Finess 
 
  
-Ce JDV contient toute les ASOCR hors agrégat (JDV créé à l'image de l'ancienne TRE_R280-DisciplineEquipementSocial) 
+Ce JDV contient toute les ASOCR hors agrégat (JDV créé à l’image de l’ancienne TRE_R280-DisciplineEquipementSocial) 
 
  **References** 
 

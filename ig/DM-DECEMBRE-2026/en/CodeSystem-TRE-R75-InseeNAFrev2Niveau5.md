@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R75_InseeNAFrev2Niveau5 
 
  
-Sous-classes de la Nomenclature d'Activités Française - INSEE 
+Sous-classes de la Nomenclature d’Activités Française - INSEE 
 
 This Code system is referenced in the definition of the following value sets:
 

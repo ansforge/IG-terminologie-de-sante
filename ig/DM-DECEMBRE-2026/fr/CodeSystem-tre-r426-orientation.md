@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R426 Orientation 
 
  
-Orientation vers un Service d'éducation spéciale et de soins à domicile (SESSAD) ou vers un Service d'accompagnement familial et d'éducation précoce (SAFEP) 
+Orientation vers un Service d’éducation spéciale et de soins à domicile (SESSAD) ou vers un Service d’accompagnement familial et d’éducation précoce (SAFEP) 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

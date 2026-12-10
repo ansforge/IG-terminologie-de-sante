@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R298_AgregatDisciplineEquipSocNiv1 
 
  
-Agrégats de disciplines d'équipement pour le social niveau 1 
+Agrégats de disciplines d’équipement pour le social niveau 1 
 
 This Code system is referenced in the definition of the following value sets:
 

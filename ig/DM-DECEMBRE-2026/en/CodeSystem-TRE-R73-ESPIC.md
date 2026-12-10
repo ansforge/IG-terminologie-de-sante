@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R73_ESPIC 
 
  
-Etablissement de santé privé d'intérêt collectif 
+Etablissement de santé privé d’intérêt collectif 
 
 This Code system is referenced in the definition of the following value sets:
 

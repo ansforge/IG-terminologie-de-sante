@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J318 Activite Enseignement Regulee Finess 
 
  
-Ce JDV contient toutes les AER hors agrégat (JDV créé à l'image de l'ancienne TRE_R281-DisciplineEnseignement) 
+Ce JDV contient toutes les AER hors agrégat (JDV créé à l’image de l’ancienne TRE_R281-DisciplineEnseignement) 
 
  **References** 
 

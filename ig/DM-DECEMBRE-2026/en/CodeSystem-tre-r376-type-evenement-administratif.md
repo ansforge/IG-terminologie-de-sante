@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R376 Type Evenement Administratif 
 
  
-Nomenclature des événements administratifs pertinents pour un cycle de vie d'un Objet de Santé (du MOS) Remarque : Cette nomenclature est initialisée avec les évenements affectant le cycle de vie des entités et activités enregistrées dans FINESS+ 
+Nomenclature des événements administratifs pertinents pour un cycle de vie d’un Objet de Santé (du MOS) Remarque : Cette nomenclature est initialisée avec les évenements affectant le cycle de vie des entités et activités enregistrées dans FINESS+ 
 
 This Code system is referenced in the definition of the following value sets:
 

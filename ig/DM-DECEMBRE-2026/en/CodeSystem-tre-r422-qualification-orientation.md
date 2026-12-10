@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R422 Qualification Orientation 
 
  
-La qualification de l'orientation peut être cible ou alternative. 
+La qualification de l’orientation peut être cible ou alternative. 
 
 This Code system is referenced in the definition of the following value sets:
 

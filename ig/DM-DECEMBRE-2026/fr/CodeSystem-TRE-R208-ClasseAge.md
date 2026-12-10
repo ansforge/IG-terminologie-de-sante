@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R208_ClasseAge 
 
  
-Classe d'âge 
+Classe d’âge 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

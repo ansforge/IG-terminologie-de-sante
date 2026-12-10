@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J134_FormeActivite_RASS 
 
  
-Type d'organisation de prise en charge du RASS 
+Type d’organisation de prise en charge du RASS 
 
  **References** 
 

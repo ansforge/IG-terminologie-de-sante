@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R97_DroitExerciceCompl 
 
  
-Droit d'exercice complémentaire 
+Droit d’exercice complémentaire 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

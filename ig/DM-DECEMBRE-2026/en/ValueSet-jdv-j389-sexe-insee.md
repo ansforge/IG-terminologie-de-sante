@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J389 Sexe Insee 
 
  
-Liste de valeurs du code Sexe issues de l'INSEE pour le RPPS 
+Liste de valeurs du code Sexe issues de l’INSEE pour le RPPS 
 
  **References** 
 

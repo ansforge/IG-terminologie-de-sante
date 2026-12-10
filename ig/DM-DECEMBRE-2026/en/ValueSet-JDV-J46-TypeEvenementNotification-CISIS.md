@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J46_TypeEvenementNotification_CISIS 
 
  
-Liste de types d'évènement pour lesquels une notification est possible 
+Liste de types d’évènement pour lesquels une notification est possible 
 
  **References** 
 

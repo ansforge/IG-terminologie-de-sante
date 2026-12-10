@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J177_BesoinAideMobilite_MDPH 
 
  
-La personne a besoin d'aide pour se déplacer à l'intérieur de son domicile 
+La personne a besoin d’aide pour se déplacer à l’intérieur de son domicile 
 
  **References** 
 

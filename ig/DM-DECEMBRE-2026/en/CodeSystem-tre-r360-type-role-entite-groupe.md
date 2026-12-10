@@ -164,7 +164,7 @@ This Code system is referenced in the definition of the following value sets:
         "system" : "http://snomed.info/sct",
         "code" : "900000000000013009"
       },
-      "value" : "Entité Porteuse"
+      "value" : "Porteuse"
     }],
     "property" : [{
       "code" : "dateValid",

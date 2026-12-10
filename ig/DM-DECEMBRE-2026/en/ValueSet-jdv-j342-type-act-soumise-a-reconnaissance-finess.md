@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J342 Type Act Soumise A Reconnaissance Finess 
 
  
-Jeu de valeurs FINESS reprenant les types d'activité soumise à reconnaissance 
+Jeu de valeurs FINESS reprenant les types d’activité soumise à reconnaissance 
 
  **References** 
 

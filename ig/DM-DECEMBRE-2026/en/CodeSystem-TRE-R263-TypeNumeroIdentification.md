@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R263_TypeNumeroIdentification 
 
  
-Type de numéro d'identification 
+Type de numéro d’identification 
 
 This Code system is referenced in the definition of the following value sets:
 

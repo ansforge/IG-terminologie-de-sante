@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J96_TypeActiviteLiberale_RASS 
 
  
-Types d'activité libérale des professionnels du RASS 
+Types d’activité libérale des professionnels du RASS 
 
  **References** 
 

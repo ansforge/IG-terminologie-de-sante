@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J22_RestrictionAudienceVIHF_CISIS 
 
  
-Restriction d'audience pour les traces des VIHF 
+Restriction d’audience pour les traces des VIHF 
 
  **References** 
 

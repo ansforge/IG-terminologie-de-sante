@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R303_HL7v3AdministrativeGender 
 
  
-Sexe d'une personne utilisée à des fins administratives (par opposition au sexe clinique) repris de la terminologie HL7 v3 AdministrativeGender (https://www.hl7.org/fhir/v3/AdministrativeGender/cs.html) 
+Sexe d’une personne utilisée à des fins administratives (par opposition au sexe clinique) repris de la terminologie HL7 v3 AdministrativeGender (https://www.hl7.org/fhir/v3/AdministrativeGender/cs.html) 
 
 This Code system is referenced in the definition of the following value sets:
 

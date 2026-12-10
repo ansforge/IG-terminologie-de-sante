@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J122_Profession_ENREG 
 
  
-Liste des professions autorisées dans ENREG Cette liste ne doit contenir qu'une professions définie comme profession par défaut pour les professionnels caractérisés par leur rôle. 
+Liste des professions autorisées dans ENREG Cette liste ne doit contenir qu’une professions définie comme profession par défaut pour les professionnels caractérisés par leur rôle. 
 
  **References** 
 

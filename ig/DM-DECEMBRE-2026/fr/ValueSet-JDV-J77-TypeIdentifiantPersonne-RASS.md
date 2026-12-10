@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J77_TypeIdentifiantPersonne_RASS 
 
  
-Type d'identifiant national de personne physique du RASS 
+Type d’identifiant national de personne physique du RASS 
 
  **References** 
 

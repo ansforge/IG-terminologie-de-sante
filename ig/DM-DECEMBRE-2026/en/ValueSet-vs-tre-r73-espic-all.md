@@ -3,7 +3,7 @@
 ## ValueSet: Vs Tre R73 Espic All 
 
  
-Jeu de valeurs ALL contenant tous les établissements de santé privés d'intérêt collectif 
+Jeu de valeurs ALL contenant tous les établissements de santé privés d’intérêt collectif 
 
  **References** 
 

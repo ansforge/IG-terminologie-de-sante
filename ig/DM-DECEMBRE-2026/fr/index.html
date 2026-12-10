@@ -224,7 +224,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td style="text-align: right;border-left-style: hidden" title="Activez ceci pour voir les modifications depuis la dernière version officielle">
         <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Surligner les changements ?</label>
   
-        <input style="margin:0" type="checkbox" id="showChanges" onchange="toggleChanges()"/>
+        <input style="margin:0" type="checkbox" id="showChanges" data-fhir-action="toggle-changes"/>
   
       </span>
       </td>
@@ -244,7 +244,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           
 
             à date du 
-2026-12-09
+2026-12-10
 
           
         
@@ -287,7 +287,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 </div>
 
-<p>Dans ce guide, nous retrouvons l'ensemble des terminologies de santé et jeux de valeurs plubliés par l'ANS :</p>
+<p>Dans ce guide, nous retrouvons l’ensemble des terminologies de santé et jeux de valeurs plubliés par l’ANS :</p>
 <ul>
   <li>NOS</li>
   <li>SMT</li>
@@ -300,10 +300,10 @@ Les terminologies de référence retenues dans le contexte français sont très 
 
 <p>Il est cependant possible, pour des raisons de non-disponibilité ou de non-utilisation sur le territoire français, que la terminologie de référence en France soit différente que celle choisie au niveau international.</p>
 
-<p>Par exemple, le codage des actes médicaux en France s'appuie très largement sur la CCAM.
-Cette terminologie est une terminologie française et  n'est donc  pas celle qui a été choisie par les autres pays à l'international.</p>
+<p>Par exemple, le codage des actes médicaux en France s’appuie très largement sur la CCAM.
+Cette terminologie est une terminologie française et  n’est donc  pas celle qui a été choisie par les autres pays à l’international.</p>
 
-<p>Le Centre de terminologies de Santé (CGTS) de l'ANS est l'entité définissant les terminologies de références en concertation avec l'écosystème français et international. L'objectif est bien d'harmoniser les terminologies utilisées en France et à l'international.</p>
+<p>Le Centre de terminologies de Santé (CGTS) de l’ANS est l’entité définissant les terminologies de références en concertation avec l’écosystème français et international. L’objectif est bien d’harmoniser les terminologies utilisées en France et à l’international.</p>
 
 <h3 id="terminologies-et-jeux-de-valeurs">Terminologies et jeux de valeurs</h3>
 
@@ -312,13 +312,13 @@ Cette terminologie est une terminologie française et  n'est donc  pas celle qui
 <h3 id="publication-des-terminologies-et-jeux-de-valeurs">Publication des terminologies et jeux de valeurs</h3>
 
 <p>Les terminologies utilisées dans les spécifications CI-SIS sont pour la majorité publiées sur le Serveur Multi-Terminologies (SMT) de l’ANS : <a href="https://smt.esante.gouv.fr/">https://smt.esante.gouv.fr/</a>
-Pour les terminologies qui ne sont pas publiées dans le SMT, se renseigner auprès de l'unité de production.</p>
+Pour les terminologies qui ne sont pas publiées dans le SMT, se renseigner auprès de l’unité de production.</p>
 
 <p>Les jeux de valeurs utilisées dans les spécifications CI-SIS sont publiés sur cet IG.</p>
 
 <h3 id="les-nomenclatures-des-objets-de-santé-nos">Les Nomenclatures des Objets de Santé (NOS)</h3>
 
-<p>Les NOS de l'ANS reposent sur un système de codification (code et libellé) permettant de décrire des domaines de valeurs de certains attributs des classes du Modèle des Objets de Santé (MOS).</p>
+<p>Les NOS de l’ANS reposent sur un système de codification (code et libellé) permettant de décrire des domaines de valeurs de certains attributs des classes du Modèle des Objets de Santé (MOS).</p>
 
 <p>Suivant de près le périmètre du MOS, l’ensemble des NOS évolue au fil des projets pour prendre en compte le vocabulaire du secteur sanitaire, des spécificités du secteur médico-administratif, médico-social et social.</p>
 
@@ -331,17 +331,17 @@ Pour les terminologies qui ne sont pas publiées dans le SMT, se renseigner aupr
     </ul>
   </li>
   <li>Les jeux de valeurs (JDV), nomenclatures constituées de codes extraits d’une ou plusieurs TRE.</li>
-  <li>Les tables d'association (ASS), tables assurant la correspondance entre les codes issus d'au moins deux TRE/JDV.</li>
+  <li>Les tables d’association (ASS), tables assurant la correspondance entre les codes issus d’au moins deux TRE/JDV.</li>
 </ul>
 
-<p>Les NOS, référencées dans le MOS et dans les volets du CI-SIS, sont mises à disposition du public via le site de l'ANS à l'adresse https://mos.esante.gouv.fr/NOS/</p>
+<p>Les NOS, référencées dans le MOS et dans les volets du CI-SIS, sont mises à disposition du public via le site de l’ANS à l’adresse https://mos.esante.gouv.fr/NOS/</p>
 
 <h3 id="le-serveur-multi-terminologies-smt">Le Serveur Multi Terminologies (SMT)</h3>
 
-<p>Le SMT de l'ANS est un espace d'hébergement et de gestion des terminologies de référence propres à l'ANS ou externes et offre :</p>
+<p>Le SMT de l’ANS est un espace d’hébergement et de gestion des terminologies de référence propres à l’ANS ou externes et offre :</p>
 
 <ul>
-  <li>Un point d'entrée unique et institutionnel à destination des professionnels et du grand publique</li>
+  <li>Un point d’entrée unique et institutionnel à destination des professionnels et du grand publique</li>
   <li>Plusieurs outils et services :
     <ul>
       <li>Un catalogue de terminologies standardisées s’appuyant sur les critères du web sémantique</li>
@@ -354,7 +354,7 @@ Pour les terminologies qui ne sont pas publiées dans le SMT, se renseigner aupr
   </li>
 </ul>
 
-<p>Le SMT est accessible via le site de l'ANS à l'adresse https://industriels.esante.gouv.fr/produits-et-services/smt-serveur-multi-terminologies</p>
+<p>Le SMT est accessible via le site de l’ANS à l’adresse https://industriels.esante.gouv.fr/produits-et-services/smt-serveur-multi-terminologies</p>
 
 <p>Les terminologies publiées sur le SMT et les jeux de valeurs sont accessibles au format FHIR via :</p>
 
@@ -591,8 +591,8 @@ Pour les terminologies qui ne sont pas publiées dans le SMT, se renseigner aupr
           IG © 2020+ <a style="color:var(--footer-hyperlink-text-color)" href="https://esante.gouv.fr">ANS</a>.  
           Le package ans.fr.terminologies#1.15.0 est basé sur <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Date de génération : 
-  <span title="2026-12-09 13:39:00 +0000">
-    2026-12-09
+  <span title="2026-12-10 14:29:00 +0000">
+    2026-12-10
   </span>
 
           <br/>

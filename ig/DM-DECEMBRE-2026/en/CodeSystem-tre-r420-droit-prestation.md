@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R420 Droit Prestation 
 
  
-Catégorie et type de droit et prestation caractérisant la décision d'orientation. 
+Catégorie et type de droit et prestation caractérisant la décision d’orientation. 
 
 This Code system is referenced in the definition of the following value sets:
 

@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J320 Activite Enseignement Regulee Niv2 Finess 
 
  
-Jeu de valeurs FINESS contenant les activités d'enseignement régulées de niveau 2 
+Jeu de valeurs FINESS contenant les activités d’enseignement régulées de niveau 2 
 
  **References** 
 

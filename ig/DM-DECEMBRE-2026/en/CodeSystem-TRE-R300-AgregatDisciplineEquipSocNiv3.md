@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R300_AgregatDisciplineEquipSocNiv3 
 
  
-Agrégats de disciplines d'équipement pour le social niveau 3 
+Agrégats de disciplines d’équipement pour le social niveau 3 
 
 This Code system is referenced in the definition of the following value sets:
 

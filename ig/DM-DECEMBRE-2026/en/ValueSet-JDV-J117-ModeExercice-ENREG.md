@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J117_ModeExercice_ENREG 
 
  
-Mode d'exercice pour ENREG 
+Mode d’exercice pour ENREG 
 
  **References** 
 

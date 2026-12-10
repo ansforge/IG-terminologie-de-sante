@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J367 Type Projet Personnalise Ms 
 
  
-Cette nomenclature donne le type de projet personnalisé qui est un document co-construit par l'usager, son entourage familial et professionnel du médico-social. 
+Cette nomenclature donne le type de projet personnalisé qui est un document co-construit par l’usager, son entourage familial et professionnel du médico-social. 
 
  **References** 
 

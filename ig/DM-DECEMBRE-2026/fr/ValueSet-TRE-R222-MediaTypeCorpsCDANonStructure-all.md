@@ -3,7 +3,7 @@
 ## ValueSet: JDV-MediaTypeCorpsCDANonStructure 
 
  
-JDV avec l'ensemble des codes actifs de la TRE_R222_MediaTypeCorpsCDANonStructure 
+JDV avec l’ensemble des codes actifs de la TRE_R222_MediaTypeCorpsCDANonStructure 
 
  **References** 
 

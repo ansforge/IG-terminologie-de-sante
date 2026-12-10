@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R18_DisciplineAutorisation 
 
  
-Discipline d'autorisation 
+Discipline d’autorisation 
 
 This Code system is referenced in the definition of the following value sets:
 

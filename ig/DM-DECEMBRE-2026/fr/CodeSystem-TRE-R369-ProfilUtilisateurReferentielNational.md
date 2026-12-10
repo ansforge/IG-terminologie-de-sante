@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R369_ProfilUtilisateurReferentielNational 
 
  
-Profils utilisateur d'un référentiel national 
+Profils utilisateur d’un référentiel national 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R337_AffectationTemporaire 
 
  
-Permet d'indiquer la réservation de tout ou partie des lits d'une zone d'hébergement pour des patients selon qu'ils soient -ou non- concernés par une pathologie (Covid+, Covid-, …) ou un évènement (catastrophe naturelle, attentat, …) 
+Permet d’indiquer la réservation de tout ou partie des lits d’une zone d’hébergement pour des patients selon qu’ils soient -ou non- concernés par une pathologie (Covid+, Covid-, …) ou un évènement (catastrophe naturelle, attentat, …) 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

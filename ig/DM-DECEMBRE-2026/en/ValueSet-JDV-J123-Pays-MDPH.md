@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J123_Pays_MDPH 
 
  
-Toute la nomenclature des codes pays auquel on ajoute le code applicatif r "non renseigné" 
+Toute la nomenclature des codes pays auquel on ajoute le code applicatif r “non renseigné” 
 
  **References** 
 

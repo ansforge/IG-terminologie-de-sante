@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J129_CategorieEtablissement_RASS 
 
  
-Catégorie d'établissement du RASS 
+Catégorie d’établissement du RASS 
 
  **References** 
 

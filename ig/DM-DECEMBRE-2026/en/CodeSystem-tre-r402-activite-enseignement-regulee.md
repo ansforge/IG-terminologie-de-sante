@@ -3,7 +3,7 @@
 ## CodeSystem: Tre R402 Activite Enseignement Regulee 
 
  
-Liste des activités d'enseignement régulées organisée en 3 niveaux d'agrégation. Annule et remplace les anciennes TRE xxxEnseignement 
+Liste des activités d’enseignement régulées organisée en 3 niveaux d’agrégation. Annule et remplace les anciennes TRE xxxEnseignement 
 
 This Code system is referenced in the definition of the following value sets:
 

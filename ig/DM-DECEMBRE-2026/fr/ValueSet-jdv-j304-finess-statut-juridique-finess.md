@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J304 Finess Statut Juridique Finess 
 
  
-Ce JDV comporte tous les status juridiques hors agrégat (JDV créé à l'image de l'ancienne TRE_R72-FinessStatutJuridique) 
+Ce JDV comporte tous les status juridiques hors agrégat (JDV créé à l’image de l’ancienne TRE_R72-FinessStatutJuridique) 
 
  **References** 
 

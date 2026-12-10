@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R84_ProfilAccesAnnuaire_MSSante 
 
  
-Profil d'accès à l'annuaire MSSante 
+Profil d’accès à l’annuaire MSSante 
 
 This Code system is referenced in the definition of the following value sets:
 

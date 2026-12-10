@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J221_NatureContact_ROR 
 
  
-Un service ou un guichet assurant le contact au sein de l'organisation 
+Un service ou un guichet assurant le contact au sein de l’organisation 
 
  **References** 
 

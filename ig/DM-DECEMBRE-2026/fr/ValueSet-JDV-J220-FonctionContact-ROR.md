@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J220_FonctionContact_ROR 
 
  
-Un titre, une position, une fonction de la personne contact dans l'organisation 
+Un titre, une position, une fonction de la personne contact dans l’organisation 
 
  **References** 
 

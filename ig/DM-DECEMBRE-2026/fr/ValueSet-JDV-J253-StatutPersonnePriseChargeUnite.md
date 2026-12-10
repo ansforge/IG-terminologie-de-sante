@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J253_StatutPersonnePriseChargeUnite 
 
  
-Statut de la personne prise en charge au sein d'une unité 
+Statut de la personne prise en charge au sein d’une unité 
 
  **References** 
 

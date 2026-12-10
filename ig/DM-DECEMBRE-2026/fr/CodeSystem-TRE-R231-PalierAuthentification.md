@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R231_PalierAuthentification 
 
  
-Paliers des référentiels d'authentification de la PGSSI-S 
+Paliers des référentiels d’authentification de la PGSSI-S 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

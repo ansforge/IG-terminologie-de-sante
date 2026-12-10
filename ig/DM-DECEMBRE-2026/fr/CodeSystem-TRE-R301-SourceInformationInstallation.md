@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R301_SourceInformationInstallation 
 
  
-Sources d'information possible concernant l'installation de l'activité sociale 
+Sources d’information possible concernant l’installation de l’activité sociale 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 

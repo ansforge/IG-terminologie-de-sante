@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J217_ModeExercice_ROR 
 
  
-Mode d'exercice 
+Mode d’exercice 
 
  **References** 
 

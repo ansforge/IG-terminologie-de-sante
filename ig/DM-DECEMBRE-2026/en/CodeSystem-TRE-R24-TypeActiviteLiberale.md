@@ -3,7 +3,7 @@
 ## CodeSystem: TRE_R24_TypeActiviteLiberale 
 
  
-Type d'activité libérale 
+Type d’activité libérale 
 
 This Code system is referenced in the definition of the following value sets:
 

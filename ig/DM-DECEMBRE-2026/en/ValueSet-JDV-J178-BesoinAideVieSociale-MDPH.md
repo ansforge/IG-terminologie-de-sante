@@ -3,7 +3,7 @@
 ## ValueSet: JDV_J178_BesoinAideVieSociale_MDPH 
 
  
-Caractérise les besoins d'aide de la personne en matière de vie sociale 
+Caractérise les besoins d’aide de la personne en matière de vie sociale 
 
  **References** 
 

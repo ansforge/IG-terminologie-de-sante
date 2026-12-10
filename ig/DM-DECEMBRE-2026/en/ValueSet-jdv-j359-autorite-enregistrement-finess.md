@@ -3,7 +3,7 @@
 ## ValueSet: Jdv J359 Autorite Enregistrement Finess 
 
  
-Jeu de valeurs FINESS contenant les autorité d'enregistrement pour Finess 
+Jeu de valeurs FINESS contenant les autorité d’enregistrement pour Finess 
 
  **References** 
 
