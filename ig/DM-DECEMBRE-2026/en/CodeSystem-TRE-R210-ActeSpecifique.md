@@ -2,9 +2,6 @@
 
 ## CodeSystem: TRE_R210_ActeSpecifique 
 
- 
-Action menée par un ou plusieurs acteur(s) de santé dans le cadre d’une activité. Cet acte peut correspondre à une technique spécialisée ou traduire une expertise discriminante dans le parcours de santé. 
-
 This Code system is referenced in the definition of the following value sets:
 
 * [JDV_J16_ActeSpecifique_ROR](ValueSet-JDV-J16-ActeSpecifique-ROR.md)
@@ -38,7 +35,6 @@ This Code system is referenced in the definition of the following value sets:
   "experimental" : false,
   "date" : "2026-11-02T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
-  "description" : "Action menée par un ou plusieurs acteur(s) de santé dans le cadre d'une activité. Cet acte peut correspondre à une technique spécialisée ou traduire une expertise discriminante dans le parcours de santé.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -31524,7 +31520,7 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "1672",
     "display" : "Préparation des doses à administrer (PDA)",
-    "definition" : "C'est un acte pharmaceutique consistant à conditionner individuellement, par prise et par patient, l'ensemble des médicaments d'une ordonnance sur une période donnée, afin de sécuriser la prise et favoriser l'observance. Elle est réalisée sous la responsabilité du pharmacien et constitue une composante de l'acte de dispensation.",
+    "definition" : "C'est un acte pharmaceutique consistant à conditionner individuellement, par prise et par patient, l'ensemble des médicaments d'une ordonnance sur une période donnée, afin de sécuriser la prise et favoriser l'observance. Elle est réalisée sous la responsabilité du pharmacien et constitue une composante de l'acte de dispensation. ",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-06-29T12:00:00+01:00"
@@ -31826,6 +31822,9 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "1688",
     "display" : "Remise du kit de dépistage du cancer colorectal",
+    "designation" : [{
+      "language" : "fr-FR"
+    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-06-29T12:00:00+01:00"
@@ -31842,6 +31841,9 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "1689",
     "display" : "Test de Maintien de l'Eveil (TME)",
+    "designation" : [{
+      "language" : "fr-FR"
+    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
@@ -31858,6 +31860,9 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "1690",
     "display" : "Test Itératif de Latence d'Endormissement (TILE)",
+    "designation" : [{
+      "language" : "fr-FR"
+    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
@@ -31874,6 +31879,9 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "1691",
     "display" : "Prise en charge de l’insomnie",
+    "designation" : [{
+      "language" : "fr-FR"
+    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
@@ -31890,6 +31898,9 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "1692",
     "display" : "Prise en charge des troubles moteurs (syndrome des jambes sans repos)",
+    "designation" : [{
+      "language" : "fr-FR"
+    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
@@ -31906,6 +31917,9 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "1693",
     "display" : "Prise en charge de parasomnie (somnambulisme)",
+    "designation" : [{
+      "language" : "fr-FR"
+    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
@@ -31922,6 +31936,9 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "1694",
     "display" : "Prise en charge des hypersomnies",
+    "designation" : [{
+      "language" : "fr-FR"
+    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
@@ -31938,6 +31955,9 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "1695",
     "display" : "Prise en charge des troubles circadiens",
+    "designation" : [{
+      "language" : "fr-FR"
+    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
@@ -31954,6 +31974,9 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "1696",
     "display" : "Prise en charge des troubles du sommeil avec trouble neurologique complexe",
+    "designation" : [{
+      "language" : "fr-FR"
+    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
@@ -31970,6 +31993,9 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "1697",
     "display" : "Prise en charge des troubles du sommeil avec trouble respiratoire complexe",
+    "designation" : [{
+      "language" : "fr-FR"
+    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"

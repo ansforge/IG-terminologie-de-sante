@@ -53,6 +53,7 @@ This Code system is referenced in the definition of the following value sets:
   }],
   "caseSensitive" : false,
   "content" : "complete",
+  "count" : 7,
   "property" : [{
     "code" : "dateValid",
     "description" : "date de validité d'un code concept",

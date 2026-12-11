@@ -53,6 +53,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   }],
   "caseSensitive" : false,
   "content" : "complete",
+  "count" : 11,
   "property" : [{
     "code" : "dateValid",
     "description" : "date de validité d'un code concept",
