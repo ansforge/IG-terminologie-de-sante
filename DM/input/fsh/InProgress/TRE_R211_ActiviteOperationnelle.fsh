@@ -10,15 +10,14 @@ Description: "Activite Operationnelle"
 * ^url = "https://mos.esante.gouv.fr/NOS/TRE_R211-ActiviteOperationnelle/FHIR/TRE-R211-ActiviteOperationnelle"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.3.3.12"
-* ^version = "20261102120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-11-02T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FRA
 * ^caseSensitive = false
 * ^content = #complete
-* ^count = 639
 * ^property[0].code = #dateValid
 * ^property[=].uri = "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid"
 * ^property[=].description = "date de validité d'un code concept"
@@ -2603,15 +2602,15 @@ Description: "Activite Operationnelle"
 * #316 ^property[=].valueDateTime = "2018-10-26T12:00:00+01:00"
 * #316 ^property[+].code = #status
 * #316 ^property[=].valueCode = #active
-* #317 "Informer, évaluer, accompagner et orienter pour l'ouverture des droits et l'accès aux prestations pour l'aidé et l'aidant"
+* #317 "Informer, évaluer, accompagner et orienter pour l'ouverture des droits et l'accès aux prestations"
 * #317 ^designation.language = #fr-FR
 * #317 ^designation.use.system = "http://snomed.info/sct"
 * #317 ^designation.use = $sct#900000000000013009
-* #317 ^designation.value = "Inform, éval, accomp et orient ouverture droits et accès presta aidé et aidant"
+* #317 ^designation.value = "Inform, éval, accomp et orient pour l'ouverture des droits et l'accès aux presta"
 * #317 ^property[0].code = #dateValid
 * #317 ^property[=].valueDateTime = "2018-01-26T12:00:00+01:00"
 * #317 ^property[+].code = #dateMaj
-* #317 ^property[=].valueDateTime = "2018-01-26T12:00:00+01:00"
+* #317 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #317 ^property[+].code = #status
 * #317 ^property[=].valueCode = #active
 * #318 "Apprentissage et-ou aide à la gestion du budget"
@@ -3613,11 +3612,11 @@ Description: "Activite Operationnelle"
 * #450 ^property[=].valueDateTime = "2022-04-29T12:00:00+01:00"
 * #450 ^property[+].code = #status
 * #450 ^property[=].valueCode = #active
-* #451 "Exploration des troubles du sommeil" "Cette exploration consiste en des examens qui permettent d'enregistrer et d'analyser le sommeil au plan neurologique, respiratoire et cardiologique, ils comprennent entre autres la polysomnographie (correspond à l'exploration nocturne), des tests de maintien d'éveil et des tests de latence d'endormissement correspondent à l'exploration diurne"
+* #451 "Exploration des troubles du sommeil et de la vigilance" "Cette exploration consiste en des examens qui permettent d'enregistrer et d'analyser le sommeil au plan neurologique, respiratoire et cardiologique, ils comprennent entre autres la polysomnographie (correspond à l'exploration nocturne), des tests de maintien d'éveil et des tests de latence d'endormissement correspondent à l'exploration diurne"
 * #451 ^property[0].code = #dateValid
 * #451 ^property[=].valueDateTime = "2022-04-29T12:00:00+01:00"
 * #451 ^property[+].code = #dateMaj
-* #451 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
+* #451 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #451 ^property[+].code = #status
 * #451 ^property[=].valueCode = #active
 * #452 "Exploration des troubles psycho-comportementaux et cognitifs" "Cette exploration comprend une évaluation du fonctionnement cognitif globale (approche psychométrique) et spécifique (évaluation anatomoclinique, mnésique, cognitive, et écologique), une évaluation du comportement (échelles) et la restitution par un compte-rendu"
@@ -4754,11 +4753,11 @@ Description: "Activite Operationnelle"
 * #601 ^property[=].valueDateTime = "2025-12-22T12:00:00+01:00"
 * #601 ^property[+].code = #status
 * #601 ^property[=].valueCode = #active
-* #602 "Pair aidance pour l'autodétermination"
+* #602 "Pair aidance pour l'autodétermination" "Activité de soins ou d'accompagnement dans laquelle une personne ayant elle-même vécu l'expérience d'un trouble psychique ou d'un handicap soutient d'autres personnes dans une situation similaire, en mobilisant son savoir expérientiel pour renforcer leur pouvoir d'agir et leur capacité à prendre les décisions qui les concernent. La pair-aidance vise ainsi à favoriser le rétablissement et l'autodétermination, définie par la HAS comme la capacité d'une personne à orienter sa vie selon ses propres préférences et objectifs, sans substitution aux soins professionnels."
 * #602 ^property[0].code = #dateValid
 * #602 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
 * #602 ^property[+].code = #dateMaj
-* #602 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
+* #602 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #602 ^property[+].code = #status
 * #602 ^property[=].valueCode = #active
 * #603 "Prise en charge coordonnée des patients atteints de maladies neurodégénératives"
@@ -4768,25 +4767,25 @@ Description: "Activite Operationnelle"
 * #603 ^property[=].valueDateTime = "2025-12-22T12:00:00+01:00"
 * #603 ^property[+].code = #status
 * #603 ^property[=].valueCode = #active
-* #604 "Chirurgie pédiatrique spécialisée orthopédique"
+* #604 "Chirurgie pédiatrique spécialisée orthopédique" "Branche de la chirurgie pédiatrique  portant sur la prise en charge chirurgicale des affections de l'appareil locomoteur (os, articulations, muscles, tendons) de l'enfant de moins de quinze ans, réalisée exclusivement dans des établissements titulaires d'une autorisation. Elle s'étend jusqu'à dix-huit ans pour les pathologies pédiatriques spécifiques (malformation, polyhandicap, maladie chronique)."
 * #604 ^property[0].code = #dateValid
 * #604 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
 * #604 ^property[+].code = #dateMaj
-* #604 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
+* #604 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #604 ^property[+].code = #status
 * #604 ^property[=].valueCode = #active
-* #605 "Chirurgie pédiatrique spécialisée digestif et viscérale"
+* #605 "Chirurgie pédiatrique spécialisée digestif et viscérale" "Branche de la chirurgie pédiatrique, portant sur la prise en charge chirurgicale des affections de l'appareil digestif, urinaire et thoracique de l'enfant de moins de quinze ans, et jusqu'à dix-huit ans en cas de pathologie pédiatrique spécifique (malformation, polyhandicap, maladie chronique), réalisée exclusivement dans des établissements titulaires d'une autorisation."
 * #605 ^property[0].code = #dateValid
 * #605 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
 * #605 ^property[+].code = #dateMaj
-* #605 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
+* #605 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #605 ^property[+].code = #status
 * #605 ^property[=].valueCode = #active
-* #606 "Accompagnement pour l’autodétermination de la personne"
+* #606 "Accompagnement pour l'autodétermination de la personne" "Ensemble des actions de soutien menéespour permettre à la personne en situation de handicap rare d'être actrice de sa vie, en développant sa capacité à faire des choix et à prendre des décisions relatives à sa propre qualité de vie, librement et sans influence externe indue. Ces actions s'inscrivent dans les missions du 3e schéma national handicaps rares, qui identifie explicitement le soutien aux initiatives en faveur de l'autodétermination des personnes en situation de handicap rare."
 * #606 ^property[0].code = #dateValid
 * #606 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
 * #606 ^property[+].code = #dateMaj
-* #606 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
+* #606 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #606 ^property[+].code = #status
 * #606 ^property[=].valueCode = #active
 * #607 "Fonction-ressource : expertise-conseils auprès des acteurs du secteur sanitaire"
@@ -4810,18 +4809,18 @@ Description: "Activite Operationnelle"
 * #609 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
 * #609 ^property[+].code = #status
 * #609 ^property[=].valueCode = #active
-* #610 "Pédiatrie spécialisée neurologie"
+* #610 "Pédiatrie spécialisée neurologie" "Branche de la pédiatrie, dédiée au diagnostic et à la prise en charge des maladies du système nerveux de l'enfant (épilepsies, maladies neuromusculaires, pathologies du développement psychomoteur, maladies de la moelle, des nerfs et des muscles , etc) depuis la période néonatale jusqu'à l'adolescence."
 * #610 ^property[0].code = #dateValid
 * #610 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
 * #610 ^property[+].code = #dateMaj
-* #610 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
+* #610 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #610 ^property[+].code = #status
 * #610 ^property[=].valueCode = #active
-* #611 "Pédiatrie spécialisée pneumologie"
+* #611 "Pédiatrie spécialisée pneumologie" "Branche de la pédiatrie, dédiée au dépistage, au diagnostic, au traitement et au suivi des maladies respiratoires et allergiques de l'enfant  (asthme, bronchiolites récurrentes, mucoviscidose, malformations pulmonaires congénitales, troubles du sommeil et maladies respiratoires rares , etc) de la naissance à la fin de l'adolescence."
 * #611 ^property[0].code = #dateValid
 * #611 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
 * #611 ^property[+].code = #dateMaj
-* #611 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
+* #611 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #611 ^property[+].code = #status
 * #611 ^property[=].valueCode = #active
 * #612 "Psychiatrie de crise" "Activité de soins psychiatriques qui assure une prise en charge immédiate des situations de crise psychique aiguë, caractérisées par une souffrance intense ou un risque pour la personne, afin de prévenir une aggravation ou une hospitalisation non adaptée. Elle s’appuie sur des interventions brèves, coordonnées et pluridisciplinaires, en lien avec les dispositifs d’urgence."
@@ -4838,60 +4837,60 @@ Description: "Activite Operationnelle"
 * #613 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
 * #613 ^property[+].code = #status
 * #613 ^property[=].valueCode = #active
-* #614 "Soins infirmiers en pratique avancée en pathologies chroniques stabilisées"
+* #614 "Soins infirmiers en pratique avancée en pathologies chroniques stabilisées" "Activité exercée par un infirmier titulaire du diplôme d'État d'infirmier en pratique avancée (DE IPA, grade master, mention « pathologies chroniques stabilisées »), chargé du suivi clinique, de la coordination des soins et du renouvellement ou de l'adaptation des prescriptions médicales pour les patients atteints de pathologies chroniques dont l'état est stabilisé, dans le cadre d'un protocole établi avec le médecin référent."
 * #614 ^property[0].code = #dateValid
 * #614 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
 * #614 ^property[+].code = #dateMaj
-* #614 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
+* #614 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #614 ^property[+].code = #status
 * #614 ^property[=].valueCode = #active
-* #615 "Soins infirmiers en pratique avancée en oncologie et hémato-oncologie"
+* #615 "Soins infirmiers en pratique avancée en oncologie et hémato-oncologie" "Activité exercée par un infirmier titulaire du diplôme d'État d'infirmier en pratique avancée (DE IPA, grade master, mention « oncologie et hémato-oncologie »), chargé du suivi clinique, de la coordination des soins et du renouvellement ou de l'adaptation des prescriptions médicales pour les patients pris en charge en oncologie ou hémato-oncologie, dans le cadre d'un protocole établi avec le médecin référent."
 * #615 ^property[0].code = #dateValid
 * #615 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
 * #615 ^property[+].code = #dateMaj
-* #615 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
+* #615 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #615 ^property[+].code = #status
 * #615 ^property[=].valueCode = #active
-* #616 "Soins infirmiers en pratique avancée en maladie rénale chronique"
+* #616 "Soins infirmiers en pratique avancée en maladie rénale chronique" "Activité exercée par un infirmier titulaire du diplôme d'État d'infirmier en pratique avancée (DE IPA, grade master, mention « maladie rénale chronique, dialyse, transplantation rénale »), chargé du suivi clinique, de la coordination des soins et du renouvellement ou de l'adaptation des prescriptions médicales pour les patients atteints de maladie rénale chronique, en dialyse ou transplantés, dans le cadre d'un protocole établi avec le médecin référent."
 * #616 ^property[0].code = #dateValid
 * #616 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
 * #616 ^property[+].code = #dateMaj
-* #616 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
+* #616 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #616 ^property[+].code = #status
 * #616 ^property[=].valueCode = #active
-* #617 "Soins infirmiers en pratique avancée en santé mentale"
+* #617 "Soins infirmiers en pratique avancée en santé mentale" "Activité exercée par un infirmier titulaire du diplôme d'État d'infirmier en pratique avancée (DE IPA, grade master, mention « psychiatrie et santé mentale »), chargé du suivi clinique, de la coordination des soins et du renouvellement ou de l'adaptation des prescriptions médicales pour les patients atteints de troubles psychiatriques, dans le cadre d'un protocole établi avec le médecin référent."
 * #617 ^property[0].code = #dateValid
 * #617 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
 * #617 ^property[+].code = #dateMaj
-* #617 ^property[=].valueDateTime = "2026-03-30T12:00:00+01:00"
+* #617 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #617 ^property[+].code = #status
 * #617 ^property[=].valueCode = #active
-* #618 "Collecte de don de lait maternel cru"
+* #618 "Collecte de don de lait maternel cru" "Activité par laquelle un lactarium autorisé recueille, après entretien préalable avec la donneuse et contrôle des conditions d'hygiène et d'asepsie, le lait maternel non traité par la chaleur (lait cru) en vue de sa préparation, qualification et pasteurisation ultérieure. Cette collecte ne peut être réalisée que par un lactarium autorisé par l'ANSM, le don direct de lait cru entre mères étant proscrit en raison des risques infectieux."
 * #618 ^property[0].code = #dateValid
 * #618 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
 * #618 ^property[+].code = #dateMaj
-* #618 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
+* #618 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #618 ^property[+].code = #status
 * #618 ^property[=].valueCode = #active
-* #619 "Distribution de lait maternel pasteurisé"
+* #619 "Distribution de lait maternel pasteurisé" "Activité par laquelle un lactarium autorisé fournit, sur prescription médicale, du lait maternel ayant subi un traitement thermique (pasteurisation) visant à réduire le nombre de bactéries, champignons et virus, à destination des services de soins accueillant des nouveau-nés, en priorité des prématurés , ne pouvant bénéficier de l'allaitement maternel direct."
 * #619 ^property[0].code = #dateValid
 * #619 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
 * #619 ^property[+].code = #dateMaj
-* #619 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
+* #619 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #619 ^property[+].code = #status
 * #619 ^property[=].valueCode = #active
-* #620 "Bilan psychomoteur"
+* #620 "Bilan psychomoteur" "Acte professionnel réalisé sur prescription médicale par un psychomotricien diplômé d'État, consistant en un examen approfondi des capacités et des difficultés psychomotrices du patient  :développement psychomoteur, tonus, posture, schéma corporel, organisation spatio-temporelle, coordination etc; au moyen d'entretiens cliniques, d'observations et de tests standardisés, aboutissant à un diagnostic psychomoteur."
 * #620 ^property[0].code = #dateValid
 * #620 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
 * #620 ^property[+].code = #dateMaj
-* #620 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
+* #620 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #620 ^property[+].code = #status
 * #620 ^property[=].valueCode = #active
-* #621 "Soin psychomoteur"
+* #621 "Soin psychomoteur" "Acte professionnel réalisé sur prescription médicale par un psychomotricien diplômé d'État, visant, par des techniques corporelles adaptées : relaxation dynamique, éducation gestuelle, expression corporelle, activités rythmiques, jeu, équilibration, etc, à rééduquer les troubles du développement psychomoteur ou les désordres psychomoteurs, et à contribuer au traitement des déficiences intellectuelles, des troubles caractériels ou émotionnels et des troubles de la représentation du corps."
 * #621 ^property[0].code = #dateValid
 * #621 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
 * #621 ^property[+].code = #dateMaj
-* #621 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
+* #621 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #621 ^property[+].code = #status
 * #621 ^property[=].valueCode = #active
 * #622 "Education psychomotrice (pédagogie du développement psychomoteur)"
@@ -4901,7 +4900,7 @@ Description: "Activite Operationnelle"
 * #622 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
 * #622 ^property[+].code = #status
 * #622 ^property[=].valueCode = #active
-* #623 "Stimulation psychomotrice (stimulation du fonctionnement psychomoteur à visée préventive)"
+* #623 "Stimulation psychomotrice (stimulation du fonctionnement psychomoteur à visée préventive)" "Acte professionnel réalisé par un psychomotricien diplômé d'État, visant, par des techniques d'éveil corporel, sensoriel et moteur adaptées à l'âge et au profil de la personne, à soutenir le développement psychomoteur et à prévenir l'apparition ou l'aggravation de troubles psychomoteurs avant qu'ils ne soient constitués. Elle se distingue de la rééducation par son intention préventive et son inscription dans une dynamique de soin précoce."
 * #623 ^designation.language = #fr-FR
 * #623 ^designation.use.system = "http://snomed.info/sct"
 * #623 ^designation.use = $sct#900000000000013009
@@ -4909,14 +4908,14 @@ Description: "Activite Operationnelle"
 * #623 ^property[0].code = #dateValid
 * #623 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
 * #623 ^property[+].code = #dateMaj
-* #623 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
+* #623 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #623 ^property[+].code = #status
 * #623 ^property[=].valueCode = #active
-* #624 "Rééducation de la graphomotricité et de l’écriture (dysgraphie)"
+* #624 "Rééducation de la graphomotricité et de l'écriture (dysgraphie)" "Acte professionnel réalisé par un psychomotricien diplômé d'État, consistant à rééduquer les troubles de la coordination fine et de la production graphique, notamment la dysgraphie, définie comme une difficulté persistante dans le geste d'écriture affectant la qualité, la lisibilité ou la fluidité de la trace écrite, par des techniques d'éducation gestuelle, d'expression graphique et de régulation tonique. Elle s'inscrit dans le cadre réglementaire des actes de rééducation des maladresses motrices et gestuelles et des dyspraxies."
 * #624 ^property[0].code = #dateValid
 * #624 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
 * #624 ^property[+].code = #dateMaj
-* #624 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
+* #624 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #624 ^property[+].code = #status
 * #624 ^property[=].valueCode = #active
 * #625 "Orthoptie orientation neurovisuelle adulte (pathologies neurologiques, maladies neurodégénératives)" "Activité orthoptique dédiée au repérage, à l'évaluation et à la prise en soins des troubles neurovisuels de l'adulte consécutifs à une atteinte neurologique acquise, neuro-ophtalmologique, neurodégénérative ou une lésion cérébrale acquise : troubles oculomoteurs, altérations du champ visuel d'origine neurologique, hémianopsie, négligence spatiale unilatérale, troubles de la cognition visuelle.  Cette activité contribue au diagnostic fonctionnel, à l'élaboration du projet de soins, à la prise en soins neurovisuelle, au suivi de l'évolution et à l'évaluation de l'efficacité des prises en soins."
@@ -4944,7 +4943,7 @@ Description: "Activite Operationnelle"
 * #627 ^property[=].valueDateTime = "2026-09-28T12:00:00+01:00"
 * #627 ^property[+].code = #status
 * #627 ^property[=].valueCode = #active
-* #628 "Dispensation de médicaments et autres produits de santé appartenant au monopole pharmaceutique"
+* #628 "Dispensation de médicaments et autres produits de santé appartenant au monopole pharmaceutique" "Acte pharmaceutique par lequel un pharmacien délivre, dans le cadre du monopole pharmaceutique, des médicaments et autres produits réservés à la pharmacie, sur présentation d'une ordonnance ou, pour les médicaments non soumis à prescription, à la demande du patient , en procédant à l'analyse de l'ordonnance, à la préparation éventuelle des doses et à la délivrance des conseils de bon usage indispensables à la sécurité du traitement. Ce monopole est une mission de santé publique exclusive."
 * #628 ^designation.language = #fr-FR
 * #628 ^designation.use.system = "http://snomed.info/sct"
 * #628 ^designation.use = $sct#900000000000013009
@@ -4952,21 +4951,21 @@ Description: "Activite Operationnelle"
 * #628 ^property[0].code = #dateValid
 * #628 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
 * #628 ^property[+].code = #dateMaj
-* #628 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
+* #628 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #628 ^property[+].code = #status
 * #628 ^property[=].valueCode = #active
-* #629 "Conseil et accompagnement dans la gestion des traitements"
+* #629 "Conseil et accompagnement dans la gestion des traitements" "Mission dévolue au pharmacien, consistant à accompagner le patient dans la compréhension et l'observance de son traitement médicamenteux, à détecter les interactions médicamenteuses, à identifier les situations à risque de iatrogénie et à orienter, le cas échéant, vers le médecin prescripteur. Elle comprend notamment les entretiens pharmaceutiques structurés, obligatoires ou recommandés pour certaines pathologies ou traitements (anticoagulants oraux, asthme, chimiothérapies orales, grossesse, antalgiques opioïdes de palier 2)."
 * #629 ^property[0].code = #dateValid
 * #629 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
 * #629 ^property[+].code = #dateMaj
-* #629 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
+* #629 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #629 ^property[+].code = #status
 * #629 ^property[=].valueCode = #active
-* #630 "Evaluation et accompagnement des auteurs de violences conjugales"
+* #630 "Evaluation et accompagnement des auteurs de violences conjugales" "Activité de prise en charge pluridisciplinaire, sanitaire, sociale, éducative et psychologique, destinée aux auteurs de violences conjugales, visant à évaluer le risque de récidive, engager un travail de reconnaissance des faits et de compréhension du passage à l'acte, et soutenir la construction d'un projet de changement de comportement."
 * #630 ^property[0].code = #dateValid
 * #630 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #630 ^property[+].code = #dateMaj
-* #630 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
+* #630 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #630 ^property[+].code = #status
 * #630 ^property[=].valueCode = #active
 * #631 "Orientation et coordination de plaies et cicatrisations complexes et/ou chroniques" "C'est l'activité d'appui et de coordination du parcours de soins des patients porteurs de plaies dont le délai de cicatrisation est allongé au-delà de 4 à 6 semaines (plaies chroniques) ou dont la complexité nécessite une expertise pluridisciplinaire spécialisée (ulcères veineux ou artériels, escarres, plaies du pied diabétique, plaies post-chirurgicales difficiles, etc), en orientant les professionnels de santé de premier recours et en coordonnant les interventions des différents acteurs jusqu'à la stabilisation ou la cicatrisation."
@@ -4980,18 +4979,18 @@ Description: "Activite Operationnelle"
 * #631 ^property[=].valueDateTime = "2026-11-02T12:00:00+01:00"
 * #631 ^property[+].code = #status
 * #631 ^property[=].valueCode = #active
-* #632 "Médecine nucléaire - Diagnostic"
+* #632 "Médecine nucléaire - Diagnostic" "Activité spécialisée de médecine nucléaire, consistant en l'administration au patient d'un médicament radiopharmaceutique en source non scellée dans un but diagnostique , notamment par imagerie scintigraphique, TEP ou TEMP , permettant d'explorer le fonctionnement des organes et de détecter des pathologies cancéreuses, cardiovasculaires, neurologiques ou osseuses."
 * #632 ^property[0].code = #dateValid
 * #632 ^property[=].valueDateTime = "2026-09-28T12:00:00+01:00"
 * #632 ^property[+].code = #dateMaj
-* #632 ^property[=].valueDateTime = "2026-09-28T12:00:00+01:00"
+* #632 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #632 ^property[+].code = #status
 * #632 ^property[=].valueCode = #active
-* #633 "Médecine nucléaire - Thérapie"
+* #633 "Médecine nucléaire - Thérapie" "Activité spécialisée  de médecine nucléaire, consistant en l'administration au patient d'un médicament radiopharmaceutique en source non scellée dans un but thérapeutique, notamment par irathérapie, radioimmunothérapie ou radiothérapie interne vectorisée , en vue de détruire des cellules pathologiques ciblées, en particulier dans les pathologies cancéreuses."
 * #633 ^property[0].code = #dateValid
 * #633 ^property[=].valueDateTime = "2026-09-28T12:00:00+01:00"
 * #633 ^property[+].code = #dateMaj
-* #633 ^property[=].valueDateTime = "2026-09-28T12:00:00+01:00"
+* #633 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #633 ^property[+].code = #status
 * #633 ^property[=].valueCode = #active
 * #634 "Orthoptie orientation neurovisuelle enfant" "Activité orthoptique dédiée à l'évaluation de la fonction visuelle sensori-motrice et perceptivo-cognitive, à l'évaluation fonctionnelle des capacités visuelles résiduelles ainsi qu'à la prise en soins et à l'accompagnement de l'enfant présentant une déficience visuelle permanente ou évolutive. Elle vise à optimiser l'utilisation du potentiel visuel résiduel, à développer le contexte perceptivo-cognitif visuel, les stratégies de compensation, l'apprentissage de l'utilisation des aides optiques et non optiques, ainsi qu'à favoriser l'autonomie dans les activités de la vie quotidienne, scolaires, professionnelles et de loisirs. Cette activité comprend l'évaluation des besoins, le conseil dans le choix et l'utilisation des aides optiques et non optiques, ainsi que l'accompagnement à leur appropriation."
