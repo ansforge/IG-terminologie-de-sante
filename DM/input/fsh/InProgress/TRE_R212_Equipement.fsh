@@ -10,15 +10,14 @@ Description: "Equipement"
 * ^url = "https://mos.esante.gouv.fr/NOS/TRE_R212-Equipement/FHIR/TRE-R212-Equipement"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.3.3.10"
-* ^version = "20260730120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-07-30T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FRA
 * ^caseSensitive = false
 * ^content = #complete
-* ^count = 256
 * ^property[0].code = #dateValid
 * ^property[=].uri = "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid"
 * ^property[=].description = "date de validité d'un code concept"
@@ -2144,32 +2143,32 @@ Description: "Equipement"
 * #246 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
 * #246 ^property[+].code = #status
 * #246 ^property[=].valueCode = #active
-* #247 "Imagerie par Résonance Magnétique (IRM) à champ fermé (ou tunnel)"
+* #247 "Imagerie par Résonance Magnétique (IRM) à champ fermé (ou tunnel)" "Examen d'imagerie médicale réalisé à l'aide d'un appareil d'imagerie par résonance magnétique nucléaire à utilisation médicale ( équipement matériel lourd soumis à autorisation ARS ), constitué d'un aimant cylindrique fermé (dit « tunnel ») générant un champ magnétique intense, qui produit des images anatomiques en coupes de haute résolution sans rayonnements ionisants, pour l'exploration diagnostique des organes et tissus mous."
 * #247 ^property[0].code = #dateValid
 * #247 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
 * #247 ^property[+].code = #dateMaj
-* #247 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
+* #247 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #247 ^property[+].code = #status
 * #247 ^property[=].valueCode = #active
-* #248 "Imagerie par Résonance Magnétique (IRM) pédiatrique (compatible anesthésie)"
+* #248 "Imagerie par Résonance Magnétique (IRM) pédiatrique (compatible anesthésie)" "Examen d'imagerie par résonance magnétique pratiqué chez l'enfant dans un environnement technique et organisationnel compatible avec l'administration d'une anesthésie générale ou d'une sédation, permettant d'explorer les organes et tissus sans rayonnements ionisants chez les patients ne pouvant rester immobiles durant l'examen ( nouveau-nés, nourrissons, jeunes enfants ou patients présentant des troubles du comportement). Il est réalisé en présence d'un médecin anesthésiste-réanimateur ou d'un IADE, dans le respect des conditions techniques de l'anesthésie pédiatrique définies par le décret du 5 décembre 1994."
 * #248 ^property[0].code = #dateValid
 * #248 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
 * #248 ^property[+].code = #dateMaj
-* #248 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
+* #248 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #248 ^property[+].code = #status
 * #248 ^property[=].valueCode = #active
-* #249 "Radiologie numérique standard"
+* #249 "Radiologie numérique standard" "Acte d'imagerie médicale consistant à acquérir des clichés radiographiques par rayons X en utilisant des capteurs numériques à la place des films argentiques, permettant une acquisition immédiate, un traitement informatique de l'image et un archivage numérique, pour l'exploration diagnostique du squelette, du thorax et des organes accessibles à la radiographie conventionnelle."
 * #249 ^property[0].code = #dateValid
 * #249 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
 * #249 ^property[+].code = #dateMaj
-* #249 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
+* #249 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #249 ^property[+].code = #status
 * #249 ^property[=].valueCode = #active
 * #250 "Scanner base dose (LDCT)"
 * #250 ^property[0].code = #dateValid
 * #250 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
 * #250 ^property[+].code = #dateMaj
-* #250 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
+* #250 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #250 ^property[+].code = #status
 * #250 ^property[=].valueCode = #active
 * #251 "Plateau réfraction - Pachymétrie"
