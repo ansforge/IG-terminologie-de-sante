@@ -6,10 +6,10 @@ Id: TRE-R210-ActeSpecifique
 * ^url = "https://mos.esante.gouv.fr/NOS/TRE_R210-ActeSpecifique/FHIR/TRE-R210-ActeSpecifique"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.3.3.11"
-* ^version = "20261102120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-11-02T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FRA
 * ^caseSensitive = false
@@ -10705,15 +10705,15 @@ Id: TRE-R210-ActeSpecifique
 * #1275 ^property[=].valueDateTime = "2022-10-28T12:00:00+01:00"
 * #1275 ^property[+].code = #status
 * #1275 ^property[=].valueCode = #active
-* #1276 "Enregistrement polygraphique dans le cadre d'une forte suspicion de Syndrome d'Apnées/Hypopnées Obstructives du Sommeil (SAHOS)"
+* #1276 "Enregistrement polygraphique ventilatoire dans l'exploration d'un Syndrome d'Apnées/Hypopnées Obstructives du Sommeil (SAHOS)"
 * #1276 ^designation[0].language = #fr-FR
 * #1276 ^designation[=].use.system = "http://snomed.info/sct"
 * #1276 ^designation[=].use = $sct#900000000000013009
-* #1276 ^designation[=].value = "Enregistrement polygraphique dans le cadre d'une forte suspicion de SAHOS"
+* #1276 ^designation[=].value = "Enregistrement polygraphique ventilatoire dans l'exploration d'un SAHOS"
 * #1276 ^property[0].code = #dateValid
 * #1276 ^property[=].valueDateTime = "2022-12-16T12:00:00+01:00"
 * #1276 ^property[+].code = #dateMaj
-* #1276 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
+* #1276 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #1276 ^property[+].code = #status
 * #1276 ^property[=].valueCode = #active
 * #1277 "Scanner coronaire"
@@ -14054,76 +14054,76 @@ Id: TRE-R210-ActeSpecifique
 * #1688 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
 * #1688 ^property[+].code = #status
 * #1688 ^property[=].valueCode = #active
-* #1689 "Test de Maintien de l'Eveil (TME)"
+* #1689 "Test de Maintien de l'Eveil (TME)" "C'est un examen réalisé en laboratoire du sommeil qui mesure la capacité d'une personne à rester éveillée dans des conditions volontairement propices à l'endormissement, lors de plusieurs essais successifs dans la journée. Il peut notamment servir à contrôler l'efficacité d'un traitement éveillant."
 * #1689 ^designation[0].language = #fr-FR
 * #1689 ^property[0].code = #dateValid
 * #1689 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #1689 ^property[+].code = #dateMaj
-* #1689 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
+* #1689 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #1689 ^property[+].code = #status
 * #1689 ^property[=].valueCode = #active
-* #1690 "Test Itératif de Latence d'Endormissement (TILE)"
+* #1690 "Test Itératif de Latence d'Endormissement (TILE)" "C'est un examen réalisé en laboratoire du sommeil qui mesure objectivement la somnolence diurne : le patient est invité, toutes les deux heures au cours d'une journée, à rester au lit sans lutter contre le sommeil, et l'on mesure son délai d'endormissement ainsi que l'éventuelle apparition de sommeil paradoxal. Il contribue, avec la polysomnographie nocturne, au diagnostic de la narcolepsie et de l'hypersomnie idiopathique."
 * #1690 ^designation[0].language = #fr-FR
 * #1690 ^property[0].code = #dateValid
 * #1690 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #1690 ^property[+].code = #dateMaj
-* #1690 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
+* #1690 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #1690 ^property[+].code = #status
 * #1690 ^property[=].valueCode = #active
-* #1691 "Prise en charge de l’insomnie"
+* #1691 "Prise en charge de l'insomnie" "C'est la prise en charge médicale des patients se plaignant de difficultés d'endormissement, réveils nocturnes ou réveil trop précoce, avec retentissement dans la journée, qui débute par la recherche des causes et des mesures d'hygiène du sommeil."
 * #1691 ^designation[0].language = #fr-FR
 * #1691 ^property[0].code = #dateValid
 * #1691 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #1691 ^property[+].code = #dateMaj
-* #1691 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
+* #1691 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #1691 ^property[+].code = #status
 * #1691 ^property[=].valueCode = #active
-* #1692 "Prise en charge des troubles moteurs (syndrome des jambes sans repos)"
+* #1692 "Prise en charge des troubles moteurs (syndrome des jambes sans repos)" "C'est la prise en charge médicale des troubles moteurs de trouble neurologique chronique caractérisé par un besoin irrépressible de bouger les jambes, avec des sensations désagréables, qui survient surtout au repos, le soir et la nuit, et que le mouvement soulage."
 * #1692 ^designation[0].language = #fr-FR
 * #1692 ^property[0].code = #dateValid
 * #1692 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #1692 ^property[+].code = #dateMaj
-* #1692 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
+* #1692 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #1692 ^property[+].code = #status
 * #1692 ^property[=].valueCode = #active
-* #1693 "Prise en charge de parasomnie (somnambulisme)"
+* #1693 "Prise en charge de parasomnie (somnambulisme)" "C'est la prise en charge médicale des comportements anormaux, moteurs, verbaux ou sensoriels, survenant à l'endormissement, pendant le sommeil ou au réveil, dont le somnambulisme, qui survient en sommeil lent profond dans les premières heures de la nuit et dont la personne ne garde pas le souvenir."
 * #1693 ^designation[0].language = #fr-FR
 * #1693 ^property[0].code = #dateValid
 * #1693 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #1693 ^property[+].code = #dateMaj
-* #1693 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
+* #1693 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #1693 ^property[+].code = #status
 * #1693 ^property[=].valueCode = #active
-* #1694 "Prise en charge des hypersomnies"
+* #1694 "Prise en charge des hypersomnies" "C'est la prise en charge médicale des patients présentant une somnolence diurne excessive chronique, notamment des hypersomnies centrales rares (narcolepsie de type 1 et de type 2, hypersomnie idiopathique, syndrome de Kleine-Levin)."
 * #1694 ^designation[0].language = #fr-FR
 * #1694 ^property[0].code = #dateValid
 * #1694 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #1694 ^property[+].code = #dateMaj
-* #1694 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
+* #1694 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #1694 ^property[+].code = #status
 * #1694 ^property[=].valueCode = #active
-* #1695 "Prise en charge des troubles circadiens"
+* #1695 "Prise en charge des troubles circadiens" "C'est la prise en charge médicale des troubles du rythme circadien veille-sommeil, c'est-à-dire du décalage entre l'horloge biologique de la personne et le cycle jour-nuit, d'origine interne (syndrome de retard ou d'avance de phase) ou externe (travail posté ou de nuit, décalage horaire)."
 * #1695 ^designation[0].language = #fr-FR
 * #1695 ^property[0].code = #dateValid
 * #1695 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #1695 ^property[+].code = #dateMaj
-* #1695 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
+* #1695 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #1695 ^property[+].code = #status
 * #1695 ^property[=].valueCode = #active
-* #1696 "Prise en charge des troubles du sommeil avec trouble neurologique complexe"
+* #1696 "Prise en charge des troubles du sommeil avec trouble neurologique complexe" "C'est la prise en charge médicale spécialisée des troubles du sommeil survenant chez un patient atteint d'une maladie neurologique complexe, par exemple une maladie neurodégénérative (maladie de Parkinson, maladie d'Alzheimer) ou une maladie neurogénétique avec trouble du développement (syndrome de Rett, syndrome d'Angelman, sclérose tubéreuse)."
 * #1696 ^designation[0].language = #fr-FR
 * #1696 ^property[0].code = #dateValid
 * #1696 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #1696 ^property[+].code = #dateMaj
-* #1696 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
+* #1696 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #1696 ^property[+].code = #status
 * #1696 ^property[=].valueCode = #active
-* #1697 "Prise en charge des troubles du sommeil avec trouble respiratoire complexe"
+* #1697 "Prise en charge des troubles du sommeil avec trouble respiratoire complexe" "C'est la prise en charge médicale spécialisée des troubles du sommeil liés à un trouble respiratoire complexe, c'est-à-dire qui ne se limite pas à l'apnée obstructive simple : apnées centrales ou mixtes, y compris celles qui apparaissent ou s'aggravent sous pression positive continue, et hypoventilation alvéolaire nocturne compliquant une maladie respiratoire sévère, une obésité ou une maladie neuromusculaire."
 * #1697 ^designation[0].language = #fr-FR
 * #1697 ^property[0].code = #dateValid
 * #1697 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #1697 ^property[+].code = #dateMaj
-* #1697 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
+* #1697 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #1697 ^property[+].code = #status
 * #1697 ^property[=].valueCode = #active
 * #1698 "Centre de Référence d'Infection Ostéo-Articulaire/ Complexes (CRIOA/ C) - Niveau 1 \"coordonnateur\""
@@ -14173,7 +14173,7 @@ Id: TRE-R210-ActeSpecifique
 * #1702 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #1702 ^property[+].code = #status
 * #1702 ^property[=].valueCode = #active
-* #1703 "Groupe (ou stage) psycho-éducatif de responsabilisation pour prévention de la violence et/ou de sa récidive"
+* #1703 "Groupe (ou stage) psycho-éducatif de responsabilisation pour prévention de la violence et/ou de sa récidive" "C'est une action collective de prévention destinée aux auteurs de violences, ou aux personnes susceptibles de le devenir, notamment au sein du couple, qui vise à les responsabiliser en leur rappelant la gravité des violences et en travaillant la compréhension du passage à l'acte, afin de prévenir la violence et sa récidive."
 * #1703 ^designation[0].language = #fr-FR
 * #1703 ^designation[=].use.system = "http://snomed.info/sct"
 * #1703 ^designation[=].use = $sct#900000000000013009
@@ -14181,7 +14181,7 @@ Id: TRE-R210-ActeSpecifique
 * #1703 ^property[0].code = #dateValid
 * #1703 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #1703 ^property[+].code = #dateMaj
-* #1703 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
+* #1703 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #1703 ^property[+].code = #status
 * #1703 ^property[=].valueCode = #active
 * #1704 "Exploration diagnostique scintigraphique pour patient dialysé"
@@ -14419,3 +14419,45 @@ Id: TRE-R210-ActeSpecifique
 * #1728 ^property[=].valueDateTime = "2026-11-02T12:00:00+01:00"
 * #1728 ^property[+].code = #status
 * #1728 ^property[=].valueCode = #active
+* #1729 "Prise en charge psychiatrique des troubles du comportement alimentaire"
+* #1729 ^property[0].code = #dateValid
+* #1729 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #1729 ^property[+].code = #dateMaj
+* #1729 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #1729 ^property[+].code = #status
+* #1729 ^property[=].valueCode = #active
+* #1730 "Prise en charge psychiatrique des douleurs chroniques"
+* #1730 ^property[0].code = #dateValid
+* #1730 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #1730 ^property[+].code = #dateMaj
+* #1730 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #1730 ^property[+].code = #status
+* #1730 ^property[=].valueCode = #active
+* #1731 "Prise en charge psychiatrique des troubles du sommeil"
+* #1731 ^property[0].code = #dateValid
+* #1731 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #1731 ^property[+].code = #dateMaj
+* #1731 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #1731 ^property[+].code = #status
+* #1731 ^property[=].valueCode = #active
+* #1732 "Prise en charge psychiatrique des addictions comportementales et/ou à des substances"
+* #1732 ^property[0].code = #dateValid
+* #1732 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #1732 ^property[+].code = #dateMaj
+* #1732 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #1732 ^property[+].code = #status
+* #1732 ^property[=].valueCode = #active
+* #1733 "Psycho-pharmacologie médicale / thérapeutique"
+* #1733 ^property[0].code = #dateValid
+* #1733 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #1733 ^property[+].code = #dateMaj
+* #1733 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #1733 ^property[+].code = #status
+* #1733 ^property[=].valueCode = #active
+* #1734 "Prise en charge psychiatrique des soins palliatifs"
+* #1734 ^property[0].code = #dateValid
+* #1734 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #1734 ^property[+].code = #dateMaj
+* #1734 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #1734 ^property[+].code = #status
+* #1734 ^property[=].valueCode = #active
