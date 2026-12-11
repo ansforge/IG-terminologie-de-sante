@@ -2164,7 +2164,7 @@ Description: "Equipement"
 * #249 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #249 ^property[+].code = #status
 * #249 ^property[=].valueCode = #active
-* #250 "Scanner base dose (LDCT)"
+* #250 "Scanner base dose (LDCT)" "Examen tomodensitométrique (scanner) réalisé avec une dose de rayonnements ionisants significativement réduite par rapport au scanner standard, grâce à une optimisation des paramètres d'acquisition, permettant notamment le dépistage du cancer broncho-pulmonaire chez les personnes à risque élevé."
 * #250 ^property[0].code = #dateValid
 * #250 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
 * #250 ^property[+].code = #dateMaj
