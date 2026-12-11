@@ -613,7 +613,7 @@ Description: "Nomenclature hiérarchique des engagements associés dans FINESS+ 
 * #CCH "Convention centre d'hébergement"
 * #CCH ^property[0].code = #parent
 * #CCH ^property[=].valueCode = #CONV
-* #CCH ^property[0].code = #dateValid
+* #CCH ^property[+].code = #dateValid
 * #CCH ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #CCH ^property[+].code = #dateMaj
 * #CCH ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
@@ -624,7 +624,7 @@ Description: "Nomenclature hiérarchique des engagements associés dans FINESS+ 
 * #CCD "Convention-cadre départementale"
 * #CCD ^property[0].code = #parent
 * #CCD ^property[=].valueCode = #CONV
-* #CCD ^property[0].code = #dateValid
+* #CCD ^property[+].code = #dateValid
 * #CCD ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #CCD ^property[+].code = #dateMaj
 * #CCD ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
@@ -635,7 +635,7 @@ Description: "Nomenclature hiérarchique des engagements associés dans FINESS+ 
 * #CDP "Convention de partenariat"
 * #CDP ^property[0].code = #parent
 * #CDP ^property[=].valueCode = #CONV
-* #CDP ^property[0].code = #dateValid
+* #CDP ^property[+].code = #dateValid
 * #CDP ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #CDP ^property[+].code = #dateMaj
 * #CDP ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
@@ -655,7 +655,7 @@ Description: "Nomenclature hiérarchique des engagements associés dans FINESS+ 
 * #AGR "Agrément"
 * #AGR ^property[0].code = #parent
 * #AGR ^property[=].valueCode = #RECO
-* #AGR ^property[0].code = #dateValid
+* #AGR ^property[+].code = #dateValid
 * #AGR ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #AGR ^property[+].code = #dateMaj
 * #AGR ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
@@ -666,7 +666,7 @@ Description: "Nomenclature hiérarchique des engagements associés dans FINESS+ 
 * #HAB "Habilitation"
 * #HAB ^property[0].code = #parent
 * #HAB ^property[=].valueCode = #RECO
-* #HAB ^property[0].code = #dateValid
+* #HAB ^property[+].code = #dateValid
 * #HAB ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #HAB ^property[+].code = #dateMaj
 * #HAB ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
@@ -677,7 +677,7 @@ Description: "Nomenclature hiérarchique des engagements associés dans FINESS+ 
 * #ACC "Accréditation"
 * #ACC ^property[0].code = #parent
 * #ACC ^property[=].valueCode = #RECO
-* #ACC ^property[0].code = #dateValid
+* #ACC ^property[+].code = #dateValid
 * #ACC ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #ACC ^property[+].code = #dateMaj
 * #ACC ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
@@ -688,7 +688,7 @@ Description: "Nomenclature hiérarchique des engagements associés dans FINESS+ 
 * #AUT "Autorisation"
 * #AUT ^property[0].code = #parent
 * #AUT ^property[=].valueCode = #RECO
-* #AUT ^property[0].code = #dateValid
+* #AUT ^property[+].code = #dateValid
 * #AUT ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #AUT ^property[+].code = #dateMaj
 * #AUT ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
@@ -699,7 +699,7 @@ Description: "Nomenclature hiérarchique des engagements associés dans FINESS+ 
 * #VAL "Validation"
 * #VAL ^property[0].code = #parent
 * #VAL ^property[=].valueCode = #RECO
-* #VAL ^property[0].code = #dateValid
+* #VAL ^property[+].code = #dateValid
 * #VAL ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #VAL ^property[+].code = #dateMaj
 * #VAL ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
@@ -710,7 +710,7 @@ Description: "Nomenclature hiérarchique des engagements associés dans FINESS+ 
 * #ATT "Attestation"
 * #ATT ^property[0].code = #parent
 * #ATT ^property[=].valueCode = #RECO
-* #ATT ^property[0].code = #dateValid
+* #ATT ^property[+].code = #dateValid
 * #ATT ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #ATT ^property[+].code = #dateMaj
 * #ATT ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
@@ -721,7 +721,7 @@ Description: "Nomenclature hiérarchique des engagements associés dans FINESS+ 
 * #VCO "Visite de conformité"
 * #VCO ^property[0].code = #parent
 * #VCO ^property[=].valueCode = #RECO
-* #VCO ^property[0].code = #dateValid
+* #VCO ^property[+].code = #dateValid
 * #VCO ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #VCO ^property[+].code = #dateMaj
 * #VCO ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
