@@ -7,7 +7,10 @@ Nomenclature hiérarchique des engagements associés dans FINESS+ aux Personnes 
 
 This Code system is referenced in the definition of the following value sets:
 
-* This CodeSystem is not used here; it may be used elsewhere (e.g. specifications and/or implementations that use this content)
+* [Jdv J293 Type Engagement Finess](ValueSet-jdv-j293-type-engagement-finess.md)
+* [Jdv J314 Engagement Finess](ValueSet-jdv-j314-engagement-finess.md)
+* [Jdv J372 Convention Rass](ValueSet-jdv-j372-convention-rass.md)
+* [Jdv J408 Orientation Ms](ValueSet-jdv-j408-orientation-ms.md)
 
 -------
 
@@ -33,17 +36,17 @@ This Code system is referenced in the definition of the following value sets:
       "start" : "2025-07-16T12:00:00+01:00"
     }
   }],
-  "url" : "http://hl7.org/fhir/us/example/CodeSystem/tre-r395-engagement",
+  "url" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r395-engagement",
   "identifier" : [{
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.6.1.376"
   }],
-  "version" : "20260629120000",
+  "version" : "20261221120000",
   "name" : "TreR395Engagement",
   "title" : "Tre R395 Engagement",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-06-29T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Nomenclature hiérarchique des engagements associés dans FINESS+ aux Personnes morales, aux entités géographique, aux groupements ou à leurs activités. Cette TRE remplace la TRE-R278-Convention",
   "jurisdiction" : [{
@@ -56,7 +59,7 @@ This Code system is referenced in the definition of the following value sets:
   "caseSensitive" : false,
   "hierarchyMeaning" : "is-a",
   "content" : "complete",
-  "count" : 39,
+  "count" : 50,
   "property" : [{
     "code" : "parent",
     "uri" : "http://hl7.org/fhir/concept-properties#parent",
@@ -575,12 +578,20 @@ This Code system is referenced in the definition of the following value sets:
       "valueDateTime" : "2021-11-26T12:00:00+01:00"
     },
     {
+      "code" : "dateFin",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
       "code" : "dateMaj",
-      "valueDateTime" : "2021-11-26T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
-      "valueCode" : "active"
+      "valueCode" : "deprecated"
+    },
+    {
+      "code" : "deprecationDate",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "niveau",
@@ -1288,6 +1299,266 @@ This Code system is referenced in the definition of the following value sets:
     {
       "code" : "dateMaj",
       "valueDateTime" : "2018-10-26T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    },
+    {
+      "code" : "niveau",
+      "valueInteger" : 2
+    }]
+  },
+  {
+    "code" : "CCH",
+    "display" : "Convention centre d'hébergement",
+    "property" : [{
+      "code" : "parent",
+      "valueCode" : "CONV"
+    },
+    {
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    },
+    {
+      "code" : "niveau",
+      "valueInteger" : 2
+    }]
+  },
+  {
+    "code" : "CCD",
+    "display" : "Convention-cadre départementale",
+    "property" : [{
+      "code" : "parent",
+      "valueCode" : "CONV"
+    },
+    {
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    },
+    {
+      "code" : "niveau",
+      "valueInteger" : 2
+    }]
+  },
+  {
+    "code" : "CDP",
+    "display" : "Convention de partenariat",
+    "property" : [{
+      "code" : "parent",
+      "valueCode" : "CONV"
+    },
+    {
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    },
+    {
+      "code" : "niveau",
+      "valueInteger" : 2
+    }]
+  },
+  {
+    "code" : "RECO",
+    "display" : "Reconnaissance",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    },
+    {
+      "code" : "niveau",
+      "valueInteger" : 1
+    }]
+  },
+  {
+    "code" : "AGR",
+    "display" : "Agrément",
+    "property" : [{
+      "code" : "parent",
+      "valueCode" : "RECO"
+    },
+    {
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    },
+    {
+      "code" : "niveau",
+      "valueInteger" : 2
+    }]
+  },
+  {
+    "code" : "HAB",
+    "display" : "Habilitation",
+    "property" : [{
+      "code" : "parent",
+      "valueCode" : "RECO"
+    },
+    {
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    },
+    {
+      "code" : "niveau",
+      "valueInteger" : 2
+    }]
+  },
+  {
+    "code" : "ACC",
+    "display" : "Accréditation",
+    "property" : [{
+      "code" : "parent",
+      "valueCode" : "RECO"
+    },
+    {
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    },
+    {
+      "code" : "niveau",
+      "valueInteger" : 2
+    }]
+  },
+  {
+    "code" : "AUT",
+    "display" : "Autorisation",
+    "property" : [{
+      "code" : "parent",
+      "valueCode" : "RECO"
+    },
+    {
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    },
+    {
+      "code" : "niveau",
+      "valueInteger" : 2
+    }]
+  },
+  {
+    "code" : "VAL",
+    "display" : "Validation",
+    "property" : [{
+      "code" : "parent",
+      "valueCode" : "RECO"
+    },
+    {
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    },
+    {
+      "code" : "niveau",
+      "valueInteger" : 2
+    }]
+  },
+  {
+    "code" : "ATT",
+    "display" : "Attestation",
+    "property" : [{
+      "code" : "parent",
+      "valueCode" : "RECO"
+    },
+    {
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    },
+    {
+      "code" : "niveau",
+      "valueInteger" : 2
+    }]
+  },
+  {
+    "code" : "VCO",
+    "display" : "Visite de conformité",
+    "property" : [{
+      "code" : "parent",
+      "valueCode" : "RECO"
+    },
+    {
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
