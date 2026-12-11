@@ -52,11 +52,11 @@ Requête sur le SMT
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.3.3.51"
   }],
-  "version" : "20241025120000",
+  "version" : "20261221120000",
   "name" : "JDV_J41_TypeHoraire_ROR",
   "status" : "active",
   "experimental" : false,
-  "date" : "2024-10-25T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Type horaire",
   "jurisdiction" : [{
@@ -83,7 +83,7 @@ Requête sur le SMT
       },
       {
         "code" : "04",
-        "display" : "Horaire d'ouverture du secrétariat"
+        "display" : "Horaire d'ouverture téléphonique"
       },
       {
         "code" : "05",

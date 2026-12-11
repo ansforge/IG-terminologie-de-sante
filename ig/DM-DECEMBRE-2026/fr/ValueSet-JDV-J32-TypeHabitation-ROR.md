@@ -52,11 +52,11 @@ Requête sur le SMT
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.3.3.36"
   }],
-  "version" : "20200424120000",
+  "version" : "20261221120000",
   "name" : "JDV_J32_TypeHabitation_ROR",
   "status" : "active",
   "experimental" : false,
-  "date" : "2020-04-24T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Type habitation - ROR",
   "jurisdiction" : [{
@@ -96,6 +96,10 @@ Requête sur le SMT
       {
         "code" : "07",
         "display" : "F4"
+      },
+      {
+        "code" : "08",
+        "display" : "Studio"
       }]
     }]
   }

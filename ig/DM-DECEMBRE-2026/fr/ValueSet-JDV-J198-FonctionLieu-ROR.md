@@ -52,11 +52,11 @@ Requête sur le SMT
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.3.4.30"
   }],
-  "version" : "20260601120000",
+  "version" : "20261221120000",
   "name" : "JDV_J198_FonctionLieu_ROR",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-06-01T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Destination d'usage du lieu pour le lieu de réalisation de l'offre.",
   "jurisdiction" : [{
@@ -184,6 +184,26 @@ Requête sur le SMT
       {
         "code" : "029",
         "display" : "Plateau de médecine nucléaire"
+      },
+      {
+        "code" : "030",
+        "display" : "Hébergement social (S)"
+      },
+      {
+        "code" : "031",
+        "display" : "Local de cabinet de ville de pédicurie podologie"
+      },
+      {
+        "code" : "032",
+        "display" : "Local de cabinet de ville d'orthoptie"
+      },
+      {
+        "code" : "033",
+        "display" : "Local de cabinet de ville de psychomotricité"
+      },
+      {
+        "code" : "034",
+        "display" : "Plateau d'activité"
       }]
     }]
   }

@@ -39,11 +39,11 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.3.3.12"
   }],
-  "version" : "20261102120000",
+  "version" : "20261221120000",
   "name" : "TRE_R211_ActiviteOperationnelle",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-02T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Activite Operationnelle",
   "jurisdiction" : [{
@@ -5918,14 +5918,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   },
   {
     "code" : "317",
-    "display" : "Informer, évaluer, accompagner et orienter pour l'ouverture des droits et l'accès aux prestations pour l'aidé et l'aidant",
+    "display" : "Informer, évaluer, accompagner et orienter pour l'ouverture des droits et l'accès aux prestations",
     "designation" : [{
       "language" : "fr-FR",
       "use" : {
         "system" : "http://snomed.info/sct",
         "code" : "900000000000013009"
       },
-      "value" : "Inform, éval, accomp et orient ouverture droits et accès presta aidé et aidant"
+      "value" : "Inform, éval, accomp et orient pour l'ouverture des droits et l'accès aux presta"
     }],
     "property" : [{
       "code" : "dateValid",
@@ -5933,7 +5933,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2018-01-26T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -8244,7 +8244,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   },
   {
     "code" : "451",
-    "display" : "Exploration des troubles du sommeil",
+    "display" : "Exploration des troubles du sommeil et de la vigilance",
     "definition" : "Cette exploration consiste en des examens qui permettent d'enregistrer et d'analyser le sommeil au plan neurologique, respiratoire et cardiologique, ils comprennent entre autres la polysomnographie (correspond à l'exploration nocturne), des tests de maintien d'éveil et des tests de latence d'endormissement correspondent à l'exploration diurne",
     "property" : [{
       "code" : "dateValid",
@@ -8252,7 +8252,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-07-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -10933,13 +10933,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "602",
     "display" : "Pair aidance pour l'autodétermination",
+    "definition" : "Activité de soins ou d'accompagnement dans laquelle une personne ayant elle-même vécu l'expérience d'un trouble psychique ou d'un handicap soutient d'autres personnes dans une situation similaire, en mobilisant son savoir expérientiel pour renforcer leur pouvoir d'agir et leur capacité à prendre les décisions qui les concernent. La pair-aidance vise ainsi à favoriser le rétablissement et l'autodétermination, définie par la HAS comme la capacité d'une personne à orienter sa vie selon ses propres préférences et objectifs, sans substitution aux soins professionnels.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-03-30T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-03-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -10965,13 +10966,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "604",
     "display" : "Chirurgie pédiatrique spécialisée orthopédique",
+    "definition" : "Branche de la chirurgie pédiatrique  portant sur la prise en charge chirurgicale des affections de l'appareil locomoteur (os, articulations, muscles, tendons) de l'enfant de moins de quinze ans, réalisée exclusivement dans des établissements titulaires d'une autorisation. Elle s'étend jusqu'à dix-huit ans pour les pathologies pédiatriques spécifiques (malformation, polyhandicap, maladie chronique).",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-03-30T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-03-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -10981,13 +10983,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "605",
     "display" : "Chirurgie pédiatrique spécialisée digestif et viscérale",
+    "definition" : "Branche de la chirurgie pédiatrique, portant sur la prise en charge chirurgicale des affections de l'appareil digestif, urinaire et thoracique de l'enfant de moins de quinze ans, et jusqu'à dix-huit ans en cas de pathologie pédiatrique spécifique (malformation, polyhandicap, maladie chronique), réalisée exclusivement dans des établissements titulaires d'une autorisation.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-03-30T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-03-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -10996,14 +10999,15 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   },
   {
     "code" : "606",
-    "display" : "Accompagnement pour l’autodétermination de la personne",
+    "display" : "Accompagnement pour l'autodétermination de la personne",
+    "definition" : "Ensemble des actions de soutien menéespour permettre à la personne en situation de handicap rare d'être actrice de sa vie, en développant sa capacité à faire des choix et à prendre des décisions relatives à sa propre qualité de vie, librement et sans influence externe indue. Ces actions s'inscrivent dans les missions du 3e schéma national handicaps rares, qui identifie explicitement le soutien aux initiatives en faveur de l'autodétermination des personnes en situation de handicap rare.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-03-30T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-03-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -11061,13 +11065,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "610",
     "display" : "Pédiatrie spécialisée neurologie",
+    "definition" : "Branche de la pédiatrie, dédiée au diagnostic et à la prise en charge des maladies du système nerveux de l'enfant (épilepsies, maladies neuromusculaires, pathologies du développement psychomoteur, maladies de la moelle, des nerfs et des muscles , etc) depuis la période néonatale jusqu'à l'adolescence.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-03-30T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-03-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -11077,13 +11082,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "611",
     "display" : "Pédiatrie spécialisée pneumologie",
+    "definition" : "Branche de la pédiatrie, dédiée au dépistage, au diagnostic, au traitement et au suivi des maladies respiratoires et allergiques de l'enfant  (asthme, bronchiolites récurrentes, mucoviscidose, malformations pulmonaires congénitales, troubles du sommeil et maladies respiratoires rares , etc) de la naissance à la fin de l'adolescence.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-03-30T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-03-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -11127,13 +11133,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "614",
     "display" : "Soins infirmiers en pratique avancée en pathologies chroniques stabilisées",
+    "definition" : "Activité exercée par un infirmier titulaire du diplôme d'État d'infirmier en pratique avancée (DE IPA, grade master, mention « pathologies chroniques stabilisées »), chargé du suivi clinique, de la coordination des soins et du renouvellement ou de l'adaptation des prescriptions médicales pour les patients atteints de pathologies chroniques dont l'état est stabilisé, dans le cadre d'un protocole établi avec le médecin référent.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-03-30T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-03-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -11143,13 +11150,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "615",
     "display" : "Soins infirmiers en pratique avancée en oncologie et hémato-oncologie",
+    "definition" : "Activité exercée par un infirmier titulaire du diplôme d'État d'infirmier en pratique avancée (DE IPA, grade master, mention « oncologie et hémato-oncologie »), chargé du suivi clinique, de la coordination des soins et du renouvellement ou de l'adaptation des prescriptions médicales pour les patients pris en charge en oncologie ou hémato-oncologie, dans le cadre d'un protocole établi avec le médecin référent.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-03-30T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-03-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -11159,13 +11167,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "616",
     "display" : "Soins infirmiers en pratique avancée en maladie rénale chronique",
+    "definition" : "Activité exercée par un infirmier titulaire du diplôme d'État d'infirmier en pratique avancée (DE IPA, grade master, mention « maladie rénale chronique, dialyse, transplantation rénale »), chargé du suivi clinique, de la coordination des soins et du renouvellement ou de l'adaptation des prescriptions médicales pour les patients atteints de maladie rénale chronique, en dialyse ou transplantés, dans le cadre d'un protocole établi avec le médecin référent.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-03-30T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-03-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -11175,13 +11184,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "617",
     "display" : "Soins infirmiers en pratique avancée en santé mentale",
+    "definition" : "Activité exercée par un infirmier titulaire du diplôme d'État d'infirmier en pratique avancée (DE IPA, grade master, mention « psychiatrie et santé mentale »), chargé du suivi clinique, de la coordination des soins et du renouvellement ou de l'adaptation des prescriptions médicales pour les patients atteints de troubles psychiatriques, dans le cadre d'un protocole établi avec le médecin référent.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-03-30T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-03-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -11191,13 +11201,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "618",
     "display" : "Collecte de don de lait maternel cru",
+    "definition" : "Activité par laquelle un lactarium autorisé recueille, après entretien préalable avec la donneuse et contrôle des conditions d'hygiène et d'asepsie, le lait maternel non traité par la chaleur (lait cru) en vue de sa préparation, qualification et pasteurisation ultérieure. Cette collecte ne peut être réalisée que par un lactarium autorisé par l'ANSM, le don direct de lait cru entre mères étant proscrit en raison des risques infectieux.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-06-29T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-06-29T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -11207,13 +11218,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "619",
     "display" : "Distribution de lait maternel pasteurisé",
+    "definition" : "Activité par laquelle un lactarium autorisé fournit, sur prescription médicale, du lait maternel ayant subi un traitement thermique (pasteurisation) visant à réduire le nombre de bactéries, champignons et virus, à destination des services de soins accueillant des nouveau-nés, en priorité des prématurés , ne pouvant bénéficier de l'allaitement maternel direct.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-06-29T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-06-29T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -11223,13 +11235,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "620",
     "display" : "Bilan psychomoteur",
+    "definition" : "Acte professionnel réalisé sur prescription médicale par un psychomotricien diplômé d'État, consistant en un examen approfondi des capacités et des difficultés psychomotrices du patient  :développement psychomoteur, tonus, posture, schéma corporel, organisation spatio-temporelle, coordination etc; au moyen d'entretiens cliniques, d'observations et de tests standardisés, aboutissant à un diagnostic psychomoteur.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-06-29T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-06-29T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -11239,13 +11252,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "621",
     "display" : "Soin psychomoteur",
+    "definition" : "Acte professionnel réalisé sur prescription médicale par un psychomotricien diplômé d'État, visant, par des techniques corporelles adaptées : relaxation dynamique, éducation gestuelle, expression corporelle, activités rythmiques, jeu, équilibration, etc, à rééduquer les troubles du développement psychomoteur ou les désordres psychomoteurs, et à contribuer au traitement des déficiences intellectuelles, des troubles caractériels ou émotionnels et des troubles de la représentation du corps.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-06-29T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-06-29T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -11271,6 +11285,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "623",
     "display" : "Stimulation psychomotrice (stimulation du fonctionnement psychomoteur à visée préventive)",
+    "definition" : "Acte professionnel réalisé par un psychomotricien diplômé d'État, visant, par des techniques d'éveil corporel, sensoriel et moteur adaptées à l'âge et au profil de la personne, à soutenir le développement psychomoteur et à prévenir l'apparition ou l'aggravation de troubles psychomoteurs avant qu'ils ne soient constitués. Elle se distingue de la rééducation par son intention préventive et son inscription dans une dynamique de soin précoce.",
     "designation" : [{
       "language" : "fr-FR",
       "use" : {
@@ -11285,7 +11300,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-06-29T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -11294,14 +11309,15 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   },
   {
     "code" : "624",
-    "display" : "Rééducation de la graphomotricité et de l’écriture (dysgraphie)",
+    "display" : "Rééducation de la graphomotricité et de l'écriture (dysgraphie)",
+    "definition" : "Acte professionnel réalisé par un psychomotricien diplômé d'État, consistant à rééduquer les troubles de la coordination fine et de la production graphique, notamment la dysgraphie, définie comme une difficulté persistante dans le geste d'écriture affectant la qualité, la lisibilité ou la fluidité de la trace écrite, par des techniques d'éducation gestuelle, d'expression graphique et de régulation tonique. Elle s'inscrit dans le cadre réglementaire des actes de rééducation des maladresses motrices et gestuelles et des dyspraxies.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-06-29T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-06-29T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -11370,6 +11386,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "628",
     "display" : "Dispensation de médicaments et autres produits de santé appartenant au monopole pharmaceutique",
+    "definition" : "Acte pharmaceutique par lequel un pharmacien délivre, dans le cadre du monopole pharmaceutique, des médicaments et autres produits réservés à la pharmacie, sur présentation d'une ordonnance ou, pour les médicaments non soumis à prescription, à la demande du patient , en procédant à l'analyse de l'ordonnance, à la préparation éventuelle des doses et à la délivrance des conseils de bon usage indispensables à la sécurité du traitement. Ce monopole est une mission de santé publique exclusive.",
     "designation" : [{
       "language" : "fr-FR",
       "use" : {
@@ -11384,7 +11401,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-06-29T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -11394,13 +11411,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "629",
     "display" : "Conseil et accompagnement dans la gestion des traitements",
+    "definition" : "Mission dévolue au pharmacien, consistant à accompagner le patient dans la compréhension et l'observance de son traitement médicamenteux, à détecter les interactions médicamenteuses, à identifier les situations à risque de iatrogénie et à orienter, le cas échéant, vers le médecin prescripteur. Elle comprend notamment les entretiens pharmaceutiques structurés, obligatoires ou recommandés pour certaines pathologies ou traitements (anticoagulants oraux, asthme, chimiothérapies orales, grossesse, antalgiques opioïdes de palier 2).",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-06-29T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-06-29T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -11410,13 +11428,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "630",
     "display" : "Evaluation et accompagnement des auteurs de violences conjugales",
+    "definition" : "Activité de prise en charge pluridisciplinaire, sanitaire, sociale, éducative et psychologique, destinée aux auteurs de violences conjugales, visant à évaluer le risque de récidive, engager un travail de reconnaissance des faits et de compréhension du passage à l'acte, et soutenir la construction d'un projet de changement de comportement.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-07-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -11451,13 +11470,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "632",
     "display" : "Médecine nucléaire - Diagnostic",
+    "definition" : "Activité spécialisée de médecine nucléaire, consistant en l'administration au patient d'un médicament radiopharmaceutique en source non scellée dans un but diagnostique , notamment par imagerie scintigraphique, TEP ou TEMP , permettant d'explorer le fonctionnement des organes et de détecter des pathologies cancéreuses, cardiovasculaires, neurologiques ou osseuses.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-09-28T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-09-28T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -11467,13 +11487,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "633",
     "display" : "Médecine nucléaire - Thérapie",
+    "definition" : "Activité spécialisée  de médecine nucléaire, consistant en l'administration au patient d'un médicament radiopharmaceutique en source non scellée dans un but thérapeutique, notamment par irathérapie, radioimmunothérapie ou radiothérapie interne vectorisée , en vue de détruire des cellules pathologiques ciblées, en particulier dans les pathologies cancéreuses.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-09-28T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-09-28T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",

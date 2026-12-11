@@ -37,11 +37,11 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.3.3.50"
   }],
-  "version" : "20241025120000",
+  "version" : "20261221120000",
   "name" : "TRE_R252_TypeHoraire",
   "status" : "active",
   "experimental" : false,
-  "date" : "2024-10-25T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Type horaire",
   "jurisdiction" : [{
@@ -137,22 +137,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   },
   {
     "code" : "04",
-    "display" : "Horaire d'ouverture du secrétariat",
-    "designation" : [{
-      "language" : "fr-FR",
-      "use" : {
-        "system" : "http://snomed.info/sct",
-        "code" : "900000000000013009"
-      },
-      "value" : "Horaire secrétariat"
-    }],
+    "display" : "Horaire d'ouverture téléphonique",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2018-04-27T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2018-04-27T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
