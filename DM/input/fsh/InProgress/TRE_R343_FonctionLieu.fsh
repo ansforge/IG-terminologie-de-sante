@@ -10,15 +10,14 @@ Description: "Destination d'usage du lieu"
 * ^url = "https://mos.esante.gouv.fr/NOS/TRE_R343-FonctionLieu/FHIR/TRE-R343-FonctionLieu"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.3.3.227"
-* ^version = "20260601120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-06-01T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FRA
 * ^caseSensitive = false
 * ^content = #complete
-* ^count = 29
 * ^property[0].code = #dateValid
 * ^property[=].uri = "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid"
 * ^property[=].description = "date de validité d'un code concept"
@@ -313,3 +312,50 @@ Description: "Destination d'usage du lieu"
 * #029 ^property[=].valueDateTime = "2026-06-01T12:00:00+01:00"
 * #029 ^property[+].code = #status
 * #029 ^property[=].valueCode = #active
+* #030 "Hébergement social (S)"
+* #030 ^property[0].code = #dateValid
+* #030 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #030 ^property[+].code = #dateMaj
+* #030 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #030 ^property[+].code = #status
+* #030 ^property[=].valueCode = #active
+* #031 "Local de cabinet de ville de pédicurie podologie"
+* #031 ^designation.language = #fr-FR
+* #031 ^designation.use.system = "http://snomed.info/sct"
+* #031 ^designation.use = $sct#900000000000013009
+* #031 ^designation.value = "Local de pédicurie podologie"
+* #031 ^property[0].code = #dateValid
+* #031 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #031 ^property[+].code = #dateMaj
+* #031 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #031 ^property[+].code = #status
+* #031 ^property[=].valueCode = #active
+* #032 "Local de cabinet de ville d'orthoptie"
+* #032 ^designation.language = #fr-FR
+* #032 ^designation.use.system = "http://snomed.info/sct"
+* #032 ^designation.use = $sct#900000000000013009
+* #032 ^designation.value = "Local d'orthoptie"
+* #032 ^property[0].code = #dateValid
+* #032 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #032 ^property[+].code = #dateMaj
+* #032 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #032 ^property[+].code = #status
+* #032 ^property[=].valueCode = #active
+* #033 "Local de cabinet de ville de psychomotricité"
+* #033 ^designation.language = #fr-FR
+* #033 ^designation.use.system = "http://snomed.info/sct"
+* #033 ^designation.use = $sct#900000000000013009
+* #033 ^designation.value = "Local de psychomotricité"
+* #033 ^property[0].code = #dateValid
+* #033 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #033 ^property[+].code = #dateMaj
+* #033 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #033 ^property[+].code = #status
+* #033 ^property[=].valueCode = #active
+* #034 "Plateau d'activité"
+* #034 ^property[0].code = #dateValid
+* #034 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #034 ^property[+].code = #dateMaj
+* #034 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #034 ^property[+].code = #status
+* #034 ^property[=].valueCode = #active

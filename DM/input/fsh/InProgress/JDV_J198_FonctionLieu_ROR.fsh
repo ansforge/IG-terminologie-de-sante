@@ -10,10 +10,10 @@ Description: "Destination d'usage du lieu pour le lieu de réalisation de l'offr
 * ^url = "https://mos.esante.gouv.fr/NOS/JDV_J198-FonctionLieu-ROR/FHIR/JDV-J198-FonctionLieu-ROR"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.3.4.30"
-* ^version = "20260601120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-06-01T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FRA
 * $TRE-R343-FonctionLieu#001 "Hébergement MCO"
@@ -45,3 +45,8 @@ Description: "Destination d'usage du lieu pour le lieu de réalisation de l'offr
 * $TRE-R343-FonctionLieu#027 "Local de cabinet de ville d’ophtalmologie"
 * $TRE-R343-FonctionLieu#028 "Local de cabinet de ville de pneumologie"
 * $TRE-R343-FonctionLieu#029 "Plateau de médecine nucléaire"
+* $TRE-R343-FonctionLieu#030 "Hébergement social (S)"
+* $TRE-R343-FonctionLieu#031 "Local de cabinet de ville de pédicurie podologie"
+* $TRE-R343-FonctionLieu#032 "Local de cabinet de ville d'orthoptie"
+* $TRE-R343-FonctionLieu#033 "Local de cabinet de ville de psychomotricité"
+* $TRE-R343-FonctionLieu#034 "Plateau d'activité"
