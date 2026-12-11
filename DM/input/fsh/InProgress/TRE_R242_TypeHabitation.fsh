@@ -9,10 +9,10 @@ Description: "Type habitation"
 * ^url = "https://mos.esante.gouv.fr/NOS/TRE_R242-TypeHabitation/FHIR/TRE-R242-TypeHabitation"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.3.3.35"
-* ^version = "20231215120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2023-12-15T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FRA
 * ^caseSensitive = false
@@ -87,3 +87,10 @@ Description: "Type habitation"
 * #07 ^property[=].valueDateTime = "2019-03-29T12:00:00+01:00"
 * #07 ^property[+].code = #status
 * #07 ^property[=].valueCode = #active
+* #08 "Studio"
+* #08 ^property[0].code = #dateValid
+* #08 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #08 ^property[+].code = #dateMaj
+* #08 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #08 ^property[+].code = #status
+* #08 ^property[=].valueCode = #active
