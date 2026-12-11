@@ -9,15 +9,14 @@ Description: "Spécialisation de prise en charge"
 * ^url = "https://mos.esante.gouv.fr/NOS/TRE_R245-SpecialisationDePriseEnCharge/FHIR/TRE-R245-SpecialisationDePriseEnCharge"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.3.3.41"
-* ^version = "20260730120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-07-30T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FRA
 * ^caseSensitive = false
 * ^content = #complete
-* ^count = 68
 * ^property[0].code = #dateValid
 * ^property[=].description = "date de validité d'un code concept"
 * ^property[=].type = #dateTime
@@ -550,3 +549,10 @@ Description: "Spécialisation de prise en charge"
 * #68 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #68 ^property[+].code = #status
 * #68 ^property[=].valueCode = #active
+* #69 "Hébergement social (S)"
+* #69 ^property[0].code = #dateValid
+* #69 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #69 ^property[+].code = #dateMaj
+* #69 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #69 ^property[+].code = #status
+* #69 ^property[=].valueCode = #active
