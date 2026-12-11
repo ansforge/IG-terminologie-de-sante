@@ -3040,15 +3040,15 @@ Description: "liste des autorités structurée en plusieurs types d'autorités :
 * #CR-11 ^property[=].valueBoolean = true
 * #CR-11 ^property[+].code = #autoriteEnregistrementFiness
 * #CR-11 ^property[=].valueBoolean = false
-* #CR-24 "CR-24 : Conseil régional Normandie"
+* #CR-24 "CR-24 : Conseil régional Centre-Val de Loire"
 * #CR-24 ^designation[0].language = #fr-FR
 * #CR-24 ^designation[=].use.system = "http://snomed.info/sct"
 * #CR-24 ^designation[=].use = $sct#900000000000013009
-* #CR-24 ^designation[=].value = "CR Normandie"
+* #CR-24 ^designation[=].value = "CR Centre-Val de Loire"
 * #CR-24 ^property[0].code = #dateValid
 * #CR-24 ^property[=].valueDateTime = "2026-06-29T00:00:00+01:00"
 * #CR-24 ^property[+].code = #dateMaj
-* #CR-24 ^property[=].valueDateTime = "2026-06-29T00:00:00+01:00"
+* #CR-24 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #CR-24 ^property[+].code = #status
 * #CR-24 ^property[=].valueCode = #active
 * #CR-24 ^property[+].code = #niveau
