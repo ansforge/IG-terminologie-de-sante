@@ -9,10 +9,10 @@ Description: "Type horaire"
 * ^url = "https://mos.esante.gouv.fr/NOS/TRE_R252-TypeHoraire/FHIR/TRE-R252-TypeHoraire"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.3.3.50"
-* ^version = "20241025120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2024-10-25T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FRA
 * ^caseSensitive = false
@@ -59,15 +59,11 @@ Description: "Type horaire"
 * #03 ^property[=].valueDateTime = "2018-04-27T12:00:00+01:00"
 * #03 ^property[+].code = #status
 * #03 ^property[=].valueCode = #active
-* #04 "Horaire d'ouverture du secrétariat"
-* #04 ^designation.language = #fr-FR
-* #04 ^designation.use.system = "http://snomed.info/sct"
-* #04 ^designation.use = $sct#900000000000013009
-* #04 ^designation.value = "Horaire secrétariat"
+* #04 "Horaire d'ouverture téléphonique"
 * #04 ^property[0].code = #dateValid
 * #04 ^property[=].valueDateTime = "2018-04-27T12:00:00+01:00"
 * #04 ^property[+].code = #dateMaj
-* #04 ^property[=].valueDateTime = "2018-04-27T12:00:00+01:00"
+* #04 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #04 ^property[+].code = #status
 * #04 ^property[=].valueCode = #active
 * #05 "Horaire de visite à domicile" "Horaire d'intervention d'un professionnel de santé au domicile d'un patient ou d'un usager pour assurer une continuité des soins et/ou de la prise en charge, de l'accompagnement"
