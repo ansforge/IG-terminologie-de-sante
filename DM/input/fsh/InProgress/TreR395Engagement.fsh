@@ -8,18 +8,18 @@ Description: "Nomenclature hiérarchique des engagements associés dans FINESS+ 
 * ^language = #fr-FR
 * ^extension.url = "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod"
 * ^extension.valuePeriod.start = "2025-07-16T12:00:00+01:00"
+* ^url = "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r395-engagement"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.1.6.1.376"
-* ^version = "20260629120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-06-29T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FRA
 * ^caseSensitive = false
 * ^hierarchyMeaning = #is-a
 * ^content = #complete
-* ^count = 39
 * ^property[0].code = #parent
 * ^property[=].uri = "http://hl7.org/fhir/concept-properties#parent"
 * ^property[=].description = "An immediate parent of the concept in the hierarchy"
@@ -269,10 +269,14 @@ Description: "Nomenclature hiérarchique des engagements associés dans FINESS+ 
 * #EX1 ^property[=].valueCode = #CONV
 * #EX1 ^property[+].code = #dateValid
 * #EX1 ^property[=].valueDateTime = "2021-11-26T12:00:00+01:00"
+* #EX1 ^property[+].code = #dateFin
+* #EX1 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #EX1 ^property[+].code = #dateMaj
-* #EX1 ^property[=].valueDateTime = "2021-11-26T12:00:00+01:00"
+* #EX1 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #EX1 ^property[+].code = #status
-* #EX1 ^property[=].valueCode = #active
+* #EX1 ^property[=].valueCode = #deprecated
+* #EX1 ^property[+].code = #deprecationDate
+* #EX1 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #EX1 ^property[+].code = #niveau
 * #EX1 ^property[=].valueInteger = 2
 * #EX2 "Expérimentation SSIAD et/ou SAAD + SPASAD si GCSMS"
@@ -606,3 +610,122 @@ Description: "Nomenclature hiérarchique des engagements associés dans FINESS+ 
 * #UNI ^property[=].valueCode = #active
 * #UNI ^property[+].code = #niveau
 * #UNI ^property[=].valueInteger = 2
+* #CCH "Convention centre d'hébergement"
+* #CCH ^property[0].code = #parent
+* #CCH ^property[=].valueCode = #CONV
+* #CCH ^property[0].code = #dateValid
+* #CCH ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #CCH ^property[+].code = #dateMaj
+* #CCH ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #CCH ^property[+].code = #status
+* #CCH ^property[=].valueCode = #active
+* #CCH ^property[+].code = #niveau
+* #CCH ^property[=].valueInteger = 2
+* #CCD "Convention-cadre départementale"
+* #CCD ^property[0].code = #parent
+* #CCD ^property[=].valueCode = #CONV
+* #CCD ^property[0].code = #dateValid
+* #CCD ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #CCD ^property[+].code = #dateMaj
+* #CCD ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #CCD ^property[+].code = #status
+* #CCD ^property[=].valueCode = #active
+* #CCD ^property[+].code = #niveau
+* #CCD ^property[=].valueInteger = 2
+* #CDP "Convention de partenariat"
+* #CDP ^property[0].code = #parent
+* #CDP ^property[=].valueCode = #CONV
+* #CDP ^property[0].code = #dateValid
+* #CDP ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #CDP ^property[+].code = #dateMaj
+* #CDP ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #CDP ^property[+].code = #status
+* #CDP ^property[=].valueCode = #active
+* #CDP ^property[+].code = #niveau
+* #CDP ^property[=].valueInteger = 2
+* #RECO "Reconnaissance"
+* #RECO ^property[0].code = #dateValid
+* #RECO ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #RECO ^property[+].code = #dateMaj
+* #RECO ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #RECO ^property[+].code = #status
+* #RECO ^property[=].valueCode = #active
+* #RECO ^property[+].code = #niveau
+* #RECO ^property[=].valueInteger = 1
+* #AGR "Agrément"
+* #AGR ^property[0].code = #parent
+* #AGR ^property[=].valueCode = #RECO
+* #AGR ^property[0].code = #dateValid
+* #AGR ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #AGR ^property[+].code = #dateMaj
+* #AGR ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #AGR ^property[+].code = #status
+* #AGR ^property[=].valueCode = #active
+* #AGR ^property[+].code = #niveau
+* #AGR ^property[=].valueInteger = 2
+* #HAB "Habilitation"
+* #HAB ^property[0].code = #parent
+* #HAB ^property[=].valueCode = #RECO
+* #HAB ^property[0].code = #dateValid
+* #HAB ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #HAB ^property[+].code = #dateMaj
+* #HAB ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #HAB ^property[+].code = #status
+* #HAB ^property[=].valueCode = #active
+* #HAB ^property[+].code = #niveau
+* #HAB ^property[=].valueInteger = 2
+* #ACC "Accréditation"
+* #ACC ^property[0].code = #parent
+* #ACC ^property[=].valueCode = #RECO
+* #ACC ^property[0].code = #dateValid
+* #ACC ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #ACC ^property[+].code = #dateMaj
+* #ACC ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #ACC ^property[+].code = #status
+* #ACC ^property[=].valueCode = #active
+* #ACC ^property[+].code = #niveau
+* #ACC ^property[=].valueInteger = 2
+* #AUT "Autorisation"
+* #AUT ^property[0].code = #parent
+* #AUT ^property[=].valueCode = #RECO
+* #AUT ^property[0].code = #dateValid
+* #AUT ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #AUT ^property[+].code = #dateMaj
+* #AUT ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #AUT ^property[+].code = #status
+* #AUT ^property[=].valueCode = #active
+* #AUT ^property[+].code = #niveau
+* #AUT ^property[=].valueInteger = 2
+* #VAL "Validation"
+* #VAL ^property[0].code = #parent
+* #VAL ^property[=].valueCode = #RECO
+* #VAL ^property[0].code = #dateValid
+* #VAL ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #VAL ^property[+].code = #dateMaj
+* #VAL ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #VAL ^property[+].code = #status
+* #VAL ^property[=].valueCode = #active
+* #VAL ^property[+].code = #niveau
+* #VAL ^property[=].valueInteger = 2
+* #ATT "Attestation"
+* #ATT ^property[0].code = #parent
+* #ATT ^property[=].valueCode = #RECO
+* #ATT ^property[0].code = #dateValid
+* #ATT ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #ATT ^property[+].code = #dateMaj
+* #ATT ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #ATT ^property[+].code = #status
+* #ATT ^property[=].valueCode = #active
+* #ATT ^property[+].code = #niveau
+* #ATT ^property[=].valueInteger = 2
+* #VCO "Visite de conformité"
+* #VCO ^property[0].code = #parent
+* #VCO ^property[=].valueCode = #RECO
+* #VCO ^property[0].code = #dateValid
+* #VCO ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #VCO ^property[+].code = #dateMaj
+* #VCO ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #VCO ^property[+].code = #status
+* #VCO ^property[=].valueCode = #active
+* #VCO ^property[+].code = #niveau
+* #VCO ^property[=].valueInteger = 2

@@ -9,18 +9,18 @@ Remarque : Cette TRE est juste initialisée avec les codes FINESS+"""
 * ^language = #fr-FR
 * ^extension.url = "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod"
 * ^extension.valuePeriod.start = "1900-01-01T00:00:00+01:00"
+* ^url = "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r378-motif-arrete"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.1.6.1.293"
-* ^version = "20260629120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-06-29T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FRA
 * ^caseSensitive = false
 * ^valueSet = "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r378-motif-arrete?vs"
 * ^content = #complete
-* ^count = 7
 * ^property[0].code = #dateValid
 * ^property[=].uri = "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid"
 * ^property[=].description = "date de validité d'un code concept"
@@ -94,3 +94,38 @@ Remarque : Cette TRE est juste initialisée avec les codes FINESS+"""
 * #X ^property[=].valueDateTime = "1900-01-01T00:00:00+01:00"
 * #X ^property[+].code = #status
 * #X ^property[=].valueCode = #active
+* #MAC "Modification des activités" "Petite extension, conversion, extension, régularisation (capacité, recomposition de l'offre, redistribution de l'offre, conversion de places), réduction, modification de ZI, médicalisation de place, transformation (des mesures qui deviennent des places d'hebergement)"
+* #MAC ^property[0].code = #dateValid
+* #MAC ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #MAC ^property[+].code = #dateMaj
+* #MAC ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #MAC ^property[+].code = #status
+* #MAC ^property[=].valueCode = #active
+* #MAD "Modifications administratives" "Changement d'adresse, changement administratif d'adresse, changement de dénomination, modification d'autorisation, prorogation de caducité"
+* #MAD ^property[0].code = #dateValid
+* #MAD ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #MAD ^property[+].code = #dateMaj
+* #MAD ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #MAD ^property[+].code = #status
+* #MAD ^property[=].valueCode = #active
+* #IDE "Intégration au droit commun d'un dispositif expérimental"
+* #IDE ^property[0].code = #dateValid
+* #IDE ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #IDE ^property[+].code = #dateMaj
+* #IDE ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #IDE ^property[+].code = #status
+* #IDE ^property[=].valueCode = #active
+* #REN "Renouvellement"
+* #REN ^property[0].code = #dateValid
+* #REN ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #REN ^property[+].code = #dateMaj
+* #REN ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #REN ^property[+].code = #status
+* #REN ^property[=].valueCode = #active
+* #ANN "Annexe" "Reconnaissance d'une activité annexe"
+* #ANN ^property[0].code = #dateValid
+* #ANN ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #ANN ^property[+].code = #dateMaj
+* #ANN ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #ANN ^property[+].code = #status
+* #ANN ^property[=].valueCode = #active
