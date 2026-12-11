@@ -10,10 +10,10 @@ Description: "Prestations que peut réaliser une structure et qui permettent de 
 * ^url = "https://mos.esante.gouv.fr/NOS/JDV_J238-TypeOffre-ROR/FHIR/JDV-J238-TypeOffre-ROR"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.3.4.65"
-* ^version = "20261102120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-11-02T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FRA
 * $TRE-R244-CategorieOrganisation#01 "Appartement thérapeutique en psychiatrie"
@@ -323,3 +323,4 @@ Description: "Prestations que peut réaliser une structure et qui permettent de 
 * $TRE-R244-CategorieOrganisation#320 "Offre de relayage au domicile"
 * $TRE-R244-CategorieOrganisation#321 "Point d'accès de téléconsultation"
 * $TRE-R244-CategorieOrganisation#322 "Centre de Santé et de Médiation en Santé Sexuelle (CSMSS)"
+* $TRE-R244-CategorieOrganisation#323 "Maison-relais / Pension de famille / Résidence accueil"

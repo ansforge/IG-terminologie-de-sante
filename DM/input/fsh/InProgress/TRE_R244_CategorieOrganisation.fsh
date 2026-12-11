@@ -10,15 +10,14 @@ Description: "Catégorie d'organisation"
 * ^url = "https://mos.esante.gouv.fr/NOS/TRE_R244-CategorieOrganisation/FHIR/TRE-R244-CategorieOrganisation"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.3.3.39"
-* ^version = "20261102120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-11-02T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FRA
 * ^caseSensitive = false
 * ^content = #complete
-* ^count = 322
 * ^property[0].code = #dateValid
 * ^property[=].uri = "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid"
 * ^property[=].description = "date de validité d'un code concept"
@@ -3501,3 +3500,10 @@ Description: "Catégorie d'organisation"
 * #322 ^property[=].valueDateTime = "2026-11-02T12:00:00+01:00"
 * #322 ^property[+].code = #status
 * #322 ^property[=].valueCode = #active
+* #323 "Maison-relais / Pension de famille / Résidence accueil"
+* #323 ^property[0].code = #dateValid
+* #323 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #323 ^property[+].code = #dateMaj
+* #323 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #323 ^property[+].code = #status
+* #323 ^property[=].valueCode = #active
