@@ -549,7 +549,7 @@ Description: "Spécialisation de prise en charge"
 * #68 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #68 ^property[+].code = #status
 * #68 ^property[=].valueCode = #active
-* #69 "Hébergement social (S)"
+* #69 "Maladies rares narcolepsies et hypersomnies filière santé Brain Team"
 * #69 ^property[0].code = #dateValid
 * #69 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #69 ^property[+].code = #dateMaj
