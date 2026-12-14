@@ -1,6 +1,6 @@
-# TRE_R66_CategorieEtablissement - Terminologies de Santé v1.15.0
+# TRE R66 Categorie Etablissement - Terminologies de Santé v1.15.0
 
-## CodeSystem: TRE_R66_CategorieEtablissement 
+## CodeSystem: TRE R66 Categorie Etablissement 
 
  
 Catégorie d’établissements 
@@ -43,6 +43,7 @@ This Code system is referenced in the definition of the following value sets:
   }],
   "version" : "20261221120000",
   "name" : "TRE_R66_CategorieEtablissement",
+  "title" : "TRE R66 Categorie Etablissement",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

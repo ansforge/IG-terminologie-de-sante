@@ -14,7 +14,7 @@
   "name" : "Terminologies",
   "title" : "Terminologies  de Santé",
   "status" : "active",
-  "date" : "2026-12-14T11:06:37+00:00",
+  "date" : "2026-12-14T15:26:40+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",
@@ -18989,6 +18989,70 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-JDV-J16-ActeSpecifique-ROR.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/JDV-J16-ActeSpecifique-ROR"
+      },
+      "name" : "JDV J16 Acte Spécifique ROR",
+      "description" : "Acte spécifique - ROR",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-JDV-J17-ActiviteOperationnelle-ROR.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/JDV-J17-ActiviteOperationnelle-ROR"
+      },
+      "name" : "JDV J17 Activité Operationnelle ROR",
+      "description" : "Activité Operationnelle - ROR",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-JDV-J198-FonctionLieu-ROR.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/JDV-J198-FonctionLieu-ROR"
+      },
+      "name" : "JDV J198 Fonction Lieu ROR",
+      "description" : "Destination d'usage du lieu pour le lieu de réalisation de l'offre.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-JDV-J238-TypeOffre-ROR.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/JDV-J238-TypeOffre-ROR"
+      },
+      "name" : "JDV J238 Type Offre ROR",
+      "description" : "Prestations que peut réaliser une structure et qui permettent de répondre au besoin de santé d'une personne",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-jdv-j240-activite-sanitaire-diverse-regulee-finess.html"
       }],
       "reference" : {
@@ -19389,6 +19453,22 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-JDV-J32-TypeHabitation-ROR.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/JDV-J32-TypeHabitation-ROR"
+      },
+      "name" : "JDV J32 Type Habitation ROR",
+      "description" : "Type habitation - ROR",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-jdv-j320-activite-enseignement-regulee-niv2-finess.html"
       }],
       "reference" : {
@@ -19645,6 +19725,22 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-JDV-J34-CategorieOrganisation-ROR.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/JDV-J34-CategorieOrganisation-ROR"
+      },
+      "name" : "JDV J34 Catégorie Organisation ROR",
+      "description" : "Catégorie d'organisation - ROR",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-jdv-j340-type-act-de-soin-amf-finess.html"
       }],
       "reference" : {
@@ -19700,6 +19796,22 @@
       },
       "name" : "Jdv J344 Type Act Equipement Materiel Lourd Finess",
       "description" : "Jeu de valeurs FINESS reprenant les types d'activité associés aux équipements matériel lourds",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-JDV-J35-SpecialisationDePriseEnCharge-ROR.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/JDV-J35-SpecialisationDePriseEnCharge-ROR"
+      },
+      "name" : "JDV J35 Spécialisation De Prise En Charge ROR",
+      "description" : "Spécialisation de prise en charge - ROR",
       "exampleBoolean" : false
     },
     {
@@ -20532,6 +20644,22 @@
       },
       "name" : "Jdv J409 Type Adresse Ms",
       "description" : "Type d'adresse postale tel que \"Adresse du domicile\", \"Adresse de livraison\" pour une personne physique.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-JDV-J41-TypeHoraire-ROR.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/JDV-J41-TypeHoraire-ROR"
+      },
+      "name" : "JDV J41 Type Horaire ROR",
+      "description" : "Type horaire",
       "exampleBoolean" : false
     },
     {
@@ -26653,22 +26781,6 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-JDV-J16-ActeSpecifique-ROR.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/JDV-J16-ActeSpecifique-ROR"
-      },
-      "name" : "JDV_J16_ActeSpecifique_ROR",
-      "description" : "Acte spécifique - ROR",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-JDV-J170-AutoriteEnregistrement-EPARS.html"
       }],
       "reference" : {
@@ -26788,22 +26900,6 @@
       },
       "name" : "JDV_J179_BesoinCommunication_MDPH",
       "description" : "Caractérise les besoins d'aide de la personne en matière de scolarité, en lien avec la communication",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-JDV-J17-ActiviteOperationnelle-ROR.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/JDV-J17-ActiviteOperationnelle-ROR"
-      },
-      "name" : "JDV_J17_ActiviteOperationnelle_ROR",
-      "description" : "Activité Operationnelle - ROR",
       "exampleBoolean" : false
     },
     {
@@ -27092,22 +27188,6 @@
       },
       "name" : "JDV_J197_XdsTypesIdentifiantsReferenceId_CISIS",
       "description" : "Types d'identifiants utilisés dans la métadonnée XDS referenceIdList de la fiche du document dans le cadre du CISIS",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-JDV-J198-FonctionLieu-ROR.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/JDV-J198-FonctionLieu-ROR"
-      },
-      "name" : "JDV_J198_FonctionLieu_ROR",
-      "description" : "Destination d'usage du lieu pour le lieu de réalisation de l'offre.",
       "exampleBoolean" : false
     },
     {
@@ -27780,22 +27860,6 @@
       },
       "name" : "JDV_J237_RegionOM_ROR",
       "description" : "Région Outre-Mer et Monaco",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-JDV-J238-TypeOffre-ROR.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/JDV-J238-TypeOffre-ROR"
-      },
-      "name" : "JDV_J238_TypeOffre_ROR",
-      "description" : "Prestations que peut réaliser une structure et qui permettent de répondre au besoin de santé d'une personne",
       "exampleBoolean" : false
     },
     {
@@ -28493,22 +28557,6 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-JDV-J32-TypeHabitation-ROR.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/JDV-J32-TypeHabitation-ROR"
-      },
-      "name" : "JDV_J32_TypeHabitation_ROR",
-      "description" : "Type habitation - ROR",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-JDV-J33-CompetenceSpecifique-ROR.html"
       }],
       "reference" : {
@@ -28516,38 +28564,6 @@
       },
       "name" : "JDV_J33_CompetenceSpecifique_ROR",
       "description" : "Compétence spécifique - ROR",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-JDV-J34-CategorieOrganisation-ROR.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/JDV-J34-CategorieOrganisation-ROR"
-      },
-      "name" : "JDV_J34_CategorieOrganisation_ROR",
-      "description" : "Catégorie d'organisation - ROR",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-JDV-J35-SpecialisationDePriseEnCharge-ROR.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/JDV-J35-SpecialisationDePriseEnCharge-ROR"
-      },
-      "name" : "JDV_J35_SpecialisationDePriseEnCharge_ROR",
-      "description" : "Spécialisation de prise en charge - ROR",
       "exampleBoolean" : false
     },
     {
@@ -28628,22 +28644,6 @@
       },
       "name" : "JDV_J39_ConditionTarifaire_ROR",
       "description" : "Conditions d'accès à un tarif modulé",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-JDV-J41-TypeHoraire-ROR.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/JDV-J41-TypeHoraire-ROR"
-      },
-      "name" : "JDV_J41_TypeHoraire_ROR",
-      "description" : "Type horaire",
       "exampleBoolean" : false
     },
     {
@@ -30359,6 +30359,134 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-TRE-R210-ActeSpecifique.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/TRE-R210-ActeSpecifique"
+      },
+      "name" : "TRE R210 Acte Specifique",
+      "description" : "Action menée par un ou plusieurs acteur(s) de santé dans le cadre d'une activité. Cet acte peut correspondre à une technique spécialisée ou traduire une expertise discriminante dans le parcours de santé.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-TRE-R211-ActiviteOperationnelle.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/TRE-R211-ActiviteOperationnelle"
+      },
+      "name" : "TRE R211 Activite Operationnelle",
+      "description" : "Activite Operationnelle",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-TRE-R212-Equipement.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/TRE-R212-Equipement"
+      },
+      "name" : "TRE R212 Equipement",
+      "description" : "Equipement",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-TRE-R242-TypeHabitation.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/TRE-R242-TypeHabitation"
+      },
+      "name" : "TRE R242 Type Habitation",
+      "description" : "Type habitation",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-TRE-R244-CategorieOrganisation.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/TRE-R244-CategorieOrganisation"
+      },
+      "name" : "TRE R244 Categorie Organisation",
+      "description" : "Catégorie d'organisation",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-TRE-R245-SpecialisationDePriseEnCharge.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/TRE-R245-SpecialisationDePriseEnCharge"
+      },
+      "name" : "TRE R245 Specialisation De Prise En Charge",
+      "description" : "Spécialisation de prise en charge",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-TRE-R252-TypeHoraire.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/TRE-R252-TypeHoraire"
+      },
+      "name" : "TRE R252 Type Horaire",
+      "description" : "Type horaire",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-TRE-R343-FonctionLieu.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/TRE-R343-FonctionLieu"
+      },
+      "name" : "TRE R343 Fonction Lieu",
+      "description" : "Destination d'usage du lieu",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "CodeSystem-tre-r347-activite-sanitaire-diverse-regulee.html"
       }],
       "reference" : {
@@ -31431,6 +31559,22 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-TRE-R66-CategorieEtablissement.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/TRE-R66-CategorieEtablissement"
+      },
+      "name" : "TRE R66 Categorie Etablissement",
+      "description" : "Catégorie d'établissements",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "CodeSystem-TRE-R85-RolePriseCharge.html"
       }],
       "reference" : {
@@ -32326,53 +32470,6 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-TRE-R210-ActeSpecifique.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/TRE-R210-ActeSpecifique"
-      },
-      "name" : "TRE_R210_ActeSpecifique",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-TRE-R211-ActiviteOperationnelle.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/TRE-R211-ActiviteOperationnelle"
-      },
-      "name" : "TRE_R211_ActiviteOperationnelle",
-      "description" : "Activite Operationnelle",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-TRE-R212-Equipement.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/TRE-R212-Equipement"
-      },
-      "name" : "TRE_R212_Equipement",
-      "description" : "Equipement",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "CodeSystem-TRE-R213-ModePriseEnCharge.html"
       }],
       "reference" : {
@@ -32853,22 +32950,6 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-TRE-R242-TypeHabitation.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/TRE-R242-TypeHabitation"
-      },
-      "name" : "TRE_R242_TypeHabitation",
-      "description" : "Type habitation",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "CodeSystem-TRE-R243-CompetenceSpecifique.html"
       }],
       "reference" : {
@@ -32876,38 +32957,6 @@
       },
       "name" : "TRE_R243_CompetenceSpecifique",
       "description" : "Compétence spécifique",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-TRE-R244-CategorieOrganisation.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/TRE-R244-CategorieOrganisation"
-      },
-      "name" : "TRE_R244_CategorieOrganisation",
-      "description" : "Catégorie d'organisation",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-TRE-R245-SpecialisationDePriseEnCharge.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/TRE-R245-SpecialisationDePriseEnCharge"
-      },
-      "name" : "TRE_R245_SpecialisationDePriseEnCharge",
-      "description" : "Spécialisation de prise en charge",
       "exampleBoolean" : false
     },
     {
@@ -33004,22 +33053,6 @@
       },
       "name" : "TRE_R251_FonctionContact",
       "description" : "Un titre, une position, une fonction de la personne contact dans l'organisation",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-TRE-R252-TypeHoraire.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/TRE-R252-TypeHoraire"
-      },
-      "name" : "TRE_R252_TypeHoraire",
-      "description" : "Type horaire",
       "exampleBoolean" : false
     },
     {
@@ -34357,22 +34390,6 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-TRE-R343-FonctionLieu.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/TRE-R343-FonctionLieu"
-      },
-      "name" : "TRE_R343_FonctionLieu",
-      "description" : "Destination d'usage du lieu",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "CodeSystem-TRE-R344-NiveauExpertise.html"
       }],
       "reference" : {
@@ -35020,22 +35037,6 @@
       },
       "name" : "TRE_R65_AgregatCategorieEtablissement",
       "description" : "Agrégat de catégories d'établissements",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-TRE-R66-CategorieEtablissement.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/TRE-R66-CategorieEtablissement"
-      },
-      "name" : "TRE_R66_CategorieEtablissement",
-      "description" : "Catégorie d'établissements",
       "exampleBoolean" : false
     },
     {

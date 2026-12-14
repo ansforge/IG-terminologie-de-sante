@@ -1,6 +1,6 @@
-# JDV_J198_FonctionLieu_ROR - Terminologies de Santé v1.15.0
+# JDV J198 Fonction Lieu ROR - Terminologies de Santé v1.15.0
 
-## ValueSet: JDV_J198_FonctionLieu_ROR 
+## ValueSet: JDV J198 Fonction Lieu ROR 
 
  
 Destination d’usage du lieu pour le lieu de réalisation de l’offre. 
@@ -54,6 +54,7 @@ Requête sur le SMT
   }],
   "version" : "20261221120000",
   "name" : "JDV_J198_FonctionLieu_ROR",
+  "title" : "JDV J198 Fonction Lieu ROR",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

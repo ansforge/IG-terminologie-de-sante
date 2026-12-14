@@ -1,13 +1,13 @@
-# TRE_R252_TypeHoraire - Terminologies de Santé v1.15.0
+# TRE R252 Type Horaire - Terminologies de Santé v1.15.0
 
-## CodeSystem: TRE_R252_TypeHoraire 
+## CodeSystem: TRE R252 Type Horaire 
 
  
 Type horaire 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV_J41_TypeHoraire_ROR](ValueSet-JDV-J41-TypeHoraire-ROR.md)
+* [JDV J41 Type Horaire ROR](ValueSet-JDV-J41-TypeHoraire-ROR.md)
 
 -------
 
@@ -39,6 +39,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   }],
   "version" : "20261221120000",
   "name" : "TRE_R252_TypeHoraire",
+  "title" : "TRE R252 Type Horaire",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

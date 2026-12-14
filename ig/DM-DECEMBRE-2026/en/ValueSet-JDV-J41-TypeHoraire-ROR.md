@@ -1,6 +1,6 @@
-# JDV_J41_TypeHoraire_ROR - Terminologies de Santé v1.15.0
+# JDV J41 Type Horaire ROR - Terminologies de Santé v1.15.0
 
-## ValueSet: JDV_J41_TypeHoraire_ROR 
+## ValueSet: JDV J41 Type Horaire ROR 
 
  
 Type horaire 
@@ -54,6 +54,7 @@ Requête sur le SMT
   }],
   "version" : "20261221120000",
   "name" : "JDV_J41_TypeHoraire_ROR",
+  "title" : "JDV J41 Type Horaire ROR",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

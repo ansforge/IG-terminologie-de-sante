@@ -1,10 +1,13 @@
-# TRE_R210_ActeSpecifique - Terminologies de Santé v1.15.0
+# TRE R210 Acte Specifique - Terminologies de Santé v1.15.0
 
-## CodeSystem: TRE_R210_ActeSpecifique 
+## CodeSystem: TRE R210 Acte Specifique 
+
+ 
+Action menée par un ou plusieurs acteur(s) de santé dans le cadre d’une activité. Cet acte peut correspondre à une technique spécialisée ou traduire une expertise discriminante dans le parcours de santé. 
 
 This Code system is referenced in the definition of the following value sets:
 
-* [JDV_J16_ActeSpecifique_ROR](ValueSet-JDV-J16-ActeSpecifique-ROR.md)
+* [JDV J16 Acte Spécifique ROR](ValueSet-JDV-J16-ActeSpecifique-ROR.md)
 * [JDV J69 ActiviteOperationnelle Santefr](ValueSet-JDV-J69-ActiviteOperationnelle-Santefr.md)
 
 -------
@@ -31,10 +34,12 @@ This Code system is referenced in the definition of the following value sets:
   }],
   "version" : "20261221120000",
   "name" : "TRE_R210_ActeSpecifique",
+  "title" : "TRE R210 Acte Specifique",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
+  "description" : "Action menée par un ou plusieurs acteur(s) de santé dans le cadre d'une activité. Cet acte peut correspondre à une technique spécialisée ou traduire une expertise discriminante dans le parcours de santé.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

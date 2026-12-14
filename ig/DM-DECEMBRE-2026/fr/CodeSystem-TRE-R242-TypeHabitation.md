@@ -1,13 +1,13 @@
-# TRE_R242_TypeHabitation - Terminologies de Santé v1.15.0
+# TRE R242 Type Habitation - Terminologies de Santé v1.15.0
 
-## CodeSystem: TRE_R242_TypeHabitation 
+## CodeSystem: TRE R242 Type Habitation 
 
  
 Type habitation 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV_J32_TypeHabitation_ROR](ValueSet-JDV-J32-TypeHabitation-ROR.md)
+* [JDV J32 Type Habitation ROR](ValueSet-JDV-J32-TypeHabitation-ROR.md)
 
 -------
 
@@ -39,6 +39,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   }],
   "version" : "20261221120000",
   "name" : "TRE_R242_TypeHabitation",
+  "title" : "TRE R242 Type Habitation",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

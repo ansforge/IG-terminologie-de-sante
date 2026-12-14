@@ -1,6 +1,6 @@
-# JDV_J16_ActeSpecifique_ROR - Terminologies de Santé v1.15.0
+# JDV J16 Acte Spécifique ROR - Terminologies de Santé v1.15.0
 
-## ValueSet: JDV_J16_ActeSpecifique_ROR 
+## ValueSet: JDV J16 Acte Spécifique ROR 
 
  
 Acte spécifique - ROR 
@@ -54,6 +54,7 @@ Requête sur le SMT
   }],
   "version" : "20261221120000",
   "name" : "JDV_J16_ActeSpecifique_ROR",
+  "title" : "JDV J16 Acte Spécifique ROR",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

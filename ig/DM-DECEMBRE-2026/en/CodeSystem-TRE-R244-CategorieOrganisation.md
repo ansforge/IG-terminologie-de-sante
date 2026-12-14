@@ -1,14 +1,14 @@
-# TRE_R244_CategorieOrganisation - Terminologies de Santé v1.15.0
+# TRE R244 Categorie Organisation - Terminologies de Santé v1.15.0
 
-## CodeSystem: TRE_R244_CategorieOrganisation 
+## CodeSystem: TRE R244 Categorie Organisation 
 
  
 Catégorie d’organisation 
 
 This Code system is referenced in the definition of the following value sets:
 
-* [JDV_J238_TypeOffre_ROR](ValueSet-JDV-J238-TypeOffre-ROR.md)
-* [JDV_J34_CategorieOrganisation_ROR](ValueSet-JDV-J34-CategorieOrganisation-ROR.md)
+* [JDV J238 Type Offre ROR](ValueSet-JDV-J238-TypeOffre-ROR.md)
+* [JDV J34 Catégorie Organisation ROR](ValueSet-JDV-J34-CategorieOrganisation-ROR.md)
 
 -------
 
@@ -41,6 +41,7 @@ This Code system is referenced in the definition of the following value sets:
   }],
   "version" : "20261221120000",
   "name" : "TRE_R244_CategorieOrganisation",
+  "title" : "TRE R244 Categorie Organisation",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

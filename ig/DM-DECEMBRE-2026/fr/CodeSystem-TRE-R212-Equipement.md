@@ -1,6 +1,6 @@
-# TRE_R212_Equipement - Terminologies de Santé v1.15.0
+# TRE R212 Equipement - Terminologies de Santé v1.15.0
 
-## CodeSystem: TRE_R212_Equipement 
+## CodeSystem: TRE R212 Equipement 
 
  
 Equipement 
@@ -42,6 +42,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   }],
   "version" : "20261221120000",
   "name" : "TRE_R212_Equipement",
+  "title" : "TRE R212 Equipement",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

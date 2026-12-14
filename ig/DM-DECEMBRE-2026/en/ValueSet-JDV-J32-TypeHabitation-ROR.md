@@ -1,6 +1,6 @@
-# JDV_J32_TypeHabitation_ROR - Terminologies de Santé v1.15.0
+# JDV J32 Type Habitation ROR - Terminologies de Santé v1.15.0
 
-## ValueSet: JDV_J32_TypeHabitation_ROR 
+## ValueSet: JDV J32 Type Habitation ROR 
 
  
 Type habitation - ROR 
@@ -54,6 +54,7 @@ Requête sur le SMT
   }],
   "version" : "20261221120000",
   "name" : "JDV_J32_TypeHabitation_ROR",
+  "title" : "JDV J32 Type Habitation ROR",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

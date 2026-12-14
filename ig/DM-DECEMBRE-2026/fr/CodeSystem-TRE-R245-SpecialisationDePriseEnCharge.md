@@ -1,13 +1,13 @@
-# TRE_R245_SpecialisationDePriseEnCharge - Terminologies de Santé v1.15.0
+# TRE R245 Specialisation De Prise En Charge - Terminologies de Santé v1.15.0
 
-## CodeSystem: TRE_R245_SpecialisationDePriseEnCharge 
+## CodeSystem: TRE R245 Specialisation De Prise En Charge 
 
  
 Spécialisation de prise en charge 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV_J35_SpecialisationDePriseEnCharge_ROR](ValueSet-JDV-J35-SpecialisationDePriseEnCharge-ROR.md)
+* [JDV J35 Spécialisation De Prise En Charge ROR](ValueSet-JDV-J35-SpecialisationDePriseEnCharge-ROR.md)
 
 -------
 
@@ -39,6 +39,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   }],
   "version" : "20261221120000",
   "name" : "TRE_R245_SpecialisationDePriseEnCharge",
+  "title" : "TRE R245 Specialisation De Prise En Charge",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

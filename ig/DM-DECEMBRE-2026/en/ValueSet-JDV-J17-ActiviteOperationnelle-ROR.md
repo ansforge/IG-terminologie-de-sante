@@ -1,6 +1,6 @@
-# JDV_J17_ActiviteOperationnelle_ROR - Terminologies de Santé v1.15.0
+# JDV J17 Activité Operationnelle ROR - Terminologies de Santé v1.15.0
 
-## ValueSet: JDV_J17_ActiviteOperationnelle_ROR 
+## ValueSet: JDV J17 Activité Operationnelle ROR 
 
  
 Activité Operationnelle - ROR 
@@ -54,6 +54,7 @@ Requête sur le SMT
   }],
   "version" : "20261221120000",
   "name" : "JDV_J17_ActiviteOperationnelle_ROR",
+  "title" : "JDV J17 Activité Operationnelle ROR",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",

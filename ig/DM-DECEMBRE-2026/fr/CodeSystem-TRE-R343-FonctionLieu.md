@@ -1,13 +1,13 @@
-# TRE_R343_FonctionLieu - Terminologies de Santé v1.15.0
+# TRE R343 Fonction Lieu - Terminologies de Santé v1.15.0
 
-## CodeSystem: TRE_R343_FonctionLieu 
+## CodeSystem: TRE R343 Fonction Lieu 
 
  
 Destination d’usage du lieu 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV_J198_FonctionLieu_ROR](ValueSet-JDV-J198-FonctionLieu-ROR.md)
+* [JDV J198 Fonction Lieu ROR](ValueSet-JDV-J198-FonctionLieu-ROR.md)
 
 -------
 
@@ -40,6 +40,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   }],
   "version" : "20261221120000",
   "name" : "TRE_R343_FonctionLieu",
+  "title" : "TRE R343 Fonction Lieu",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-12-21T12:00:00+01:00",
