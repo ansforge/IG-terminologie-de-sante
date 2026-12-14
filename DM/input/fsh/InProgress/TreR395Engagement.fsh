@@ -643,6 +643,17 @@ Description: "Nomenclature hiérarchique des engagements associés dans FINESS+ 
 * #CDP ^property[=].valueCode = #active
 * #CDP ^property[+].code = #niveau
 * #CDP ^property[=].valueInteger = 2
+* #1RE "1er recours"
+* #1RE ^property[0].code = #parent
+* #1RE ^property[=].valueCode = #LABL
+* #1RE ^property[+].code = #dateValid
+* #1RE ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #1RE ^property[+].code = #dateMaj
+* #1RE ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #1RE ^property[+].code = #status
+* #1RE ^property[=].valueCode = #active
+* #1RE ^property[+].code = #niveau
+* #1RE ^property[=].valueInteger = 2
 * #RECO "Reconnaissance"
 * #RECO ^property[0].code = #dateValid
 * #RECO ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
