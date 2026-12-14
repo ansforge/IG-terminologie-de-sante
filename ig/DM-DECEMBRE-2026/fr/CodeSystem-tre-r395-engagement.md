@@ -59,7 +59,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   "caseSensitive" : false,
   "hierarchyMeaning" : "is-a",
   "content" : "complete",
-  "count" : 50,
+  "count" : 51,
   "property" : [{
     "code" : "parent",
     "uri" : "http://hl7.org/fhir/concept-properties#parent",
@@ -1363,6 +1363,30 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "property" : [{
       "code" : "parent",
       "valueCode" : "CONV"
+    },
+    {
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    },
+    {
+      "code" : "niveau",
+      "valueInteger" : 2
+    }]
+  },
+  {
+    "code" : "1RE",
+    "display" : "1er recours",
+    "property" : [{
+      "code" : "parent",
+      "valueCode" : "LABL"
     },
     {
       "code" : "dateValid",
