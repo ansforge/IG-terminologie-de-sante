@@ -24,7 +24,7 @@ Pour cette association, seuls les fichiers sont disponibles :
   "title" : "ASS_X11_FinessAgregatStatutJuridique",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-13T18:48:11+00:00",
+  "date" : "2026-12-14T20:21:59+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",
