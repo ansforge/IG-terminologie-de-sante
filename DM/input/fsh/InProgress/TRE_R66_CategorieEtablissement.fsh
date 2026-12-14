@@ -1,5 +1,6 @@
 CodeSystem: TRE_R66_CategorieEtablissement
 Id: TRE-R66-CategorieEtablissement
+Title: "TRE R66 Categorie Etablissement"
 Description: "Catégorie d'établissements"
 * ^meta.versionId = "27"
 * ^meta.lastUpdated = "2026-11-02T10:29:38.818+01:00"

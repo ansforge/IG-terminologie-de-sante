@@ -1,5 +1,6 @@
 CodeSystem: TRE_R245_SpecialisationDePriseEnCharge
 Id: TRE-R245-SpecialisationDePriseEnCharge
+Title: "TRE R245 Specialisation De Prise En Charge"
 Description: "Spécialisation de prise en charge"
 * ^meta.versionId = "13"
 * ^meta.lastUpdated = "2026-07-29T08:03:38.623+02:00"

@@ -1,5 +1,6 @@
 ValueSet: JDV_J34_CategorieOrganisation_ROR
 Id: JDV-J34-CategorieOrganisation-ROR
+Title: "JDV J34 Catégorie Organisation ROR"
 Description: "Catégorie d'organisation - ROR"
 * ^meta.versionId = "36"
 * ^meta.lastUpdated = "2026-11-02T10:33:02.628+01:00"

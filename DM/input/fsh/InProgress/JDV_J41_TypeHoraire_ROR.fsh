@@ -1,5 +1,6 @@
 ValueSet: JDV_J41_TypeHoraire_ROR
 Id: JDV-J41-TypeHoraire-ROR
+Title: "JDV J41 Type Horaire ROR"
 Description: "Type horaire"
 * ^meta.versionId = "9"
 * ^meta.lastUpdated = "2026-07-06T19:06:35.941+02:00"

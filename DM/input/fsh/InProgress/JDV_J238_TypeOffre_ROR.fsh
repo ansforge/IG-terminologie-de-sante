@@ -1,5 +1,6 @@
 ValueSet: JDV_J238_TypeOffre_ROR
 Id: JDV-J238-TypeOffre-ROR
+Title: "JDV J238 Type Offre ROR"
 Description: "Prestations que peut réaliser une structure et qui permettent de répondre au besoin de santé d'une personne"
 * ^meta.versionId = "36"
 * ^meta.lastUpdated = "2026-11-02T10:33:00.940+01:00"

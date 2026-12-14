@@ -1,5 +1,6 @@
 CodeSystem: TRE_R252_TypeHoraire
 Id: TRE-R252-TypeHoraire
+Title: "TRE R252 Type Horaire"
 Description: "Type horaire"
 * ^meta.versionId = "10"
 * ^meta.lastUpdated = "2026-07-06T20:13:08.512+02:00"

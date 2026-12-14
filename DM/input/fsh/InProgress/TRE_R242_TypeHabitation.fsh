@@ -1,5 +1,6 @@
 CodeSystem: TRE_R242_TypeHabitation
 Id: TRE-R242-TypeHabitation
+Title: "TRE R242 Type Habitation"
 Description: "Type habitation"
 * ^meta.versionId = "6"
 * ^meta.lastUpdated = "2026-07-06T20:13:03.511+02:00"

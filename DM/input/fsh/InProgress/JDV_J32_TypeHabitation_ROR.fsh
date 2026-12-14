@@ -1,5 +1,6 @@
 ValueSet: JDV_J32_TypeHabitation_ROR
 Id: JDV-J32-TypeHabitation-ROR
+Title: "JDV J32 Type Habitation ROR"
 Description: "Type habitation - ROR"
 * ^meta.versionId = "5"
 * ^meta.lastUpdated = "2026-07-06T19:06:30.417+02:00"

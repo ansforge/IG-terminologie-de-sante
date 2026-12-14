@@ -1,5 +1,6 @@
 CodeSystem: TRE_R212_Equipement
 Id: TRE-R212-Equipement
+Title: "TRE R212 Equipement"
 Description: "Equipement"
 * ^meta.versionId = "27"
 * ^meta.lastUpdated = "2026-07-29T08:03:36.706+02:00"

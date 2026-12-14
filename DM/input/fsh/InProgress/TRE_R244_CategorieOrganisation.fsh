@@ -1,5 +1,6 @@
 CodeSystem: TRE_R244_CategorieOrganisation
 Id: TRE-R244-CategorieOrganisation
+Title: "TRE R244 Categorie Organisation"
 Description: "Catégorie d'organisation"
 * ^meta.versionId = "35"
 * ^meta.lastUpdated = "2026-11-02T10:28:26.244+01:00"
