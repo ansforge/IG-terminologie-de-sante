@@ -14,7 +14,7 @@
   "name" : "Terminologies",
   "title" : "Terminologies  de Santé",
   "status" : "active",
-  "date" : "2026-12-14T15:26:40+00:00",
+  "date" : "2026-12-15T08:21:55+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",
