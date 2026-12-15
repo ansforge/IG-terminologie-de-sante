@@ -145,6 +145,13 @@ This Code system is referenced in the definition of the following value sets:
         "system" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r360-type-role-entite-groupe",
         "code" : "P"
       }
+    },
+    {
+      "code" : "hasTypeRoleMember",
+      "valueCoding" : {
+        "system" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r360-type-role-entite-groupe",
+        "code" : "S"
+      }
     }]
   },
   {
@@ -180,13 +187,6 @@ This Code system is referenced in the definition of the following value sets:
       "valueCoding" : {
         "system" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r360-type-role-entite-groupe",
         "code" : "M"
-      }
-    },
-    {
-      "code" : "hasTypeRoleMember",
-      "valueCoding" : {
-        "system" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r360-type-role-entite-groupe",
-        "code" : "S"
       }
     }]
   }]

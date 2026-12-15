@@ -97,12 +97,12 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "code" : "C",
     "display" : "Création",
     "property" : [{
-      "code" : "dateValid",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "code" : "deprecationDate",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -113,12 +113,12 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "code" : "F",
     "display" : "Fermeture",
     "property" : [{
-      "code" : "dateValid",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "code" : "deprecationDate",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -129,12 +129,12 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "code" : "P",
     "display" : "Petite extension",
     "property" : [{
-      "code" : "dateValid",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "code" : "deprecationDate",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -145,12 +145,12 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "code" : "R",
     "display" : "Réduction",
     "property" : [{
-      "code" : "dateValid",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "code" : "deprecationDate",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -161,12 +161,12 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "code" : "T",
     "display" : "Transfert",
     "property" : [{
-      "code" : "dateValid",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "code" : "deprecationDate",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -177,12 +177,12 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "code" : "V",
     "display" : "Conversion",
     "property" : [{
-      "code" : "dateValid",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "code" : "deprecationDate",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -193,12 +193,12 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "code" : "X",
     "display" : "Extension",
     "property" : [{
-      "code" : "dateValid",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "code" : "deprecationDate",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
