@@ -55,7 +55,7 @@ Remarque : Cette TRE est juste initialisée avec les codes FINESS+"""
 * #C ^property[+].code = #dateMaj
 * #C ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #C ^property[+].code = #status
-* #C ^property[=].valueCode = #active
+* #C ^property[=].valueCode = #deprecated
 * #F "Fermeture"
 * #F ^property[0].code = #dateValid
 * #F ^property[=].valueDateTime = "1900-01-01T00:00:00+01:00"
@@ -66,7 +66,7 @@ Remarque : Cette TRE est juste initialisée avec les codes FINESS+"""
 * #F ^property[+].code = #dateMaj
 * #F ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #F ^property[+].code = #status
-* #F ^property[=].valueCode = #active
+* #F ^property[=].valueCode = #deprecated
 * #P "Petite extension"
 * #P ^property[0].code = #dateValid
 * #P ^property[=].valueDateTime = "1900-01-01T00:00:00+01:00"
@@ -77,7 +77,7 @@ Remarque : Cette TRE est juste initialisée avec les codes FINESS+"""
 * #P ^property[+].code = #dateMaj
 * #P ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #P ^property[+].code = #status
-* #P ^property[=].valueCode = #active
+* #P ^property[=].valueCode = #deprecated
 * #R "Réduction"
 * #R ^property[0].code = #dateValid
 * #R ^property[=].valueDateTime = "1900-01-01T00:00:00+01:00"
@@ -88,7 +88,7 @@ Remarque : Cette TRE est juste initialisée avec les codes FINESS+"""
 * #R ^property[+].code = #dateMaj
 * #R ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #R ^property[+].code = #status
-* #R ^property[=].valueCode = #active
+* #R ^property[=].valueCode = #deprecated
 * #T "Transfert"
 * #T ^property[0].code = #dateValid
 * #T ^property[=].valueDateTime = "1900-01-01T00:00:00+01:00"
@@ -99,7 +99,7 @@ Remarque : Cette TRE est juste initialisée avec les codes FINESS+"""
 * #T ^property[+].code = #dateMaj
 * #T ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #T ^property[+].code = #status
-* #T ^property[=].valueCode = #active
+* #T ^property[=].valueCode = #deprecated
 * #V "Conversion"
 * #V ^property[0].code = #dateValid
 * #V ^property[=].valueDateTime = "1900-01-01T00:00:00+01:00"
@@ -110,7 +110,7 @@ Remarque : Cette TRE est juste initialisée avec les codes FINESS+"""
 * #V ^property[+].code = #dateMaj
 * #V ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #V ^property[+].code = #status
-* #V ^property[=].valueCode = #active
+* #V ^property[=].valueCode = #deprecated
 * #X "Extension"
 * #X ^property[0].code = #dateValid
 * #X ^property[=].valueDateTime = "1900-01-01T00:00:00+01:00"
@@ -121,7 +121,7 @@ Remarque : Cette TRE est juste initialisée avec les codes FINESS+"""
 * #X ^property[+].code = #dateMaj
 * #X ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #X ^property[+].code = #status
-* #X ^property[=].valueCode = #active
+* #X ^property[=].valueCode = #deprecated
 * #MAC "Modification des activités" "Petite extension, conversion, extension, régularisation (capacité, recomposition de l'offre, redistribution de l'offre, conversion de places), réduction, modification de ZI, médicalisation de place, transformation (des mesures qui deviennent des places d'hebergement)"
 * #MAC ^property[0].code = #dateValid
 * #MAC ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
