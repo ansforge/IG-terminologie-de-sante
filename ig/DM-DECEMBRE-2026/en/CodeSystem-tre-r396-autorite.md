@@ -62,7 +62,7 @@ This Code system is referenced in the definition of the following value sets:
   "caseSensitive" : false,
   "hierarchyMeaning" : "is-a",
   "content" : "complete",
-  "count" : 388,
+  "count" : 394,
   "property" : [{
     "code" : "parent",
     "uri" : "http://hl7.org/fhir/concept-properties#parent",
@@ -10997,6 +10997,206 @@ This Code system is referenced in the definition of the following value sets:
     }]
   },
   {
+    "code" : "DREETS-01",
+    "display" : "DREETS-01 : DREETS Guadeloupe",
+    "designation" : [{
+      "language" : "fr-FR",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
+      "value" : "DREETS Guadeloupe"
+    }],
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T00:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T00:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    },
+    {
+      "code" : "niveau",
+      "valueInteger" : 2
+    },
+    {
+      "code" : "parent",
+      "valueCode" : "04"
+    },
+    {
+      "code" : "autoriteRegulationFiness",
+      "valueBoolean" : true
+    },
+    {
+      "code" : "autoriteEnregistrementFiness",
+      "valueBoolean" : true
+    }]
+  },
+  {
+    "code" : "DREETS-02",
+    "display" : "DREETS-02 : DREETS Martinique",
+    "designation" : [{
+      "language" : "fr-FR",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
+      "value" : "DREETS Martinique"
+    }],
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T00:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T00:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    },
+    {
+      "code" : "niveau",
+      "valueInteger" : 2
+    },
+    {
+      "code" : "parent",
+      "valueCode" : "04"
+    },
+    {
+      "code" : "autoriteRegulationFiness",
+      "valueBoolean" : true
+    },
+    {
+      "code" : "autoriteEnregistrementFiness",
+      "valueBoolean" : true
+    }]
+  },
+  {
+    "code" : "DREETS-03",
+    "display" : "DREETS-03 : DREETS Guyane",
+    "designation" : [{
+      "language" : "fr-FR",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
+      "value" : "DREETS Guyane"
+    }],
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T00:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T00:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    },
+    {
+      "code" : "niveau",
+      "valueInteger" : 2
+    },
+    {
+      "code" : "parent",
+      "valueCode" : "04"
+    },
+    {
+      "code" : "autoriteRegulationFiness",
+      "valueBoolean" : true
+    },
+    {
+      "code" : "autoriteEnregistrementFiness",
+      "valueBoolean" : true
+    }]
+  },
+  {
+    "code" : "DREETS-05",
+    "display" : "DREETS-05 : DREETS Réunion",
+    "designation" : [{
+      "language" : "fr-FR",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
+      "value" : "DREETS Réunion"
+    }],
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T00:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T00:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    },
+    {
+      "code" : "niveau",
+      "valueInteger" : 2
+    },
+    {
+      "code" : "parent",
+      "valueCode" : "04"
+    },
+    {
+      "code" : "autoriteRegulationFiness",
+      "valueBoolean" : true
+    },
+    {
+      "code" : "autoriteEnregistrementFiness",
+      "valueBoolean" : true
+    }]
+  },
+  {
+    "code" : "DREETS-06",
+    "display" : "DREETS-06 : DREETS Mayotte",
+    "designation" : [{
+      "language" : "fr-FR",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
+      "value" : "DREETS Mayotte"
+    }],
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T00:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T00:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    },
+    {
+      "code" : "niveau",
+      "valueInteger" : 2
+    },
+    {
+      "code" : "parent",
+      "valueCode" : "04"
+    },
+    {
+      "code" : "autoriteRegulationFiness",
+      "valueBoolean" : true
+    },
+    {
+      "code" : "autoriteEnregistrementFiness",
+      "valueBoolean" : true
+    }]
+  },
+  {
     "code" : "DREETS-11",
     "display" : "DREETS-11 : DREETS  d'Ile de France",
     "designation" : [{
@@ -11645,7 +11845,55 @@ This Code system is referenced in the definition of the following value sets:
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-06-29T00:00:00+01:00"
+      "valueDateTime" : "2026-12-21T00:00:00+01:00"
+    },
+    {
+      "code" : "dateFin",
+      "valueDateTime" : "2026-12-21T00:00:00+01:00"
+    },
+    {
+      "code" : "deprecationDate",
+      "valueDateTime" : "2026-12-21T00:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "deprecated"
+    },
+    {
+      "code" : "niveau",
+      "valueInteger" : 2
+    },
+    {
+      "code" : "parent",
+      "valueCode" : "05"
+    },
+    {
+      "code" : "autoriteRegulationFiness",
+      "valueBoolean" : false
+    },
+    {
+      "code" : "autoriteEnregistrementFiness",
+      "valueBoolean" : true
+    }]
+  },
+  {
+    "code" : "DRIHL-11",
+    "display" : "DRIHL-11 : Direction régionale et interdépartementale de l'Hébergement et du Logement Ile de France",
+    "designation" : [{
+      "language" : "fr-FR",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
+      "value" : "DRIHL Ile de France"
+    }],
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T00:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T00:00:00+01:00"
     },
     {
       "code" : "status",
