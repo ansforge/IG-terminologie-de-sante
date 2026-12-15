@@ -5226,6 +5226,101 @@ Description: "liste des autorités structurée en plusieurs types d'autorités :
 * #DEETS-06 ^property[=].valueBoolean = true
 * #DEETS-06 ^property[+].code = #autoriteEnregistrementFiness
 * #DEETS-06 ^property[=].valueBoolean = true
+* #DREETS-01 "DREETS-01 : DREETS Guadeloupe"
+* #DREETS-01 ^designation[0].language = #fr-FR
+* #DREETS-01 ^designation[=].use.system = "http://snomed.info/sct"
+* #DREETS-01 ^designation[=].use = $sct#900000000000013009
+* #DREETS-01 ^designation[=].value = "DREETS Guadeloupe"
+* #DREETS-01 ^property[0].code = #dateValid
+* #DREETS-01 ^property[=].valueDateTime = "2026-12-21T00:00:00+01:00"
+* #DREETS-01 ^property[+].code = #dateMaj
+* #DREETS-01 ^property[=].valueDateTime = "2026-12-21T00:00:00+01:00"
+* #DREETS-01 ^property[+].code = #status
+* #DREETS-01 ^property[=].valueCode = #active
+* #DREETS-01 ^property[+].code = #niveau
+* #DREETS-01 ^property[=].valueInteger = 2
+* #DREETS-01 ^property[+].code = #parent
+* #DREETS-01 ^property[=].valueCode = #04
+* #DREETS-01 ^property[+].code = #autoriteRegulationFiness
+* #DREETS-01 ^property[=].valueBoolean = true
+* #DREETS-01 ^property[+].code = #autoriteEnregistrementFiness
+* #DREETS-01 ^property[=].valueBoolean = true
+* #DREETS-02 "DREETS-02 : DREETS Martinique"
+* #DREETS-02 ^designation[0].language = #fr-FR
+* #DREETS-02 ^designation[=].use.system = "http://snomed.info/sct"
+* #DREETS-02 ^designation[=].use = $sct#900000000000013009
+* #DREETS-02 ^designation[=].value = "DREETS Martinique"
+* #DREETS-02 ^property[0].code = #dateValid
+* #DREETS-02 ^property[=].valueDateTime = "2026-12-21T00:00:00+01:00"
+* #DREETS-02 ^property[+].code = #dateMaj
+* #DREETS-02 ^property[=].valueDateTime = "2026-12-21T00:00:00+01:00"
+* #DREETS-02 ^property[+].code = #status
+* #DREETS-02 ^property[=].valueCode = #active
+* #DREETS-02 ^property[+].code = #niveau
+* #DREETS-02 ^property[=].valueInteger = 2
+* #DREETS-02 ^property[+].code = #parent
+* #DREETS-02 ^property[=].valueCode = #04
+* #DREETS-02 ^property[+].code = #autoriteRegulationFiness
+* #DREETS-02 ^property[=].valueBoolean = true
+* #DREETS-02 ^property[+].code = #autoriteEnregistrementFiness
+* #DREETS-02 ^property[=].valueBoolean = true
+* #DREETS-03 "DREETS-03 : DREETS Guyane"
+* #DREETS-03 ^designation[0].language = #fr-FR
+* #DREETS-03 ^designation[=].use.system = "http://snomed.info/sct"
+* #DREETS-03 ^designation[=].use = $sct#900000000000013009
+* #DREETS-03 ^designation[=].value = "DREETS Guyane"
+* #DREETS-03 ^property[0].code = #dateValid
+* #DREETS-03 ^property[=].valueDateTime = "2026-12-21T00:00:00+01:00"
+* #DREETS-03 ^property[+].code = #dateMaj
+* #DREETS-03 ^property[=].valueDateTime = "2026-12-21T00:00:00+01:00"
+* #DREETS-03 ^property[+].code = #status
+* #DREETS-03 ^property[=].valueCode = #active
+* #DREETS-03 ^property[+].code = #niveau
+* #DREETS-03 ^property[=].valueInteger = 2
+* #DREETS-03 ^property[+].code = #parent
+* #DREETS-03 ^property[=].valueCode = #04
+* #DREETS-03 ^property[+].code = #autoriteRegulationFiness
+* #DREETS-03 ^property[=].valueBoolean = true
+* #DREETS-03 ^property[+].code = #autoriteEnregistrementFiness
+* #DREETS-03 ^property[=].valueBoolean = true
+* #DREETS-05 "DREETS-05 : DREETS Réunion"
+* #DREETS-05 ^designation[0].language = #fr-FR
+* #DREETS-05 ^designation[=].use.system = "http://snomed.info/sct"
+* #DREETS-05 ^designation[=].use = $sct#900000000000013009
+* #DREETS-05 ^designation[=].value = "DREETS Réunion"
+* #DREETS-05 ^property[0].code = #dateValid
+* #DREETS-05 ^property[=].valueDateTime = "2026-12-21T00:00:00+01:00"
+* #DREETS-05 ^property[+].code = #dateMaj
+* #DREETS-05 ^property[=].valueDateTime = "2026-12-21T00:00:00+01:00"
+* #DREETS-05 ^property[+].code = #status
+* #DREETS-05 ^property[=].valueCode = #active
+* #DREETS-05 ^property[+].code = #niveau
+* #DREETS-05 ^property[=].valueInteger = 2
+* #DREETS-05 ^property[+].code = #parent
+* #DREETS-05 ^property[=].valueCode = #04
+* #DREETS-05 ^property[+].code = #autoriteRegulationFiness
+* #DREETS-05 ^property[=].valueBoolean = true
+* #DREETS-05 ^property[+].code = #autoriteEnregistrementFiness
+* #DREETS-05 ^property[=].valueBoolean = true
+* #DREETS-06 "DREETS-06 : DREETS Mayotte"
+* #DREETS-06 ^designation[0].language = #fr-FR
+* #DREETS-06 ^designation[=].use.system = "http://snomed.info/sct"
+* #DREETS-06 ^designation[=].use = $sct#900000000000013009
+* #DREETS-06 ^designation[=].value = "DREETS Mayotte"
+* #DREETS-06 ^property[0].code = #dateValid
+* #DREETS-06 ^property[=].valueDateTime = "2026-12-21T00:00:00+01:00"
+* #DREETS-06 ^property[+].code = #dateMaj
+* #DREETS-06 ^property[=].valueDateTime = "2026-12-21T00:00:00+01:00"
+* #DREETS-06 ^property[+].code = #status
+* #DREETS-06 ^property[=].valueCode = #active
+* #DREETS-06 ^property[+].code = #niveau
+* #DREETS-06 ^property[=].valueInteger = 2
+* #DREETS-06 ^property[+].code = #parent
+* #DREETS-06 ^property[=].valueCode = #04
+* #DREETS-06 ^property[+].code = #autoriteRegulationFiness
+* #DREETS-06 ^property[=].valueBoolean = true
+* #DREETS-06 ^property[+].code = #autoriteEnregistrementFiness
+* #DREETS-06 ^property[=].valueBoolean = true
 * #DREETS-11 "DREETS-11 : DREETS  d'Ile de France"
 * #DREETS-11 ^designation[0].language = #fr-FR
 * #DREETS-11 ^designation[=].use.system = "http://snomed.info/sct"
@@ -5537,9 +5632,13 @@ Description: "liste des autorités structurée en plusieurs types d'autorités :
 * #DRHIL-11 ^property[0].code = #dateValid
 * #DRHIL-11 ^property[=].valueDateTime = "2026-06-29T00:00:00+01:00"
 * #DRHIL-11 ^property[+].code = #dateMaj
-* #DRHIL-11 ^property[=].valueDateTime = "2026-06-29T00:00:00+01:00"
+* #DRHIL-11 ^property[=].valueDateTime = "2026-12-21T00:00:00+01:00"
+* #DRHIL-11 ^property[+].code = #dateFin
+* #DRHIL-11 ^property[=].valueDateTime = "2026-12-21T00:00:00+01:00"
+* #DRHIL-11 ^property[+].code = #deprecationDate
+* #DRHIL-11 ^property[=].valueDateTime = "2026-12-21T00:00:00+01:00"
 * #DRHIL-11 ^property[+].code = #status
-* #DRHIL-11 ^property[=].valueCode = #active
+* #DRHIL-11 ^property[=].valueCode = #deprecated
 * #DRHIL-11 ^property[+].code = #niveau
 * #DRHIL-11 ^property[=].valueInteger = 2
 * #DRHIL-11 ^property[+].code = #parent
@@ -5548,6 +5647,25 @@ Description: "liste des autorités structurée en plusieurs types d'autorités :
 * #DRHIL-11 ^property[=].valueBoolean = false
 * #DRHIL-11 ^property[+].code = #autoriteEnregistrementFiness
 * #DRHIL-11 ^property[=].valueBoolean = true
+* #DRIHL-11 "DRIHL-11 : Direction régionale et interdépartementale de l'Hébergement et du Logement Ile de France"
+* #DRIHL-11 ^designation[0].language = #fr-FR
+* #DRIHL-11 ^designation[=].use.system = "http://snomed.info/sct"
+* #DRIHL-11 ^designation[=].use = $sct#900000000000013009
+* #DRIHL-11 ^designation[=].value = "DRIHL Ile de France"
+* #DRIHL-11 ^property[0].code = #dateValid
+* #DRIHL-11 ^property[=].valueDateTime = "2026-12-21T00:00:00+01:00"
+* #DRIHL-11 ^property[+].code = #dateMaj
+* #DRIHL-11 ^property[=].valueDateTime = "2026-12-21T00:00:00+01:00"
+* #DRIHL-11 ^property[+].code = #status
+* #DRIHL-11 ^property[=].valueCode = #active
+* #DRIHL-11 ^property[+].code = #niveau
+* #DRIHL-11 ^property[=].valueInteger = 2
+* #DRIHL-11 ^property[+].code = #parent
+* #DRIHL-11 ^property[=].valueCode = #05
+* #DRIHL-11 ^property[+].code = #autoriteRegulationFiness
+* #DRIHL-11 ^property[=].valueBoolean = false
+* #DRIHL-11 ^property[+].code = #autoriteEnregistrementFiness
+* #DRIHL-11 ^property[=].valueBoolean = true
 * #MET-LYO "MET-LYO : Métropole de Lyon"
 * #MET-LYO ^designation[0].language = #fr-FR
 * #MET-LYO ^designation[=].use.system = "http://snomed.info/sct"
