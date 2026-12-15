@@ -13915,7 +13915,7 @@ Description: "Action menée par un ou plusieurs acteur(s) de santé dans le cadr
 * #1671 ^property[=].valueDateTime = "2026-11-02T12:00:00+01:00"
 * #1671 ^property[+].code = #status
 * #1671 ^property[=].valueCode = #active
-* #1672 "Préparation des doses à administrer (PDA)" "C'est un acte pharmaceutique consistant à conditionner individuellement, par prise et par patient, l'ensemble des médicaments d'une ordonnance sur une période donnée, afin de sécuriser la prise et favoriser l'observance. Elle est réalisée sous la responsabilité du pharmacien et constitue une composante de l'acte de dispensation. "
+* #1672 "Préparation des doses à administrer (PDA)" "C'est un acte pharmaceutique consistant à conditionner individuellement, par prise et par patient, l'ensemble des médicaments d'une ordonnance sur une période donnée, afin de sécuriser la prise et favoriser l'observance. Elle est réalisée sous la responsabilité du pharmacien et constitue une composante de l'acte de dispensation."
 * #1672 ^property[0].code = #dateValid
 * #1672 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
 * #1672 ^property[+].code = #dateMaj
@@ -14030,7 +14030,6 @@ Description: "Action menée par un ou plusieurs acteur(s) de santé dans le cadr
 * #1686 ^designation[=].use.system = "http://snomed.info/sct"
 * #1686 ^designation[=].use = $sct#900000000000013009
 * #1686 ^designation[=].value = "Renouvellement du traitement de la rhino-conjonctivite allergique saisonnière"
-* #1686 ^designation[0].language = #fr-FR
 * #1686 ^property[0].code = #dateValid
 * #1686 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
 * #1686 ^property[+].code = #dateMaj
@@ -14049,7 +14048,6 @@ Description: "Action menée par un ou plusieurs acteur(s) de santé dans le cadr
 * #1687 ^property[+].code = #status
 * #1687 ^property[=].valueCode = #active
 * #1688 "Remise du kit de dépistage du cancer colorectal"
-* #1688 ^designation[0].language = #fr-FR
 * #1688 ^property[0].code = #dateValid
 * #1688 ^property[=].valueDateTime = "2026-06-29T12:00:00+01:00"
 * #1688 ^property[+].code = #dateMaj
@@ -14057,7 +14055,6 @@ Description: "Action menée par un ou plusieurs acteur(s) de santé dans le cadr
 * #1688 ^property[+].code = #status
 * #1688 ^property[=].valueCode = #active
 * #1689 "Test de Maintien de l'Eveil (TME)" "C'est un examen réalisé en laboratoire du sommeil qui mesure la capacité d'une personne à rester éveillée dans des conditions volontairement propices à l'endormissement, lors de plusieurs essais successifs dans la journée. Il peut notamment servir à contrôler l'efficacité d'un traitement éveillant."
-* #1689 ^designation[0].language = #fr-FR
 * #1689 ^property[0].code = #dateValid
 * #1689 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #1689 ^property[+].code = #dateMaj
@@ -14065,7 +14062,6 @@ Description: "Action menée par un ou plusieurs acteur(s) de santé dans le cadr
 * #1689 ^property[+].code = #status
 * #1689 ^property[=].valueCode = #active
 * #1690 "Test Itératif de Latence d'Endormissement (TILE)" "C'est un examen réalisé en laboratoire du sommeil qui mesure objectivement la somnolence diurne : le patient est invité, toutes les deux heures au cours d'une journée, à rester au lit sans lutter contre le sommeil, et l'on mesure son délai d'endormissement ainsi que l'éventuelle apparition de sommeil paradoxal. Il contribue, avec la polysomnographie nocturne, au diagnostic de la narcolepsie et de l'hypersomnie idiopathique."
-* #1690 ^designation[0].language = #fr-FR
 * #1690 ^property[0].code = #dateValid
 * #1690 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #1690 ^property[+].code = #dateMaj
@@ -14073,7 +14069,6 @@ Description: "Action menée par un ou plusieurs acteur(s) de santé dans le cadr
 * #1690 ^property[+].code = #status
 * #1690 ^property[=].valueCode = #active
 * #1691 "Prise en charge de l'insomnie" "C'est la prise en charge médicale des patients se plaignant de difficultés d'endormissement, réveils nocturnes ou réveil trop précoce, avec retentissement dans la journée, qui débute par la recherche des causes et des mesures d'hygiène du sommeil."
-* #1691 ^designation[0].language = #fr-FR
 * #1691 ^property[0].code = #dateValid
 * #1691 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #1691 ^property[+].code = #dateMaj
@@ -14081,7 +14076,6 @@ Description: "Action menée par un ou plusieurs acteur(s) de santé dans le cadr
 * #1691 ^property[+].code = #status
 * #1691 ^property[=].valueCode = #active
 * #1692 "Prise en charge des troubles moteurs (syndrome des jambes sans repos)" "C'est la prise en charge médicale des troubles moteurs de trouble neurologique chronique caractérisé par un besoin irrépressible de bouger les jambes, avec des sensations désagréables, qui survient surtout au repos, le soir et la nuit, et que le mouvement soulage."
-* #1692 ^designation[0].language = #fr-FR
 * #1692 ^property[0].code = #dateValid
 * #1692 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #1692 ^property[+].code = #dateMaj
@@ -14089,7 +14083,6 @@ Description: "Action menée par un ou plusieurs acteur(s) de santé dans le cadr
 * #1692 ^property[+].code = #status
 * #1692 ^property[=].valueCode = #active
 * #1693 "Prise en charge de parasomnie (somnambulisme)" "C'est la prise en charge médicale des comportements anormaux, moteurs, verbaux ou sensoriels, survenant à l'endormissement, pendant le sommeil ou au réveil, dont le somnambulisme, qui survient en sommeil lent profond dans les premières heures de la nuit et dont la personne ne garde pas le souvenir."
-* #1693 ^designation[0].language = #fr-FR
 * #1693 ^property[0].code = #dateValid
 * #1693 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #1693 ^property[+].code = #dateMaj
@@ -14097,7 +14090,6 @@ Description: "Action menée par un ou plusieurs acteur(s) de santé dans le cadr
 * #1693 ^property[+].code = #status
 * #1693 ^property[=].valueCode = #active
 * #1694 "Prise en charge des hypersomnies" "C'est la prise en charge médicale des patients présentant une somnolence diurne excessive chronique, notamment des hypersomnies centrales rares (narcolepsie de type 1 et de type 2, hypersomnie idiopathique, syndrome de Kleine-Levin)."
-* #1694 ^designation[0].language = #fr-FR
 * #1694 ^property[0].code = #dateValid
 * #1694 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #1694 ^property[+].code = #dateMaj
@@ -14105,7 +14097,6 @@ Description: "Action menée par un ou plusieurs acteur(s) de santé dans le cadr
 * #1694 ^property[+].code = #status
 * #1694 ^property[=].valueCode = #active
 * #1695 "Prise en charge des troubles circadiens" "C'est la prise en charge médicale des troubles du rythme circadien veille-sommeil, c'est-à-dire du décalage entre l'horloge biologique de la personne et le cycle jour-nuit, d'origine interne (syndrome de retard ou d'avance de phase) ou externe (travail posté ou de nuit, décalage horaire)."
-* #1695 ^designation[0].language = #fr-FR
 * #1695 ^property[0].code = #dateValid
 * #1695 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #1695 ^property[+].code = #dateMaj
@@ -14113,7 +14104,6 @@ Description: "Action menée par un ou plusieurs acteur(s) de santé dans le cadr
 * #1695 ^property[+].code = #status
 * #1695 ^property[=].valueCode = #active
 * #1696 "Prise en charge des troubles du sommeil avec trouble neurologique complexe" "C'est la prise en charge médicale spécialisée des troubles du sommeil survenant chez un patient atteint d'une maladie neurologique complexe, par exemple une maladie neurodégénérative (maladie de Parkinson, maladie d'Alzheimer) ou une maladie neurogénétique avec trouble du développement (syndrome de Rett, syndrome d'Angelman, sclérose tubéreuse)."
-* #1696 ^designation[0].language = #fr-FR
 * #1696 ^property[0].code = #dateValid
 * #1696 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #1696 ^property[+].code = #dateMaj
@@ -14121,7 +14111,6 @@ Description: "Action menée par un ou plusieurs acteur(s) de santé dans le cadr
 * #1696 ^property[+].code = #status
 * #1696 ^property[=].valueCode = #active
 * #1697 "Prise en charge des troubles du sommeil avec trouble respiratoire complexe" "C'est la prise en charge médicale spécialisée des troubles du sommeil liés à un trouble respiratoire complexe, c'est-à-dire qui ne se limite pas à l'apnée obstructive simple : apnées centrales ou mixtes, y compris celles qui apparaissent ou s'aggravent sous pression positive continue, et hypoventilation alvéolaire nocturne compliquant une maladie respiratoire sévère, une obésité ou une maladie neuromusculaire."
-* #1697 ^designation[0].language = #fr-FR
 * #1697 ^property[0].code = #dateValid
 * #1697 ^property[=].valueDateTime = "2026-07-30T12:00:00+01:00"
 * #1697 ^property[+].code = #dateMaj
