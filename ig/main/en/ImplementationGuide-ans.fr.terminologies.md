@@ -14,7 +14,7 @@
   "name" : "Terminologies",
   "title" : "Terminologies  de Santé",
   "status" : "active",
-  "date" : "2026-12-14T20:21:59+00:00",
+  "date" : "2026-12-15T10:11:51+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",
@@ -36169,6 +36169,15 @@
           }],
           "nameUrl" : "convention.html",
           "title" : "Convention de nommage",
+          "generation" : "markdown"
+        },
+        {
+          "extension" : [{
+            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
+            "valueUrl" : "cycleVie.html"
+          }],
+          "nameUrl" : "cycleVie.html",
+          "title" : "Cycle de vie des concepts",
           "generation" : "markdown"
         },
         {
