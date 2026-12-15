@@ -19,14 +19,14 @@ Pour cette association, les fichiers suivants sont également disponibles :
   "resourceType" : "ConceptMap",
   "id" : "ASS-A32-StatutMotifPersonnePriseCharge",
   "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/concept-bidirectional",
+    "valueBoolean" : false
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2023-09-22T12:00:00+01:00"
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/concept-bidirectional",
-    "valueBoolean" : false
   }],
   "url" : "https://mos.esante.gouv.fr/NOS/ASS_A32-StatutMotifPersonnePriseCharge/FHIR/ASS-A32-StatutMotifPersonnePriseCharge",
   "identifier" : {

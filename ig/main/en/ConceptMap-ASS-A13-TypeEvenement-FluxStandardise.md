@@ -11,14 +11,14 @@
   "resourceType" : "ConceptMap",
   "id" : "ASS-A13-TypeEvenement-FluxStandardise",
   "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/concept-bidirectional",
+    "valueBoolean" : false
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2018-03-30T12:00:00+01:00"
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/concept-bidirectional",
-    "valueBoolean" : false
   }],
   "url" : "https://mos.esante.gouv.fr/NOS/ASS_A13-TypeEvenement-FluxStandardise/FHIR/ASS-A13-TypeEvenement-FluxStandardise",
   "identifier" : {

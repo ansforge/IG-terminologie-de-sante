@@ -25,8 +25,8 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "terminologie-ccam",
   "meta" : {
-    "versionId" : "11",
-    "lastUpdated" : "2026-07-31T15:07:29.738+02:00",
+    "versionId" : "11.1797338788700",
+    "lastUpdated" : "2026-12-15T13:46:28.700+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
   "url" : "https://smt.esante.gouv.fr/terminologie-ccam",
