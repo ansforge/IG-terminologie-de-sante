@@ -106,7 +106,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "status",
-      "valueCode" : "active"
+      "valueCode" : "deprecated"
     }]
   },
   {
@@ -122,7 +122,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "status",
-      "valueCode" : "active"
+      "valueCode" : "deprecated"
     }]
   },
   {
@@ -138,7 +138,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "status",
-      "valueCode" : "active"
+      "valueCode" : "deprecated"
     }]
   },
   {
@@ -154,7 +154,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "status",
-      "valueCode" : "active"
+      "valueCode" : "deprecated"
     }]
   },
   {
@@ -170,7 +170,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "status",
-      "valueCode" : "active"
+      "valueCode" : "deprecated"
     }]
   },
   {
@@ -186,7 +186,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "status",
-      "valueCode" : "active"
+      "valueCode" : "deprecated"
     }]
   },
   {
@@ -202,7 +202,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "status",
-      "valueCode" : "active"
+      "valueCode" : "deprecated"
     }]
   },
   {

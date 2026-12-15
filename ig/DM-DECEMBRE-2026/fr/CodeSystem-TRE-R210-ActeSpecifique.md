@@ -31525,7 +31525,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "1672",
     "display" : "Préparation des doses à administrer (PDA)",
-    "definition" : "C'est un acte pharmaceutique consistant à conditionner individuellement, par prise et par patient, l'ensemble des médicaments d'une ordonnance sur une période donnée, afin de sécuriser la prise et favoriser l'observance. Elle est réalisée sous la responsabilité du pharmacien et constitue une composante de l'acte de dispensation. ",
+    "definition" : "C'est un acte pharmaceutique consistant à conditionner individuellement, par prise et par patient, l'ensemble des médicaments d'une ordonnance sur une période donnée, afin de sécuriser la prise et favoriser l'observance. Elle est réalisée sous la responsabilité du pharmacien et constitue une composante de l'acte de dispensation.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-06-29T12:00:00+01:00"
@@ -31827,9 +31827,6 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "1688",
     "display" : "Remise du kit de dépistage du cancer colorectal",
-    "designation" : [{
-      "language" : "fr-FR"
-    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-06-29T12:00:00+01:00"
@@ -31847,9 +31844,6 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "code" : "1689",
     "display" : "Test de Maintien de l'Eveil (TME)",
     "definition" : "C'est un examen réalisé en laboratoire du sommeil qui mesure la capacité d'une personne à rester éveillée dans des conditions volontairement propices à l'endormissement, lors de plusieurs essais successifs dans la journée. Il peut notamment servir à contrôler l'efficacité d'un traitement éveillant.",
-    "designation" : [{
-      "language" : "fr-FR"
-    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
@@ -31867,9 +31861,6 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "code" : "1690",
     "display" : "Test Itératif de Latence d'Endormissement (TILE)",
     "definition" : "C'est un examen réalisé en laboratoire du sommeil qui mesure objectivement la somnolence diurne : le patient est invité, toutes les deux heures au cours d'une journée, à rester au lit sans lutter contre le sommeil, et l'on mesure son délai d'endormissement ainsi que l'éventuelle apparition de sommeil paradoxal. Il contribue, avec la polysomnographie nocturne, au diagnostic de la narcolepsie et de l'hypersomnie idiopathique.",
-    "designation" : [{
-      "language" : "fr-FR"
-    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
@@ -31887,9 +31878,6 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "code" : "1691",
     "display" : "Prise en charge de l'insomnie",
     "definition" : "C'est la prise en charge médicale des patients se plaignant de difficultés d'endormissement, réveils nocturnes ou réveil trop précoce, avec retentissement dans la journée, qui débute par la recherche des causes et des mesures d'hygiène du sommeil.",
-    "designation" : [{
-      "language" : "fr-FR"
-    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
@@ -31907,9 +31895,6 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "code" : "1692",
     "display" : "Prise en charge des troubles moteurs (syndrome des jambes sans repos)",
     "definition" : "C'est la prise en charge médicale des troubles moteurs de trouble neurologique chronique caractérisé par un besoin irrépressible de bouger les jambes, avec des sensations désagréables, qui survient surtout au repos, le soir et la nuit, et que le mouvement soulage.",
-    "designation" : [{
-      "language" : "fr-FR"
-    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
@@ -31927,9 +31912,6 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "code" : "1693",
     "display" : "Prise en charge de parasomnie (somnambulisme)",
     "definition" : "C'est la prise en charge médicale des comportements anormaux, moteurs, verbaux ou sensoriels, survenant à l'endormissement, pendant le sommeil ou au réveil, dont le somnambulisme, qui survient en sommeil lent profond dans les premières heures de la nuit et dont la personne ne garde pas le souvenir.",
-    "designation" : [{
-      "language" : "fr-FR"
-    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
@@ -31947,9 +31929,6 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "code" : "1694",
     "display" : "Prise en charge des hypersomnies",
     "definition" : "C'est la prise en charge médicale des patients présentant une somnolence diurne excessive chronique, notamment des hypersomnies centrales rares (narcolepsie de type 1 et de type 2, hypersomnie idiopathique, syndrome de Kleine-Levin).",
-    "designation" : [{
-      "language" : "fr-FR"
-    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
@@ -31967,9 +31946,6 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "code" : "1695",
     "display" : "Prise en charge des troubles circadiens",
     "definition" : "C'est la prise en charge médicale des troubles du rythme circadien veille-sommeil, c'est-à-dire du décalage entre l'horloge biologique de la personne et le cycle jour-nuit, d'origine interne (syndrome de retard ou d'avance de phase) ou externe (travail posté ou de nuit, décalage horaire).",
-    "designation" : [{
-      "language" : "fr-FR"
-    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
@@ -31987,9 +31963,6 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "code" : "1696",
     "display" : "Prise en charge des troubles du sommeil avec trouble neurologique complexe",
     "definition" : "C'est la prise en charge médicale spécialisée des troubles du sommeil survenant chez un patient atteint d'une maladie neurologique complexe, par exemple une maladie neurodégénérative (maladie de Parkinson, maladie d'Alzheimer) ou une maladie neurogénétique avec trouble du développement (syndrome de Rett, syndrome d'Angelman, sclérose tubéreuse).",
-    "designation" : [{
-      "language" : "fr-FR"
-    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
@@ -32007,9 +31980,6 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "code" : "1697",
     "display" : "Prise en charge des troubles du sommeil avec trouble respiratoire complexe",
     "definition" : "C'est la prise en charge médicale spécialisée des troubles du sommeil liés à un trouble respiratoire complexe, c'est-à-dire qui ne se limite pas à l'apnée obstructive simple : apnées centrales ou mixtes, y compris celles qui apparaissent ou s'aggravent sous pression positive continue, et hypoventilation alvéolaire nocturne compliquant une maladie respiratoire sévère, une obésité ou une maladie neuromusculaire.",
-    "designation" : [{
-      "language" : "fr-FR"
-    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
