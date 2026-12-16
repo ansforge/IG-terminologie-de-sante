@@ -5242,7 +5242,7 @@ Description: "liste des autorités structurée en plusieurs types d'autorités :
 * #DREETS-01 ^property[+].code = #parent
 * #DREETS-01 ^property[=].valueCode = #04
 * #DREETS-01 ^property[+].code = #autoriteRegulationFiness
-* #DREETS-01 ^property[=].valueBoolean = true
+* #DREETS-01 ^property[=].valueBoolean = false
 * #DREETS-01 ^property[+].code = #autoriteEnregistrementFiness
 * #DREETS-01 ^property[=].valueBoolean = true
 * #DREETS-02 "DREETS-02 : DREETS Martinique"
@@ -5261,7 +5261,7 @@ Description: "liste des autorités structurée en plusieurs types d'autorités :
 * #DREETS-02 ^property[+].code = #parent
 * #DREETS-02 ^property[=].valueCode = #04
 * #DREETS-02 ^property[+].code = #autoriteRegulationFiness
-* #DREETS-02 ^property[=].valueBoolean = true
+* #DREETS-02 ^property[=].valueBoolean = false
 * #DREETS-02 ^property[+].code = #autoriteEnregistrementFiness
 * #DREETS-02 ^property[=].valueBoolean = true
 * #DREETS-03 "DREETS-03 : DREETS Guyane"
@@ -5280,7 +5280,7 @@ Description: "liste des autorités structurée en plusieurs types d'autorités :
 * #DREETS-03 ^property[+].code = #parent
 * #DREETS-03 ^property[=].valueCode = #04
 * #DREETS-03 ^property[+].code = #autoriteRegulationFiness
-* #DREETS-03 ^property[=].valueBoolean = true
+* #DREETS-03 ^property[=].valueBoolean = false
 * #DREETS-03 ^property[+].code = #autoriteEnregistrementFiness
 * #DREETS-03 ^property[=].valueBoolean = true
 * #DREETS-05 "DREETS-05 : DREETS Réunion"
@@ -5299,7 +5299,7 @@ Description: "liste des autorités structurée en plusieurs types d'autorités :
 * #DREETS-05 ^property[+].code = #parent
 * #DREETS-05 ^property[=].valueCode = #04
 * #DREETS-05 ^property[+].code = #autoriteRegulationFiness
-* #DREETS-05 ^property[=].valueBoolean = true
+* #DREETS-05 ^property[=].valueBoolean = false
 * #DREETS-05 ^property[+].code = #autoriteEnregistrementFiness
 * #DREETS-05 ^property[=].valueBoolean = true
 * #DREETS-06 "DREETS-06 : DREETS Mayotte"
@@ -5318,7 +5318,7 @@ Description: "liste des autorités structurée en plusieurs types d'autorités :
 * #DREETS-06 ^property[+].code = #parent
 * #DREETS-06 ^property[=].valueCode = #04
 * #DREETS-06 ^property[+].code = #autoriteRegulationFiness
-* #DREETS-06 ^property[=].valueBoolean = true
+* #DREETS-06 ^property[=].valueBoolean = false
 * #DREETS-06 ^property[+].code = #autoriteEnregistrementFiness
 * #DREETS-06 ^property[=].valueBoolean = true
 * #DREETS-11 "DREETS-11 : DREETS  d'Ile de France"
