@@ -25,8 +25,8 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   "resourceType" : "CodeSystem",
   "id" : "terminologie-ccam",
   "meta" : {
-    "versionId" : "11.1797338788700",
-    "lastUpdated" : "2026-12-15T13:46:28.700+01:00",
+    "versionId" : "12",
+    "lastUpdated" : "2026-12-15T14:06:07.273+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
   "url" : "https://smt.esante.gouv.fr/terminologie-ccam",
@@ -40,12 +40,12 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "system" : "https://smt.esante.gouv.fr/",
     "value" : "terminologie-ccam"
   }],
-  "version" : "v84.00",
+  "version" : "v85.00",
   "name" : "CCAM",
   "title" : "Classification Commune des Actes Médicaux",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-07-31T00:00:00+00:00",
+  "date" : "2026-12-15T00:00:00+00:00",
   "publisher" : "Agence du numérique en santé",
   "description" : "La Classification Commune des Actes Médicaux est la terminologie de facturation créée et maintenue par la CNAM.",
   "jurisdiction" : [{
@@ -58,7 +58,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   "copyright" : "[LOv2](https://github.com/etalab/licence-ouverte/blob/master/LO.md)",
   "valueSet" : "https://smt.esante.gouv.fr/terminologie-ccam?vs",
   "content" : "not-present",
-  "count" : 38235,
+  "count" : 38267,
   "filter" : [{
     "code" : "root",
     "operator" : ["="],
