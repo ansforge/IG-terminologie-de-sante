@@ -8,17 +8,17 @@ Description: "Libellés des activités soumises à reconnaissances (ASR)"
 * ^language = #fr-FR
 * ^extension.url = "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod"
 * ^extension.valuePeriod.start = "2026-11-02T12:00:00+01:00"
+* ^url = "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r428-activite-reconnaissance-contractuelle"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.2.83.1"
-* ^version = "20261102120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-11-02T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FR
 * ^caseSensitive = false
 * ^content = #complete
-* ^count = 31
 * ^property[0].code = #dateValid
 * ^property[=].uri = "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid"
 * ^property[=].description = "date de validité d'un code concept"
@@ -267,3 +267,10 @@ Description: "Libellés des activités soumises à reconnaissances (ASR)"
 * #RC31 ^property[=].valueDateTime = "2026-11-02T12:00:00+01:00"
 * #RC31 ^property[+].code = #status
 * #RC31 ^property[=].valueCode = #active
+* #RC32 "Allergologie"
+* #RC32 ^property[0].code = #dateValid
+* #RC32 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #RC32 ^property[+].code = #dateMaj
+* #RC32 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #RC32 ^property[+].code = #status
+* #RC32 ^property[=].valueCode = #active

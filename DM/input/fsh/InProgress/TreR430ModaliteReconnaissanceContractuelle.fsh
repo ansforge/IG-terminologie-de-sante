@@ -8,17 +8,17 @@ Description: "Modalités des activités autorisées /exercées provenant d'E-CAR
 * ^language = #fr-FR
 * ^extension.url = "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod"
 * ^extension.valuePeriod.start = "2026-11-02T12:00:00+01:00"
+* ^url = "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r430-modalite-reconnaissance-contractuelle"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.2.83.3"
-* ^version = "20261102120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-11-02T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FR
 * ^caseSensitive = false
 * ^content = #complete
-* ^count = 71
 * ^property[0].code = #dateValid
 * ^property[=].uri = "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid"
 * ^property[=].description = "date de validité d'un code concept"
@@ -575,3 +575,10 @@ Description: "Modalités des activités autorisées /exercées provenant d'E-CAR
 * #M70 ^property[=].valueDateTime = "2026-11-02T12:00:00+01:00"
 * #M70 ^property[+].code = #status
 * #M70 ^property[=].valueCode = #active
+* #M71 "Unité transversales d'allergologie (UTA)"
+* #M71 ^property[0].code = #dateValid
+* #M71 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #M71 ^property[+].code = #dateMaj
+* #M71 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #M71 ^property[+].code = #status
+* #M71 ^property[=].valueCode = #active
