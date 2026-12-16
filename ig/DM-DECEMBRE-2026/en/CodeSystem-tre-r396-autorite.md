@@ -11029,7 +11029,7 @@ This Code system is referenced in the definition of the following value sets:
     },
     {
       "code" : "autoriteRegulationFiness",
-      "valueBoolean" : true
+      "valueBoolean" : false
     },
     {
       "code" : "autoriteEnregistrementFiness",
@@ -11069,7 +11069,7 @@ This Code system is referenced in the definition of the following value sets:
     },
     {
       "code" : "autoriteRegulationFiness",
-      "valueBoolean" : true
+      "valueBoolean" : false
     },
     {
       "code" : "autoriteEnregistrementFiness",
@@ -11109,7 +11109,7 @@ This Code system is referenced in the definition of the following value sets:
     },
     {
       "code" : "autoriteRegulationFiness",
-      "valueBoolean" : true
+      "valueBoolean" : false
     },
     {
       "code" : "autoriteEnregistrementFiness",
@@ -11149,7 +11149,7 @@ This Code system is referenced in the definition of the following value sets:
     },
     {
       "code" : "autoriteRegulationFiness",
-      "valueBoolean" : true
+      "valueBoolean" : false
     },
     {
       "code" : "autoriteEnregistrementFiness",
@@ -11189,7 +11189,7 @@ This Code system is referenced in the definition of the following value sets:
     },
     {
       "code" : "autoriteRegulationFiness",
-      "valueBoolean" : true
+      "valueBoolean" : false
     },
     {
       "code" : "autoriteEnregistrementFiness",

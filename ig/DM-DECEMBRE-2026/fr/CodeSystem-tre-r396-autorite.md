@@ -11029,7 +11029,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "autoriteRegulationFiness",
-      "valueBoolean" : true
+      "valueBoolean" : false
     },
     {
       "code" : "autoriteEnregistrementFiness",
@@ -11069,7 +11069,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "autoriteRegulationFiness",
-      "valueBoolean" : true
+      "valueBoolean" : false
     },
     {
       "code" : "autoriteEnregistrementFiness",
@@ -11109,7 +11109,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "autoriteRegulationFiness",
-      "valueBoolean" : true
+      "valueBoolean" : false
     },
     {
       "code" : "autoriteEnregistrementFiness",
@@ -11149,7 +11149,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "autoriteRegulationFiness",
-      "valueBoolean" : true
+      "valueBoolean" : false
     },
     {
       "code" : "autoriteEnregistrementFiness",
@@ -11189,7 +11189,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "autoriteRegulationFiness",
-      "valueBoolean" : true
+      "valueBoolean" : false
     },
     {
       "code" : "autoriteEnregistrementFiness",
