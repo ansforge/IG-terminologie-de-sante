@@ -7,7 +7,7 @@ Type de savoir-faire opérationnel, transversal ou spécifique, acquis et exerc�
 
 This Code system is referenced in the definition of the following value sets:
 
-* [JDV_J107_EnsembleSavoirFaire_RASS](ValueSet-JDV-J107-EnsembleSavoirFaire-RASS.md)
+* [JDV J107 Ensemble Savoir Faire RASS](ValueSet-JDV-J107-EnsembleSavoirFaire-RASS.md)
 
 -------
 

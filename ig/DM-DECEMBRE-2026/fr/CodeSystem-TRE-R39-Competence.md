@@ -7,7 +7,7 @@ Compétence
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV_J107_EnsembleSavoirFaire_RASS](ValueSet-JDV-J107-EnsembleSavoirFaire-RASS.md)
+* [JDV J107 Ensemble Savoir Faire RASS](ValueSet-JDV-J107-EnsembleSavoirFaire-RASS.md)
 * [JDV_J232_Competence_ROR](ValueSet-JDV-J232-Competence-ROR.md)
 
 -------

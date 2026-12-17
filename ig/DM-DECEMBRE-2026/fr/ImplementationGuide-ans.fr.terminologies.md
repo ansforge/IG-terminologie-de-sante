@@ -14,7 +14,7 @@
   "name" : "Terminologies",
   "title" : "Terminologies  de Santé",
   "status" : "active",
-  "date" : "2026-12-17T08:47:45+00:00",
+  "date" : "2026-12-17T15:58:25+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",
@@ -18941,6 +18941,22 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-JDV-J107-EnsembleSavoirFaire-RASS.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/JDV-J107-EnsembleSavoirFaire-RASS"
+      },
+      "name" : "JDV J107 Ensemble Savoir Faire RASS",
+      "description" : "Ensemble des savoir-faire et compétences du RASS",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-JDV-J108-EnsembleFonction-RASS.html"
       }],
       "reference" : {
@@ -19060,6 +19076,22 @@
       },
       "name" : "Jdv J240 Activite Sanitaire Diverse Regulee Finess",
       "description" : "Jeu de valeurs FINESS contenant les activités sanitaires, utilisé pour décrire les Activités Sanitaires Diverses Régulées (ASDR)",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-JDV-J255-SurspecialiteTransversale-RPPS.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/JDV-J255-SurspecialiteTransversale-RPPS"
+      },
+      "name" : "JDV J255 Surspécialité Transversale RPPS",
+      "description" : "Surspécialité (compétence) acquise par l'interne à l'issue d'une Formation Spécialisée Transversale (FST)",
       "exampleBoolean" : false
     },
     {
@@ -25757,22 +25789,6 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-JDV-J107-EnsembleSavoirFaire-RASS.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/JDV-J107-EnsembleSavoirFaire-RASS"
-      },
-      "name" : "JDV_J107_EnsembleSavoirFaire_RASS",
-      "description" : "Ensemble des savoir-faire et compétences du RASS",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-JDV-J10-XdsFormatCode-CISIS.html"
       }],
       "reference" : {
@@ -28116,22 +28132,6 @@
       },
       "name" : "JDV_J254_CategorieEtablissementESSMSPH",
       "description" : "Liste les catégories d'établissements ESSMS (Etablissement ou Service Social ou Médico-Social) pour les personnes porteurs d'handicap",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-JDV-J255-SurspecialiteTransversale-RPPS.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/JDV-J255-SurspecialiteTransversale-RPPS"
-      },
-      "name" : "JDV_J255_SurspecialiteTransversale_RPPS",
-      "description" : "Surspécialité (compétence) acquise par l'interne à l'issue d'une Formation Spécialisée Transversale (FST)",
       "exampleBoolean" : false
     },
     {
@@ -30510,6 +30510,22 @@
       },
       "name" : "TRE R348 Formation Specialisee Transversale",
       "description" : "Formation Spécialisée Transversale (FST)",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-TRE-R359-SurspecialiteTransversale.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/TRE-R359-SurspecialiteTransversale"
+      },
+      "name" : "TRE R359 Surspecialite Transversale",
+      "description" : "Surspécialité (compétence) acquise par l'interne à l'issue d'une Formation Spécialisée Transversale (FST)",
       "exampleBoolean" : false
     },
     {
@@ -34557,22 +34573,6 @@
       },
       "name" : "TRE_R358_MotifStatutPersonnePriseCharge",
       "description" : "Motif du statut de la personne prise en charge",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-TRE-R359-SurspecialiteTransversale.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/TRE-R359-SurspecialiteTransversale"
-      },
-      "name" : "TRE_R359_SurspecialiteTransversale",
-      "description" : "Surspécialité (compétence) acquise par l'interne à l'issue d'une Formation Spécialisée Transversale (FST)",
       "exampleBoolean" : false
     },
     {
