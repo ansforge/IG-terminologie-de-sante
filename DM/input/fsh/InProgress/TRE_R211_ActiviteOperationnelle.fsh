@@ -3,7 +3,7 @@ Id: TRE-R211-ActiviteOperationnelle
 Description: "Activite Operationnelle"
 * ^meta.versionId = "27"
 * ^meta.lastUpdated = "2026-05-05T20:11:55.520+02:00"
-* ^meta.profile = "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecodesystem"
+* ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^language = #fr-FR
 * ^extension[0].url = "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod"
 * ^extension[=].valuePeriod.start = "2015-04-08T00:00:00+01:00"
