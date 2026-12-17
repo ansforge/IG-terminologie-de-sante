@@ -5,7 +5,7 @@
 <html xml:lang="fr" xmlns="http://www.w3.org/1999/xhtml" lang="fr" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Cycle de vie des concepts - Terminologies  de Santé v1.15.0</title>
+    <title>Cycle de vie des concepts au sein d&#39;une terminologie - Terminologies  de Santé v1.15.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -180,7 +180,7 @@
     <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
-          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='autres_ressources.html'><b>Autres Ressources</b></a></li><li><b>Cycle de vie des concepts</b></li>
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='autres_ressources.html'><b>Autres Ressources</b></a></li><li><b>Cycle de vie des concepts au sein d'une terminologie</b></li>
 
           <span style="float: var(--ig-right);">
 
@@ -210,7 +210,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </style>
 <div class="col-12">
   <!--ReleaseHeader--><p id="publish-box">Terminologies  de Santé - version de développement local (intégration continue v1.15.0) construite par les outils de publication FHIR (HL7® FHIR® Standard). Voir le <a href='https://interop.esante.gouv.fr/terminologies/history.html'>répertoire des versions publiées</a></p><!--EndReleaseHeader-->
-  <h2>Cycle de vie des concepts</h2>
+  <h2>Cycle de vie des concepts au sein d&#39;une terminologie</h2>
   
 
 
@@ -226,20 +226,25 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
     <p><!-- white space is critical inside of capture --></p>
-<div>
-<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#principe" id="markdown-toc-principe">Principe</a></li>
+  <li><a href="#statuts" id="markdown-toc-statuts">Statuts</a></li>
+  <li><a href="#règles-dévolution" id="markdown-toc-règles-dévolution">Règles d'évolution</a></li>
+  <li><a href="#représentation-dans-fhir" id="markdown-toc-représentation-dans-fhir">Représentation dans FHIR</a></li>
+</ul>
+
 </div>
-<h3 id="cycle-de-vie-des-concepts">Cycle de vie des concepts</h3>
 
 <p>Cette page décrit les statuts que peut porter un concept d'une terminologie (<code class="language-plaintext highlighter-rouge">TRE</code>), les règles qui encadrent son évolution et la façon dont ces informations sont représentées dans les ressources FHIR.</p>
 
-<h4 id="principe">Principe</h4>
+<h3 id="principe">Principe</h3>
 
 <p>Chaque concept d'une terminologie suit un cycle de vie, de sa création à son retrait. Le statut d'un concept indique s'il peut être utilisé, s'il est déconseillé ou s'il ne doit plus l'être. Il permet aux systèmes consommateurs d'interpréter correctement les codes, y compris dans les données historiques.</p>
 
 <p>Les statuts s'appuient sur la propriété <code class="language-plaintext highlighter-rouge">status</code> du CodeSystem FHIR <a href="https://hl7.org/fhir/codesystem-concept-properties.html">concept-properties</a>.</p>
 
-<h4 id="statuts">Statuts</h4>
+<h3 id="statuts">Statuts</h3>
 
 <p>FHIR propose nativement un statut <code class="language-plaintext highlighter-rouge">experimental</code>, qui n'a pas d'usage dans le cadre des NOS : ne pas l'utiliser est un choix. Le tableau ci-dessous présente les trois statuts retenus.</p>
 
@@ -270,7 +275,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </tbody>
 </table>
 
-<h4 id="règles-dévolution">Règles d'évolution</h4>
+<h3 id="règles-dévolution">Règles d'évolution</h3>
 
 <ol>
   <li>À sa création, un concept est au statut <code class="language-plaintext highlighter-rouge">active</code>.</li>
@@ -286,7 +291,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Le passage à <code class="language-plaintext highlighter-rouge">deprecated</code> ou à <code class="language-plaintext highlighter-rouge">retired</code> est daté (<code class="language-plaintext highlighter-rouge">deprecationDate</code>, <code class="language-plaintext highlighter-rouge">retirementDate</code>).</li>
 </ol>
 
-<h4 id="représentation-dans-fhir">Représentation dans FHIR</h4>
+<h3 id="représentation-dans-fhir">Représentation dans FHIR</h3>
 
 <p>Le statut est porté par la propriété <code class="language-plaintext highlighter-rouge">status</code> de chaque concept. Cette propriété est déclarée au niveau du CodeSystem, puis valorisée sur les concepts concernés.</p>
 
@@ -296,7 +301,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <p>Les propriétés <strong>dateMaj</strong> (date de mise à jour d'un des libellés ou de la description métier du code), <strong>dateFin</strong> (date de mise en obsolescence du code) et <strong>dateValid</strong> (date de création du code) présentes dans ces exemples sont des propriétés <strong>historiques</strong> et <strong>propres aux NOS</strong>. Elles sont vouées à disparaître et seront remplacées, à l'avenir, par des propriétés FHIR natives</p>
 </blockquote>
 
-<h5 id="concept-active">Concept <code class="language-plaintext highlighter-rouge">active</code></h5>
+<h4 id="concept-active">Concept <code class="language-plaintext highlighter-rouge">active</code></h4>
 
 <div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
   </span><span class="nl">"code"</span><span class="p">:</span><span class="w"> </span><span class="s2">"351"</span><span class="p">,</span><span class="w">
@@ -309,7 +314,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </span><span class="p">}</span><span class="w">
 </span></code></pre></div></div>
 
-<h5 id="concept-deprecated">Concept <code class="language-plaintext highlighter-rouge">deprecated</code></h5>
+<h4 id="concept-deprecated">Concept <code class="language-plaintext highlighter-rouge">deprecated</code></h4>
 
 <div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
   </span><span class="nl">"code"</span><span class="p">:</span><span class="w"> </span><span class="s2">"350"</span><span class="p">,</span><span class="w">
@@ -325,7 +330,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </span><span class="p">}</span><span class="w">
 </span></code></pre></div></div>
 
-<h5 id="concept-retired">Concept <code class="language-plaintext highlighter-rouge">retired</code></h5>
+<h4 id="concept-retired">Concept <code class="language-plaintext highlighter-rouge">retired</code></h4>
 
 <div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
   </span><span class="nl">"code"</span><span class="p">:</span><span class="w"> </span><span class="s2">"312"</span><span class="p">,</span><span class="w">
@@ -390,8 +395,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2020+ <a style="color:var(--footer-hyperlink-text-color)" href="https://esante.gouv.fr">ANS</a>.  
           Le package ans.fr.terminologies#1.15.0 est basé sur <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Date de génération : 
-  <span title="2026-12-16 15:04:00 +0000">
-    2026-12-16
+  <span title="2026-12-17 09:31:00 +0000">
+    2026-12-17
   </span>
 
           <br/>

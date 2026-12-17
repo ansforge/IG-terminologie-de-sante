@@ -14,7 +14,7 @@
   "name" : "Terminologies",
   "title" : "Terminologies  de Santé",
   "status" : "active",
-  "date" : "2026-12-16T15:04:17+00:00",
+  "date" : "2026-12-17T09:31:08+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",
@@ -36081,7 +36081,7 @@
         },
         {
           "nameUrl" : "cycleVie.html",
-          "title" : "Cycle de vie des concepts",
+          "title" : "Cycle de vie des concepts au sein d'une terminologie",
           "generation" : "markdown"
         },
         {
