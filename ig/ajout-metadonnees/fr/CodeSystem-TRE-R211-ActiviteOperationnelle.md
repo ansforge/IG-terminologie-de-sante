@@ -25,7 +25,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   "meta" : {
     "versionId" : "27",
     "lastUpdated" : "2026-05-05T20:11:55.520+02:00",
-    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecodesystem"]
+    "profile" : ["http://hl7.org/fhir/StructureDefinition/publishablecodesystem"]
   },
   "language" : "fr-FR",
   "extension" : [{

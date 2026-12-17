@@ -25,7 +25,7 @@ This Code system is referenced in the definition of the following value sets:
   "meta" : {
     "versionId" : "27",
     "lastUpdated" : "2026-05-05T20:11:55.520+02:00",
-    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecodesystem"]
+    "profile" : ["http://hl7.org/fhir/StructureDefinition/publishablecodesystem"]
   },
   "language" : "fr-FR",
   "extension" : [{

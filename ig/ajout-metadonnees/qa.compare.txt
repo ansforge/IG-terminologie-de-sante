@@ -1,7 +1,7 @@
 Terminologies : Validation Results
 =========================================
 
-err = 367, warn = 50864, info = 5035, broken links = 108
+err = 369, warn = 50866, info = 5033, broken links = 108
 $--
 Generated $--. FHIR version $-- for ans.fr.terminologies#$-- (canonical = https://interop.esante.gouv.fr/terminologies)
  Build Errors : 119 / 33864 / 0
@@ -17,7 +17,7 @@ Generated $--. FHIR version $-- for ans.fr.terminologies#$-- (canonical = https:
  /home/runner/work/IG-terminologie-de-sante/IG-terminologie-de-sante/igSource/DM/fsh-generated/resources/CodeSystem-ParticipationType-supplement-fr : 2 / 2 / 1
  /home/runner/work/IG-terminologie-de-sante/IG-terminologie-de-sante/igSource/DM/fsh-generated/resources/CodeSystem-RoleClass-supplement-fr : 2 / 2 / 1
  /home/runner/work/IG-terminologie-de-sante/IG-terminologie-de-sante/igSource/DM/fsh-generated/resources/CodeSystem-RoleCode-supplement-fr : 2 / 2 / 1
- /home/runner/work/IG-terminologie-de-sante/IG-terminologie-de-sante/igSource/DM/fsh-generated/resources/CodeSystem-TRE-R211-ActiviteOperationnelle : 0 / 2 / 2
+ /home/runner/work/IG-terminologie-de-sante/IG-terminologie-de-sante/igSource/DM/fsh-generated/resources/CodeSystem-TRE-R211-ActiviteOperationnelle : 1 / 3 / 1
  /home/runner/work/IG-terminologie-de-sante/IG-terminologie-de-sante/igSource/DM/fsh-generated/resources/CodeSystem-TimingEvent-supplement-fr : 2 / 2 / 1
  /home/runner/work/IG-terminologie-de-sante/IG-terminologie-de-sante/igSource/DM/fsh-generated/resources/CodeSystem-actCode-supplement-fr : 2 / 2 / 1
  /home/runner/work/IG-terminologie-de-sante/IG-terminologie-de-sante/igSource/DM/fsh-generated/resources/CodeSystem-allergy-intolerance-criticality-supplement-fr : 2 / 1 / 1
@@ -58,7 +58,7 @@ Generated $--. FHIR version $-- for ans.fr.terminologies#$-- (canonical = https:
  /home/runner/work/IG-terminologie-de-sante/IG-terminologie-de-sante/igSource/DM/fsh-generated/resources/ConceptMap-ASS-X16-CorrespondanceType-Classe-DMP : 0 / 89 / 2
  /home/runner/work/IG-terminologie-de-sante/IG-terminologie-de-sante/igSource/DM/fsh-generated/resources/ValueSet-JDV-J120-CommuneHistorisee : 0 / 0 / 3
  /home/runner/work/IG-terminologie-de-sante/IG-terminologie-de-sante/igSource/DM/fsh-generated/resources/ValueSet-JDV-J124-Commune : 0 / 0 / 3
- /home/runner/work/IG-terminologie-de-sante/IG-terminologie-de-sante/igSource/DM/fsh-generated/resources/ValueSet-JDV-J17-ActiviteOperationnelle-ROR : 0 / 2 / 5
+ /home/runner/work/IG-terminologie-de-sante/IG-terminologie-de-sante/igSource/DM/fsh-generated/resources/ValueSet-JDV-J17-ActiviteOperationnelle-ROR : 1 / 3 / 4
  /home/runner/work/IG-terminologie-de-sante/IG-terminologie-de-sante/igSource/DM/fsh-generated/resources/ValueSet-TRE-R222-MediaTypeCorpsCDANonStructure-all : 0 / 1 / 1
  /home/runner/work/IG-terminologie-de-sante/IG-terminologie-de-sante/igSource/DM/fsh-generated/resources/ValueSet-jdv-j322-type-act-enseignement-regulee-finess : 0 / 1 / 1
  /home/runner/work/IG-terminologie-de-sante/IG-terminologie-de-sante/igSource/DM/fsh-generated/resources/ValueSet-jdv-j331-type-act-sociale-regulee-finess : 0 / 1 / 4
@@ -35405,9 +35405,10 @@ WARNING: Resource: The resource CodeSystem/RoleCode-supplement-fr should have an
 
 
 == DM/fsh-generated/resources/CodeSystem-TRE-R211-ActiviteOperationnelle.json ==
-INFORMATION: CodeSystem/TRE-R211-ActiviteOperationnelle: CodeSystem.extension[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecodesystem|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: CodeSystem/TRE-R211-ActiviteOperationnelle: CodeSystem.meta.profile[0]: A definition could not be found for Canonical URL 'http://hl7.org/fhir/StructureDefinition/publishablecodesystem'
 WARNING: CodeSystem/TRE-R211-ActiviteOperationnelle: CodeSystem: Published code systems SHOULD conform to the ShareableCodeSystem profile, which says that the element CodeSystem.title is mandatory, but it is not present
 WARNING: CodeSystem/TRE-R211-ActiviteOperationnelle: CodeSystem: Resource has a language (fr-FR), and the XHTML has a lang (fr), but they differ
+WARNING: CodeSystem/TRE-R211-ActiviteOperationnelle: CodeSystem.meta.profile[0]: Profile reference 'http://hl7.org/fhir/StructureDefinition/publishablecodesystem' has not been checked because it could not be found, and the validator is set to not fetch unknown profiles
 
 
 == DM/fsh-generated/resources/CodeSystem-TimingEvent-supplement-fr.json ==
@@ -36204,12 +36205,13 @@ INFORMATION: ValueSet.where(id = 'JDV-J124-Commune'): The value set expansion is
 
 
 == DM/fsh-generated/resources/ValueSet-JDV-J17-ActiviteOperationnelle-ROR.json ==
-INFORMATION: ValueSet/JDV-J17-ActiviteOperationnelle-ROR: ValueSet.extension[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset|1.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+ERROR: ValueSet/JDV-J17-ActiviteOperationnelle-ROR: ValueSet.meta.profile[0]: A definition could not be found for Canonical URL 'http://hl7.org/fhir/StructureDefinition/publishablevalueset'
 INFORMATION: ValueSet/JDV-J17-ActiviteOperationnelle-ROR: ValueSet.compose.include[0].concept[494]: Wrong Display Name 'Ergothérapie orientation compensation matérielle dans l'environnement de la personne' for https://mos.esante.gouv.fr/NOS/TRE_R211-ActiviteOperationnelle/FHIR/TRE-R211-ActiviteOperationnelle#575. Valid display is 'Ergothérapie orientation compensation matérielle dans l’environnement de la personne' (fr-FR) (for the language(s) 'fr-FR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
 INFORMATION: ValueSet/JDV-J17-ActiviteOperationnelle-ROR: ValueSet.compose.include[0].concept[499]: Wrong Display Name 'Evaluation en ergothérapie par l'analyse d'activité et accompagnement dans l'environnement de la personne' for https://mos.esante.gouv.fr/NOS/TRE_R211-ActiviteOperationnelle/FHIR/TRE-R211-ActiviteOperationnelle#580. Valid display is 'Evaluation en ergothérapie par l’analyse d’activité et accompagnement dans l’environnement de la personne' (fr-FR) (for the language(s) 'fr-FR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
 INFORMATION: ValueSet/JDV-J17-ActiviteOperationnelle-ROR: ValueSet.compose.include[0].concept[500]: Wrong Display Name 'Interventions éducatives pour renforcer l'autorégulation' for https://mos.esante.gouv.fr/NOS/TRE_R211-ActiviteOperationnelle/FHIR/TRE-R211-ActiviteOperationnelle#581. Valid display is 'Interventions éducatives pour renforcer l’autorégulation' (fr-FR) (for the language(s) 'fr-FR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
 WARNING: ValueSet/JDV-J17-ActiviteOperationnelle-ROR: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.title is mandatory, but it is not present
 WARNING: ValueSet/JDV-J17-ActiviteOperationnelle-ROR: ValueSet: Resource has a language (fr-FR), and the XHTML has a lang (fr), but they differ
+WARNING: ValueSet/JDV-J17-ActiviteOperationnelle-ROR: ValueSet.meta.profile[0]: Profile reference 'http://hl7.org/fhir/StructureDefinition/publishablevalueset' has not been checked because it could not be found, and the validator is set to not fetch unknown profiles
 
 
 == DM/fsh-generated/resources/ValueSet-TRE-R222-MediaTypeCorpsCDANonStructure-all.json ==
@@ -37457,7 +37459,7 @@ WARNING: ValueSet.where(id = 'JDV-J146-MethodBodyHeight-ENS'): Error from https:
 
 
 == input/ontoserver/JDV/JDV_J147_MethodHeartrate_ENS_JDV-J147-MethodHeartrate-ENS.json ==
-WARNING: ValueSet/JDV-J147-MethodHeartrate-ENS: ValueSet.expansion.identifier: No definition could be found for URL value 'urn:uuid:d2a6a964-40fa-4f20-8d89-b89e3dd81f3c'
+WARNING: ValueSet/JDV-J147-MethodHeartrate-ENS: ValueSet.expansion.identifier: No definition could be found for URL value 'urn:uuid:0ef35cc8-3e0c-411e-b19c-7619495908e9'
 INFORMATION: ValueSet/JDV-J147-MethodHeartrate-ENS: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the terminology server https://smt.esante.gouv.fr/fhir does not support batch validation (tests version < 1.7.8)
 WARNING: ValueSet/JDV-J147-MethodHeartrate-ENS: ValueSet.expansion: The expansion provided is missing 5 codes (8499008, C0205, Y210905, Z1203020408, Z12030205,...) that are in the expansion using default expansion parameters
 WARNING: ValueSet/JDV-J147-MethodHeartrate-ENS: ValueSet.expansion: The expansion provided is has 5 extra codes (8499008, C0205, Y210905, Z1203020408, Z12030205,...) that are not in the expansion using default expansion parameters
@@ -37466,7 +37468,7 @@ WARNING: ValueSet/JDV-J147-MethodHeartrate-ENS: ValueSet: Resource has a languag
 
 
 == input/ontoserver/JDV/JDV_J148_ReferenceRangeAppliesTo_CISIS_JDV-J148-ReferenceRangeAppliesTo-CISIS.json ==
-WARNING: ValueSet/JDV-J148-ReferenceRangeAppliesTo-CISIS: ValueSet.expansion.identifier: No definition could be found for URL value 'urn:uuid:09da61f0-1baa-447c-a831-a57ee5a7f76b'
+WARNING: ValueSet/JDV-J148-ReferenceRangeAppliesTo-CISIS: ValueSet.expansion.identifier: No definition could be found for URL value 'urn:uuid:21af196a-a26b-4af6-8940-11bd7a92cf34'
 WARNING: ValueSet/JDV-J148-ReferenceRangeAppliesTo-CISIS: ValueSet.expansion: The expansion provided is missing 3 codes (77386006, F, M) that are in the expansion using default expansion parameters
 WARNING: ValueSet/JDV-J148-ReferenceRangeAppliesTo-CISIS: ValueSet.expansion: The expansion provided is has 3 extra codes (77386006, F, M) that are not in the expansion using default expansion parameters
 WARNING: ValueSet/JDV-J148-ReferenceRangeAppliesTo-CISIS: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.title is mandatory, but it is not present
@@ -37474,7 +37476,7 @@ WARNING: ValueSet/JDV-J148-ReferenceRangeAppliesTo-CISIS: ValueSet: Resource has
 
 
 == input/ontoserver/JDV/JDV_J149_BodySiteBP_ENS_JDV-J149-BodySiteBP-ENS.json ==
-WARNING: ValueSet/JDV-J149-BodySiteBP-ENS: ValueSet.expansion.identifier: No definition could be found for URL value 'urn:uuid:fb79f4e9-46c3-4476-9ce1-75ac3e775a22'
+WARNING: ValueSet/JDV-J149-BodySiteBP-ENS: ValueSet.expansion.identifier: No definition could be found for URL value 'urn:uuid:c58a397d-b581-4d80-a313-220f05b9ddf2'
 INFORMATION: ValueSet/JDV-J149-BodySiteBP-ENS: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the terminology server https://smt.esante.gouv.fr/fhir does not support batch validation (tests version < 1.7.8)
 WARNING: ValueSet/JDV-J149-BodySiteBP-ENS: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.title is mandatory, but it is not present
 WARNING: ValueSet/JDV-J149-BodySiteBP-ENS: ValueSet: Resource has a language (fr-FR), and the XHTML has a lang (fr), but they differ
@@ -37492,7 +37494,7 @@ WARNING: ValueSet/JDV-J150-MethodBP-ENS: ValueSet: Resource has a language (fr-F
 
 
 == input/ontoserver/JDV/JDV_J151_BodySiteBodyTemperature_ENS_JDV-J151-BodySiteBodyTemperature-ENS.json ==
-WARNING: ValueSet/JDV-J151-BodySiteBodyTemperature-ENS: ValueSet.expansion.identifier: No definition could be found for URL value 'urn:uuid:b99cca46-6541-47a4-ab79-7cfdbaec98e6'
+WARNING: ValueSet/JDV-J151-BodySiteBodyTemperature-ENS: ValueSet.expansion.identifier: No definition could be found for URL value 'urn:uuid:fb20de97-961e-447e-88d0-1ed0b3d53f7f'
 INFORMATION: ValueSet/JDV-J151-BodySiteBodyTemperature-ENS: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the terminology server https://smt.esante.gouv.fr/fhir does not support batch validation (tests version < 1.7.8)
 WARNING: ValueSet/JDV-J151-BodySiteBodyTemperature-ENS: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.title is mandatory, but it is not present
 WARNING: ValueSet/JDV-J151-BodySiteBodyTemperature-ENS: ValueSet: Resource has a language (fr-FR), and the XHTML has a lang (fr), but they differ
@@ -37523,7 +37525,7 @@ WARNING: ValueSet/JDV-J154-TypeGlucose-ENS: ValueSet: Resource has a language (f
 
 
 == input/ontoserver/JDV/JDV_J155_MethodGlucoseSanguin_ENS_JDV-J155-MethodGlucoseSanguin-ENS.json ==
-WARNING: ValueSet/JDV-J155-MethodGlucoseSanguin-ENS: ValueSet.expansion.identifier: No definition could be found for URL value 'urn:uuid:31b0bf07-4294-4200-a93d-6044810b0842'
+WARNING: ValueSet/JDV-J155-MethodGlucoseSanguin-ENS: ValueSet.expansion.identifier: No definition could be found for URL value 'urn:uuid:528581c0-f102-4651-b235-2dcb665ebce7'
 WARNING: ValueSet/JDV-J155-MethodGlucoseSanguin-ENS: ValueSet.expansion: The expansion provided is missing 2 codes (82078001, Z1204011501) that are in the expansion using default expansion parameters
 WARNING: ValueSet/JDV-J155-MethodGlucoseSanguin-ENS: ValueSet.expansion: The expansion provided is has 2 extra codes (82078001, Z1204011501) that are not in the expansion using default expansion parameters
 WARNING: ValueSet/JDV-J155-MethodGlucoseSanguin-ENS: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.title is mandatory, but it is not present
@@ -37562,7 +37564,7 @@ WARNING: ValueSet/JDV-J15-ClasseAge-ROR: ValueSet: Resource has a language (fr-F
 
 
 == input/ontoserver/JDV/JDV_J161_Lateralite_CISIS_JDV-J161-Lateralite-CISIS.json ==
-WARNING: ValueSet/JDV-J161-Lateralite-CISIS: ValueSet.expansion.identifier: No definition could be found for URL value 'urn:uuid:1a619a85-da58-4cda-ae8d-d68e7b2a07b1'
+WARNING: ValueSet/JDV-J161-Lateralite-CISIS: ValueSet.expansion.identifier: No definition could be found for URL value 'urn:uuid:ffc468c2-5480-43e2-ab7c-acf9c54981f1'
 INFORMATION: ValueSet/JDV-J161-Lateralite-CISIS: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the terminology server https://smt.esante.gouv.fr/fhir does not support batch validation (tests version < 1.7.8)
 WARNING: ValueSet/JDV-J161-Lateralite-CISIS: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.title is mandatory, but it is not present
 WARNING: ValueSet/JDV-J161-Lateralite-CISIS: ValueSet: Resource has a language (fr-FR), and the XHTML has a lang (fr), but they differ
@@ -38620,7 +38622,7 @@ WARNING: ValueSet/JDV-J262-Sexe: ValueSet: Resource has a language (fr-FR), and 
 
 
 == input/ontoserver/JDV/JDV_J264_ModeEtCentreDePriseEnCharge_MDPH_JDV-J264-ModeEtCentreDePriseEnCharge-MDPH.json ==
-WARNING: ValueSet/JDV-J264-ModeEtCentreDePriseEnCharge-MDPH: ValueSet.expansion.identifier: No definition could be found for URL value 'urn:uuid:81011f83-8995-4d1f-9913-4a8212eee0fc'
+WARNING: ValueSet/JDV-J264-ModeEtCentreDePriseEnCharge-MDPH: ValueSet.expansion.identifier: No definition could be found for URL value 'urn:uuid:fedfc281-6426-46f4-9302-0eba37157982'
 WARNING: ValueSet/JDV-J264-ModeEtCentreDePriseEnCharge-MDPH: ValueSet: Published value sets SHOULD conform to the ShareableValueSet profile, which says that the element ValueSet.title is mandatory, but it is not present
 WARNING: ValueSet/JDV-J264-ModeEtCentreDePriseEnCharge-MDPH: ValueSet: Resource has a language (fr-FR), and the XHTML has a lang (fr), but they differ
 
@@ -41645,7 +41647,7 @@ WARNING: ValueSet/jdv-j386-type-enseignement-specialise-ms: ValueSet: Resource h
 
 
 == input/ontoserver/JDV/JdvJ387RoleParticipantMs_jdv-j387-role-participant-ms.json ==
-WARNING: ValueSet/jdv-j387-role-participant-ms: ValueSet.expansion.identifier: No definition could be found for URL value 'urn:uuid:12a6374a-f52c-465b-b40c-45f75c2d78c0'
+WARNING: ValueSet/jdv-j387-role-participant-ms: ValueSet.expansion.identifier: No definition could be found for URL value 'urn:uuid:8f796615-4d36-4079-bad2-1dc08b458661'
 WARNING: ValueSet/jdv-j387-role-participant-ms: ValueSet.expansion: The expansion provided is missing 2 codes (ESSMS, 307) that are in the expansion using default expansion parameters
 WARNING: ValueSet/jdv-j387-role-participant-ms: ValueSet.expansion: The expansion provided is has 2 extra codes (ESSMS, 307) that are not in the expansion using default expansion parameters
 WARNING: ValueSet/jdv-j387-role-participant-ms: ValueSet: Resource has a language (fr-FR), and the XHTML has a lang (fr), but they differ

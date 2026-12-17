@@ -38,7 +38,7 @@ Requête sur le SMT
   "meta" : {
     "versionId" : "27",
     "lastUpdated" : "2026-05-05T19:02:43.361+02:00",
-    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset"]
+    "profile" : ["http://hl7.org/fhir/StructureDefinition/publishablevalueset"]
   },
   "language" : "fr-FR",
   "extension" : [{
