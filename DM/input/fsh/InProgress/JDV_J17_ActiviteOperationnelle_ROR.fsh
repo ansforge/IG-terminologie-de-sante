@@ -3,7 +3,7 @@ Id: JDV-J17-ActiviteOperationnelle-ROR
 Description: "Activité Operationnelle - ROR"
 * ^meta.versionId = "27"
 * ^meta.lastUpdated = "2026-05-05T19:02:43.361+02:00"
-* ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
+* ^meta.profile = "http://hl7.org/fhir/StructureDefinition/publishablevalueset"
 * ^language = #fr-FR
 * ^extension[0].url = "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod"
 * ^extension[=].valuePeriod.start = "2015-04-08T00:00:00+01:00"
