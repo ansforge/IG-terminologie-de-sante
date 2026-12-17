@@ -1,5 +1,6 @@
 ValueSet: JDV_J107_EnsembleSavoirFaire_RASS
 Id: JDV-J107-EnsembleSavoirFaire-RASS
+Title: "JDV J107 Ensemble Savoir Faire RASS"
 Description: "Ensemble des savoir-faire et compétences du RASS"
 * ^meta.versionId = "15"
 * ^meta.lastUpdated = "2026-11-02T10:32:53.076+01:00"
@@ -10,10 +11,10 @@ Description: "Ensemble des savoir-faire et compétences du RASS"
 * ^url = "https://mos.esante.gouv.fr/NOS/JDV_J107-EnsembleSavoirFaire-RASS/FHIR/JDV-J107-EnsembleSavoirFaire-RASS"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.1.6.1.175"
-* ^version = "20261102120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2026-11-02T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FRA
 * $TRE-R38-SpecialiteOrdinale#SI01 "Infirmier(ère) en pratique avancée Pathologies chroniques stabilisées (SI)"
@@ -285,4 +286,6 @@ Description: "Ensemble des savoir-faire et compétences du RASS"
 * $TRE-R359-SurspecialiteTransversale#SST25 "Thérapie cellulaire/ transfusion"
 * $TRE-R359-SurspecialiteTransversale#SST26 "Urgences pédiatriques"
 * $TRE-R359-SurspecialiteTransversale#SST27 "Innovation et recherche en sciences biologiques et pharmaceutiques"
+* $TRE-R359-SurspecialiteTransversale#SST28 "FST Infectiologie pédiatrique"
+* $TRE-R359-SurspecialiteTransversale#SST29 "FST Phoniatrie"
 * $tre-r394-competence-metier#CM0001 "Certificat de décès"

@@ -1,23 +1,23 @@
 CodeSystem: TRE_R359_SurspecialiteTransversale
 Id: TRE-R359-SurspecialiteTransversale
+Title: "TRE R359 Surspecialite Transversale"
 Description: "Surspécialité (compétence) acquise par l'interne à l'issue d'une Formation Spécialisée Transversale (FST)"
 * ^meta.versionId = "9"
 * ^meta.lastUpdated = "2026-07-06T20:13:52.702+02:00"
-* ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem|4.0.1"
+* ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * ^extension.url = "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod"
 * ^extension.valuePeriod.start = "2023-10-30T12:00:00+01:00"
 * ^url = "https://mos.esante.gouv.fr/NOS/TRE_R359-SurspecialiteTransversale/FHIR/TRE-R359-SurspecialiteTransversale"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.250.1.213.2.76"
-* ^version = "20251222120000"
+* ^version = "20261221120000"
 * ^status = #active
 * ^experimental = false
-* ^date = "2025-12-22T12:00:00+01:00"
+* ^date = "2026-12-21T12:00:00+01:00"
 * ^publisher = "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris"
 * ^jurisdiction = urn:iso:std:iso:3166#FRA
 * ^caseSensitive = false
 * ^content = #complete
-* ^count = 27
 * ^property[0].code = #dateValid
 * ^property[=].uri = "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid"
 * ^property[=].description = "Date de validité d'un code concept"
@@ -293,3 +293,17 @@ Description: "Surspécialité (compétence) acquise par l'interne à l'issue d'u
 * #SST27 ^property[=].valueDateTime = "2025-12-22T12:00:00+01:00"
 * #SST27 ^property[+].code = #status
 * #SST27 ^property[=].valueCode = #active
+* #SST28 "FST Infectiologie pédiatrique"
+* #SST28 ^property[0].code = #dateValid
+* #SST28 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #SST28 ^property[+].code = #dateMaj
+* #SST28 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #SST28 ^property[+].code = #status
+* #SST28 ^property[=].valueCode = #active
+* #SST29 "FST Phoniatrie"
+* #SST29 ^property[0].code = #dateValid
+* #SST29 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #SST29 ^property[+].code = #dateMaj
+* #SST29 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
+* #SST29 ^property[+].code = #status
+* #SST29 ^property[=].valueCode = #active
