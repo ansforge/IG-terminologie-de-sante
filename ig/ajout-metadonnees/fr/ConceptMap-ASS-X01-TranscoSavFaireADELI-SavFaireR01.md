@@ -24,7 +24,7 @@ Pour cette association, seuls les fichiers sont disponibles :
   "title" : "ASS_X01_TranscoSavFaireADELI_SavFaireR01",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-17T11:06:09+00:00",
+  "date" : "2026-12-18T08:58:22+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",
