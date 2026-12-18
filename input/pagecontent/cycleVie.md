@@ -1,4 +1,3 @@
-### Cycle de vie des concepts
 
 Cette page décrit les statuts que peut porter un concept d'une terminologie (`TRE`), les règles qui encadrent son évolution et la façon dont ces informations sont représentées dans les ressources FHIR.
 
