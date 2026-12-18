@@ -293,14 +293,14 @@ Description: "Surspécialité (compétence) acquise par l'interne à l'issue d'u
 * #SST27 ^property[=].valueDateTime = "2025-12-22T12:00:00+01:00"
 * #SST27 ^property[+].code = #status
 * #SST27 ^property[=].valueCode = #active
-* #SST28 "FST Infectiologie pédiatrique"
+* #SST28 "Infectiologie pédiatrique"
 * #SST28 ^property[0].code = #dateValid
 * #SST28 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #SST28 ^property[+].code = #dateMaj
 * #SST28 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #SST28 ^property[+].code = #status
 * #SST28 ^property[=].valueCode = #active
-* #SST29 "FST Phoniatrie"
+* #SST29 "Phoniatrie"
 * #SST29 ^property[0].code = #dateValid
 * #SST29 ^property[=].valueDateTime = "2026-12-21T12:00:00+01:00"
 * #SST29 ^property[+].code = #dateMaj

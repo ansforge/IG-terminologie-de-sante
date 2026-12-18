@@ -44,5 +44,5 @@ Description: "Surspécialité (compétence) acquise par l'interne à l'issue d'u
 * $TRE-R359-SurspecialiteTransversale#SST25 "Thérapie cellulaire/ transfusion"
 * $TRE-R359-SurspecialiteTransversale#SST26 "Urgences pédiatriques"
 * $TRE-R359-SurspecialiteTransversale#SST27 "Innovation et recherche en sciences biologiques et pharmaceutiques"
-* $TRE-R359-SurspecialiteTransversale#SST28 "FST Infectiologie pédiatrique"
-* $TRE-R359-SurspecialiteTransversale#SST29 "FST Phoniatrie"
+* $TRE-R359-SurspecialiteTransversale#SST28 "Infectiologie pédiatrique"
+* $TRE-R359-SurspecialiteTransversale#SST29 "Phoniatrie"
