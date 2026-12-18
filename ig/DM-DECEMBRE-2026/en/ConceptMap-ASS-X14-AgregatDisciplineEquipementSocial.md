@@ -24,7 +24,7 @@ Pour cette association, seuls les fichiers sont disponibles :
   "title" : "ASS_X14_AgregatDisciplineEquipementSocial",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-18T09:04:53+00:00",
+  "date" : "2026-12-18T10:29:47+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",
