@@ -16,7 +16,7 @@
   "title" : "ASS_A12_CorresMediaTypeCDANonStructure-XdsFormatCode-CISIS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-18T09:44:21+00:00",
+  "date" : "2026-12-18T10:59:11+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",

@@ -11,14 +11,14 @@
   "resourceType" : "ConceptMap",
   "id" : "ASS-X02-TranscoSectActADELI-SectAct",
   "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/concept-bidirectional",
+    "valueBoolean" : false
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2007-07-25T15:04:44+01:00"
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/concept-bidirectional",
-    "valueBoolean" : false
   }],
   "url" : "https://mos.esante.gouv.fr/NOS/ASS_X02-TranscoSectActADELI-SectAct/FHIR/ASS-X02-TranscoSectActADELI-SectAct",
   "identifier" : {

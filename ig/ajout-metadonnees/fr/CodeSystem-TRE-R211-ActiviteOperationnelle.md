@@ -29,12 +29,6 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   },
   "language" : "fr-FR",
   "extension" : [{
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
-    "valuePeriod" : {
-      "start" : "2015-04-08T00:00:00+01:00"
-    }
-  },
-  {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
     "valueContactDetail" : {
       "name" : "Dinan BRISSON"
@@ -44,6 +38,12 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-reviewer",
     "valueContactDetail" : {
       "name" : "Jérémie AUDIC"
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2015-04-08T00:00:00+01:00"
     }
   }],
   "url" : "https://mos.esante.gouv.fr/NOS/TRE_R211-ActiviteOperationnelle/FHIR/TRE-R211-ActiviteOperationnelle",

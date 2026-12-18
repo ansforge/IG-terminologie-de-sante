@@ -11,14 +11,14 @@
   "resourceType" : "ConceptMap",
   "id" : "ASS-X12-CommuneDeptRegionOM",
   "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/concept-bidirectional",
+    "valueBoolean" : false
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2017-07-07T10:00:00+01:00"
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/concept-bidirectional",
-    "valueBoolean" : false
   }],
   "url" : "https://mos.esante.gouv.fr/NOS/ASS_X12-CommuneDeptRegionOM/FHIR/ASS-X12-CommuneDeptRegionOM",
   "identifier" : {

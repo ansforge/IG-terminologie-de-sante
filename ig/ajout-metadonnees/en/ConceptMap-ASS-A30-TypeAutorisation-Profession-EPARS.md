@@ -11,14 +11,14 @@
   "resourceType" : "ConceptMap",
   "id" : "ASS-A30-TypeAutorisation-Profession-EPARS",
   "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/concept-bidirectional",
+    "valueBoolean" : false
+  },
+  {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
     "valuePeriod" : {
       "start" : "2023-03-31T12:00:00+01:00"
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/concept-bidirectional",
-    "valueBoolean" : false
   }],
   "url" : "https://mos.esante.gouv.fr/NOS/ASS_A30-TypeAutorisation-Profession-EPARS/FHIR/ASS-A30-TypeAutorisation-Profession-EPARS",
   "identifier" : {
