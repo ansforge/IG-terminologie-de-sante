@@ -654,7 +654,7 @@ This Code system is referenced in the definition of the following value sets:
   },
   {
     "code" : "SST28",
-    "display" : "FST Infectiologie pédiatrique",
+    "display" : "Infectiologie pédiatrique",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-12-21T12:00:00+01:00"
@@ -670,7 +670,7 @@ This Code system is referenced in the definition of the following value sets:
   },
   {
     "code" : "SST29",
-    "display" : "FST Phoniatrie",
+    "display" : "Phoniatrie",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-12-21T12:00:00+01:00"

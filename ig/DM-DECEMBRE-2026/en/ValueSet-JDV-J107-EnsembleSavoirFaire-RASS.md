@@ -1175,11 +1175,11 @@ Requête sur le SMT
       },
       {
         "code" : "SST28",
-        "display" : "FST Infectiologie pédiatrique"
+        "display" : "Infectiologie pédiatrique"
       },
       {
         "code" : "SST29",
-        "display" : "FST Phoniatrie"
+        "display" : "Phoniatrie"
       }]
     },
     {
