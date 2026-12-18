@@ -1,13 +1,13 @@
-# TRE_R211_ActiviteOperationnelle - Terminologies de Santé v1.15.0
+# TRE R211 ActiviteOperationnelle - Terminologies de Santé v1.15.0
 
-## CodeSystem: TRE_R211_ActiviteOperationnelle 
+## CodeSystem: TRE R211 ActiviteOperationnelle 
 
  
 Activite Operationnelle 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV_J17_ActiviteOperationnelle_ROR](ValueSet-JDV-J17-ActiviteOperationnelle-ROR.md)
+* [JDV J17 ActiviteOperationnelle ROR](ValueSet-JDV-J17-ActiviteOperationnelle-ROR.md)
 * [JDV J69 ActiviteOperationnelle Santefr](ValueSet-JDV-J69-ActiviteOperationnelle-Santefr.md)
 
 -------
@@ -53,6 +53,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   }],
   "version" : "20260330120000",
   "name" : "TRE_R211_ActiviteOperationnelle",
+  "title" : "TRE R211 ActiviteOperationnelle",
   "status" : "active",
   "experimental" : false,
   "date" : "2026-03-30T12:00:00+01:00",

@@ -14,7 +14,7 @@
   "name" : "Terminologies",
   "title" : "Terminologies  de Santé",
   "status" : "active",
-  "date" : "2026-12-18T08:58:22+00:00",
+  "date" : "2026-12-18T09:44:21+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",
@@ -18867,6 +18867,22 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-JDV-J17-ActiviteOperationnelle-ROR.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/JDV-J17-ActiviteOperationnelle-ROR"
+      },
+      "name" : "JDV J17 ActiviteOperationnelle ROR",
+      "description" : "Activité Operationnelle - ROR",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-jdv-j240-activite-sanitaire-diverse-regulee-finess.html"
       }],
       "reference" : {
@@ -26803,22 +26819,6 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-JDV-J17-ActiviteOperationnelle-ROR.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/JDV-J17-ActiviteOperationnelle-ROR"
-      },
-      "name" : "JDV_J17_ActiviteOperationnelle_ROR",
-      "description" : "Activité Operationnelle - ROR",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-JDV-J180-BesoinEntretienPersonnel-MDPH.html"
       }],
       "reference" : {
@@ -30349,6 +30349,22 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-TRE-R211-ActiviteOperationnelle.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/TRE-R211-ActiviteOperationnelle"
+      },
+      "name" : "TRE R211 ActiviteOperationnelle",
+      "description" : "Activite Operationnelle",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "CodeSystem-tre-r347-activite-sanitaire-diverse-regulee.html"
       }],
       "reference" : {
@@ -32291,22 +32307,6 @@
       },
       "name" : "TRE_R210_ActeSpecifique",
       "description" : "Action menée par un ou plusieurs acteur(s) de santé dans le cadre d'une activité. Cet acte peut correspondre à une technique spécialisée ou traduire une expertise discriminante dans le parcours de santé.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-TRE-R211-ActiviteOperationnelle.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/TRE-R211-ActiviteOperationnelle"
-      },
-      "name" : "TRE_R211_ActiviteOperationnelle",
-      "description" : "Activite Operationnelle",
       "exampleBoolean" : false
     },
     {
