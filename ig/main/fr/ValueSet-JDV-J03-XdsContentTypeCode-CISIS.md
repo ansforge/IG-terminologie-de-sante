@@ -1,6 +1,6 @@
-# JDV_J03_XdsContentTypeCode_CISIS - Terminologies de Santé v1.15.0
+# JDV J03 Xds Content Type Code CISIS - Terminologies de Santé v1.16.0
 
-## ValueSet: JDV_J03_XdsContentTypeCode_CISIS 
+## ValueSet: JDV J03 Xds Content Type Code CISIS 
 
  
 XDS contentTypeCode CI-SIS 
@@ -36,9 +36,9 @@ Requête sur le SMT
   "resourceType" : "ValueSet",
   "id" : "JDV-J03-XdsContentTypeCode-CISIS",
   "meta" : {
-    "versionId" : "18",
-    "lastUpdated" : "2026-09-28T10:32:24.027+02:00",
-    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset|4.0.1"]
+    "versionId" : "19",
+    "lastUpdated" : "2026-12-21T10:17:40.745+01:00",
+    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset"]
   },
   "language" : "fr-FR",
   "extension" : [{
@@ -52,11 +52,12 @@ Requête sur le SMT
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.1.5.464"
   }],
-  "version" : "20260928120000",
+  "version" : "20261221120000",
   "name" : "JDV_J03_XdsContentTypeCode_CISIS",
+  "title" : "JDV J03 Xds Content Type Code CISIS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-28T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "XDS contentTypeCode CI-SIS",
   "jurisdiction" : [{
@@ -457,7 +458,7 @@ Requête sur le SMT
       },
       {
         "code" : "SA67",
-        "display" : "Maisons médicales de garde (MMG)"
+        "display" : "Lieu de soins non programmés"
       },
       {
         "code" : "SA68",

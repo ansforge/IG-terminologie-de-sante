@@ -1,4 +1,4 @@
-# JDV_J228_TypeCaracteristiqueEquipement_ROR - Terminologies de Santé v1.15.0
+# JDV_J228_TypeCaracteristiqueEquipement_ROR - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV_J228_TypeCaracteristiqueEquipement_ROR 
 

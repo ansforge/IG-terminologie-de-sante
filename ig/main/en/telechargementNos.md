@@ -1,4 +1,4 @@
-# téléchargement (NOS) - Terminologies de Santé v1.15.0
+# téléchargement (NOS) - Terminologies de Santé v1.16.0
 
 ## téléchargement (NOS)
 
@@ -7,9 +7,9 @@ There is no translation page available for the current page, so it has been rend
 
 ### Documents à télécharger
 
-* [Schéma XML de l'extension SVS des NOS (ZIP)](attach/xsd-svs-etendu-nos.zip).
+* [Schéma XML de l'extension SVS des NOS (ZIP)](attach/xsd-svs-etendu-nos.zip). <!–
 * [Historique des modifications dans les nomenclatures des objets de santé (NOS) (PDF)](attach/NOS-Historique_modifications.pdf)
-* [Calendrier de génération mensuelle du MOS et des NOS (PDF)](attach/CalendrierGénération%20MOS%26NOS.pdf)
+* [Calendrier de génération mensuelle du MOS et des NOS (PDF)](attach/CalendrierGénération%20MOS%26NOS.pdf) –>
 
 ### ZIP des NOS
 

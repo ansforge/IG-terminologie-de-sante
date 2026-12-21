@@ -1,13 +1,13 @@
-# TRE_R343_FonctionLieu - Terminologies de Santé v1.15.0
+# TRE R343 Fonction Lieu - Terminologies de Santé v1.16.0
 
-## CodeSystem: TRE_R343_FonctionLieu 
+## CodeSystem: TRE R343 Fonction Lieu 
 
  
 Destination d'usage du lieu 
 
 This Code system is referenced in the definition of the following value sets:
 
-* [JDV_J198_FonctionLieu_ROR](ValueSet-JDV-J198-FonctionLieu-ROR.md)
+* [JDV J198 Fonction Lieu ROR](ValueSet-JDV-J198-FonctionLieu-ROR.md)
 
 -------
 
@@ -22,8 +22,8 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "TRE-R343-FonctionLieu",
   "meta" : {
-    "versionId" : "12",
-    "lastUpdated" : "2026-07-06T20:13:44.899+02:00",
+    "versionId" : "13",
+    "lastUpdated" : "2026-12-21T09:58:07.369+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
   "language" : "fr-FR",
@@ -38,11 +38,12 @@ This Code system is referenced in the definition of the following value sets:
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.3.3.227"
   }],
-  "version" : "20260601120000",
+  "version" : "20261221120000",
   "name" : "TRE_R343_FonctionLieu",
+  "title" : "TRE R343 Fonction Lieu",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-06-01T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Destination d'usage du lieu",
   "jurisdiction" : [{
@@ -54,7 +55,7 @@ This Code system is referenced in the definition of the following value sets:
   }],
   "caseSensitive" : false,
   "content" : "complete",
-  "count" : 29,
+  "count" : 34,
   "property" : [{
     "code" : "dateValid",
     "uri" : "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid",
@@ -686,6 +687,110 @@ This Code system is referenced in the definition of the following value sets:
     {
       "code" : "dateMaj",
       "valueDateTime" : "2026-06-01T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "030",
+    "display" : "Hébergement social (S)",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "031",
+    "display" : "Local de cabinet de ville de pédicurie podologie",
+    "designation" : [{
+      "language" : "fr-FR",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
+      "value" : "Local de pédicurie podologie"
+    }],
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "032",
+    "display" : "Local de cabinet de ville d'orthoptie",
+    "designation" : [{
+      "language" : "fr-FR",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
+      "value" : "Local d'orthoptie"
+    }],
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "033",
+    "display" : "Local de cabinet de ville de psychomotricité",
+    "designation" : [{
+      "language" : "fr-FR",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
+      "value" : "Local de psychomotricité"
+    }],
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "034",
+    "display" : "Plateau d'activité",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",

@@ -1,4 +1,4 @@
-# TRE_R52_CapaciteDiplome - Terminologies de Santé v1.15.0
+# TRE_R52_CapaciteDiplome - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TRE_R52_CapaciteDiplome 
 
@@ -7,7 +7,7 @@ Capacité (diplôme)
 
 This Code system is referenced in the definition of the following value sets:
 
-* [JDV_J105_EnsembleDiplome_RASS](ValueSet-JDV-J105-EnsembleDiplome-RASS.md)
+* [JDV J105 Ensemble Diplome RASS](ValueSet-JDV-J105-EnsembleDiplome-RASS.md)
 
 -------
 

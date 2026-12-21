@@ -1,4 +1,4 @@
-# Informations sur la traduction - Terminologies de Santé v1.15.0
+# Informations sur la traduction - Terminologies de Santé v1.16.0
 
 ## Informations sur la traduction
 

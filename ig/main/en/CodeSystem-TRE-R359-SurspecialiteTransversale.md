@@ -1,14 +1,14 @@
-# TRE_R359_SurspecialiteTransversale - Terminologies de Santé v1.15.0
+# TRE R359 Surspecialite Transversale - Terminologies de Santé v1.16.0
 
-## CodeSystem: TRE_R359_SurspecialiteTransversale 
+## CodeSystem: TRE R359 Surspecialite Transversale 
 
  
 Surspécialité (compétence) acquise par l'interne à l'issue d'une Formation Spécialisée Transversale (FST) 
 
 This Code system is referenced in the definition of the following value sets:
 
-* [JDV_J107_EnsembleSavoirFaire_RASS](ValueSet-JDV-J107-EnsembleSavoirFaire-RASS.md)
-* [JDV_J255_SurspecialiteTransversale_RPPS](ValueSet-JDV-J255-SurspecialiteTransversale-RPPS.md)
+* [JDV J107 Ensemble Savoir Faire RASS](ValueSet-JDV-J107-EnsembleSavoirFaire-RASS.md)
+* [JDV J255 Surspécialité Transversale RPPS](ValueSet-JDV-J255-SurspecialiteTransversale-RPPS.md)
 
 -------
 
@@ -23,9 +23,9 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "TRE-R359-SurspecialiteTransversale",
   "meta" : {
-    "versionId" : "9",
-    "lastUpdated" : "2026-07-06T20:13:52.702+02:00",
-    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem|4.0.1"]
+    "versionId" : "10",
+    "lastUpdated" : "2026-12-21T09:58:08.760+01:00",
+    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -38,11 +38,12 @@ This Code system is referenced in the definition of the following value sets:
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.2.76"
   }],
-  "version" : "20251222120000",
+  "version" : "20261221120000",
   "name" : "TRE_R359_SurspecialiteTransversale",
+  "title" : "TRE R359 Surspecialite Transversale",
   "status" : "active",
   "experimental" : false,
-  "date" : "2025-12-22T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Surspécialité (compétence) acquise par l'interne à l'issue d'une Formation Spécialisée Transversale (FST)",
   "jurisdiction" : [{
@@ -54,7 +55,7 @@ This Code system is referenced in the definition of the following value sets:
   }],
   "caseSensitive" : false,
   "content" : "complete",
-  "count" : 27,
+  "count" : 29,
   "property" : [{
     "code" : "dateValid",
     "uri" : "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid",
@@ -645,6 +646,38 @@ This Code system is referenced in the definition of the following value sets:
     {
       "code" : "dateMaj",
       "valueDateTime" : "2025-12-22T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "SST28",
+    "display" : "FST Infectiologie pédiatrique",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "SST29",
+    "display" : "FST Phoniatrie",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",

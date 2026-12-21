@@ -1,13 +1,13 @@
-# TRE_R210_ActeSpecifique - Terminologies de Santé v1.15.0
+# TRE R210 Acte Specifique - Terminologies de Santé v1.16.0
 
-## CodeSystem: TRE_R210_ActeSpecifique 
+## CodeSystem: TRE R210 Acte Specifique 
 
  
 Action menée par un ou plusieurs acteur(s) de santé dans le cadre d'une activité. Cet acte peut correspondre à une technique spécialisée ou traduire une expertise discriminante dans le parcours de santé. 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV_J16_ActeSpecifique_ROR](ValueSet-JDV-J16-ActeSpecifique-ROR.md)
+* [JDV J16 Acte Spécifique ROR](ValueSet-JDV-J16-ActeSpecifique-ROR.md)
 * [JDV J69 ActiviteOperationnelle Santefr](ValueSet-JDV-J69-ActiviteOperationnelle-Santefr.md)
 
 -------
@@ -23,8 +23,8 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   "resourceType" : "CodeSystem",
   "id" : "TRE-R210-ActeSpecifique",
   "meta" : {
-    "versionId" : "37",
-    "lastUpdated" : "2026-11-02T11:28:19.755+01:00",
+    "versionId" : "38",
+    "lastUpdated" : "2026-12-21T09:57:54.085+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
   "url" : "https://mos.esante.gouv.fr/NOS/TRE_R210-ActeSpecifique/FHIR/TRE-R210-ActeSpecifique",
@@ -32,11 +32,12 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.3.3.11"
   }],
-  "version" : "20261102120000",
+  "version" : "20261221120000",
   "name" : "TRE_R210_ActeSpecifique",
+  "title" : "TRE R210 Acte Specifique",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-02T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Action menée par un ou plusieurs acteur(s) de santé dans le cadre d'une activité. Cet acte peut correspondre à une technique spécialisée ou traduire une expertise discriminante dans le parcours de santé.",
   "jurisdiction" : [{
@@ -48,7 +49,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   }],
   "caseSensitive" : false,
   "content" : "complete",
-  "count" : 1728,
+  "count" : 1734,
   "property" : [{
     "code" : "dateValid",
     "uri" : "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid",
@@ -24169,14 +24170,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   },
   {
     "code" : "1276",
-    "display" : "Enregistrement polygraphique dans le cadre d'une forte suspicion de Syndrome d'Apnées/Hypopnées Obstructives du Sommeil (SAHOS)",
+    "display" : "Enregistrement polygraphique ventilatoire dans l'exploration d'un Syndrome d'Apnées/Hypopnées Obstructives du Sommeil (SAHOS)",
     "designation" : [{
       "language" : "fr-FR",
       "use" : {
         "system" : "http://snomed.info/sct",
         "code" : "900000000000013009"
       },
-      "value" : "Enregistrement polygraphique dans le cadre d'une forte suspicion de SAHOS"
+      "value" : "Enregistrement polygraphique ventilatoire dans l'exploration d'un SAHOS"
     }],
     "property" : [{
       "code" : "dateValid",
@@ -24184,7 +24185,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-07-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -31842,13 +31843,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "1689",
     "display" : "Test de Maintien de l'Eveil (TME)",
+    "definition" : "C'est un examen réalisé en laboratoire du sommeil qui mesure la capacité d'une personne à rester éveillée dans des conditions volontairement propices à l'endormissement, lors de plusieurs essais successifs dans la journée. Il peut notamment servir à contrôler l'efficacité d'un traitement éveillant.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-07-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -31858,13 +31860,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "1690",
     "display" : "Test Itératif de Latence d'Endormissement (TILE)",
+    "definition" : "C'est un examen réalisé en laboratoire du sommeil qui mesure objectivement la somnolence diurne : le patient est invité, toutes les deux heures au cours d'une journée, à rester au lit sans lutter contre le sommeil, et l'on mesure son délai d'endormissement ainsi que l'éventuelle apparition de sommeil paradoxal. Il contribue, avec la polysomnographie nocturne, au diagnostic de la narcolepsie et de l'hypersomnie idiopathique.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-07-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -31873,14 +31876,15 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   },
   {
     "code" : "1691",
-    "display" : "Prise en charge de l’insomnie",
+    "display" : "Prise en charge de l'insomnie",
+    "definition" : "C'est la prise en charge médicale des patients se plaignant de difficultés d'endormissement, réveils nocturnes ou réveil trop précoce, avec retentissement dans la journée, qui débute par la recherche des causes et des mesures d'hygiène du sommeil.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-07-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -31890,13 +31894,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "1692",
     "display" : "Prise en charge des troubles moteurs (syndrome des jambes sans repos)",
+    "definition" : "C'est la prise en charge médicale des troubles moteurs de trouble neurologique chronique caractérisé par un besoin irrépressible de bouger les jambes, avec des sensations désagréables, qui survient surtout au repos, le soir et la nuit, et que le mouvement soulage.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-07-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -31906,13 +31911,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "1693",
     "display" : "Prise en charge de parasomnie (somnambulisme)",
+    "definition" : "C'est la prise en charge médicale des comportements anormaux, moteurs, verbaux ou sensoriels, survenant à l'endormissement, pendant le sommeil ou au réveil, dont le somnambulisme, qui survient en sommeil lent profond dans les premières heures de la nuit et dont la personne ne garde pas le souvenir.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-07-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -31922,13 +31928,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "1694",
     "display" : "Prise en charge des hypersomnies",
+    "definition" : "C'est la prise en charge médicale des patients présentant une somnolence diurne excessive chronique, notamment des hypersomnies centrales rares (narcolepsie de type 1 et de type 2, hypersomnie idiopathique, syndrome de Kleine-Levin).",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-07-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -31938,13 +31945,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "1695",
     "display" : "Prise en charge des troubles circadiens",
+    "definition" : "C'est la prise en charge médicale des troubles du rythme circadien veille-sommeil, c'est-à-dire du décalage entre l'horloge biologique de la personne et le cycle jour-nuit, d'origine interne (syndrome de retard ou d'avance de phase) ou externe (travail posté ou de nuit, décalage horaire).",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-07-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -31954,13 +31962,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "1696",
     "display" : "Prise en charge des troubles du sommeil avec trouble neurologique complexe",
+    "definition" : "C'est la prise en charge médicale spécialisée des troubles du sommeil survenant chez un patient atteint d'une maladie neurologique complexe, par exemple une maladie neurodégénérative (maladie de Parkinson, maladie d'Alzheimer) ou une maladie neurogénétique avec trouble du développement (syndrome de Rett, syndrome d'Angelman, sclérose tubéreuse).",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-07-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -31970,13 +31979,14 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "1697",
     "display" : "Prise en charge des troubles du sommeil avec trouble respiratoire complexe",
+    "definition" : "C'est la prise en charge médicale spécialisée des troubles du sommeil liés à un trouble respiratoire complexe, c'est-à-dire qui ne se limite pas à l'apnée obstructive simple : apnées centrales ou mixtes, y compris celles qui apparaissent ou s'aggravent sous pression positive continue, et hypoventilation alvéolaire nocturne compliquant une maladie respiratoire sévère, une obésité ou une maladie neuromusculaire.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-07-30T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-07-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -32090,6 +32100,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "1703",
     "display" : "Groupe (ou stage) psycho-éducatif de responsabilisation pour prévention de la violence et/ou de sa récidive",
+    "definition" : "C'est une action collective de prévention destinée aux auteurs de violences, ou aux personnes susceptibles de le devenir, notamment au sein du couple, qui vise à les responsabiliser en leur rappelant la gravité des violences et en travaillant la compréhension du passage à l'acte, afin de prévenir la violence et sa récidive.",
     "designation" : [{
       "language" : "fr-FR",
       "use" : {
@@ -32104,7 +32115,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-07-30T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -32627,6 +32638,102 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     {
       "code" : "dateMaj",
       "valueDateTime" : "2026-11-02T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "1729",
+    "display" : "Prise en charge psychiatrique des troubles du comportement alimentaire",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "1730",
+    "display" : "Prise en charge psychiatrique des douleurs chroniques",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "1731",
+    "display" : "Prise en charge psychiatrique des troubles du sommeil",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "1732",
+    "display" : "Prise en charge psychiatrique des addictions comportementales et/ou à des substances",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "1733",
+    "display" : "Psycho-pharmacologie médicale / thérapeutique",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "1734",
+    "display" : "Prise en charge psychiatrique des soins palliatifs",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",

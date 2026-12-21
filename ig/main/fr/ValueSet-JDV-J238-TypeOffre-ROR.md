@@ -1,6 +1,6 @@
-# JDV_J238_TypeOffre_ROR - Terminologies de Santé v1.15.0
+# JDV J238 Type Offre ROR - Terminologies de Santé v1.16.0
 
-## ValueSet: JDV_J238_TypeOffre_ROR 
+## ValueSet: JDV J238 Type Offre ROR 
 
  
 Prestations que peut réaliser une structure et qui permettent de répondre au besoin de santé d'une personne 
@@ -36,8 +36,8 @@ Requête sur le SMT
   "resourceType" : "ValueSet",
   "id" : "JDV-J238-TypeOffre-ROR",
   "meta" : {
-    "versionId" : "36",
-    "lastUpdated" : "2026-11-02T10:33:00.940+01:00",
+    "versionId" : "37",
+    "lastUpdated" : "2026-12-21T10:17:50.630+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset"]
   },
   "language" : "fr-FR",
@@ -52,11 +52,12 @@ Requête sur le SMT
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.3.4.65"
   }],
-  "version" : "20261102120000",
+  "version" : "20261221120000",
   "name" : "JDV_J238_TypeOffre_ROR",
+  "title" : "JDV J238 Type Offre ROR",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-02T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Prestations que peut réaliser une structure et qui permettent de répondre au besoin de santé d'une personne",
   "jurisdiction" : [{
@@ -1296,6 +1297,10 @@ Requête sur le SMT
       {
         "code" : "322",
         "display" : "Centre de Santé et de Médiation en Santé Sexuelle (CSMSS)"
+      },
+      {
+        "code" : "323",
+        "display" : "Maison-relais / Pension de famille / Résidence accueil"
       }]
     }]
   }

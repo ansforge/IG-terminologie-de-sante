@@ -1,4 +1,4 @@
-# TRE_R53_DiplomePaysEEE - Terminologies de Santé v1.15.0
+# TRE_R53_DiplomePaysEEE - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TRE_R53_DiplomePaysEEE 
 
@@ -7,7 +7,7 @@ Diplôme d'un pays de l'EEE
 
 This Code system is referenced in the definition of the following value sets:
 
-* [JDV_J105_EnsembleDiplome_RASS](ValueSet-JDV-J105-EnsembleDiplome-RASS.md)
+* [JDV J105 Ensemble Diplome RASS](ValueSet-JDV-J105-EnsembleDiplome-RASS.md)
 
 -------
 

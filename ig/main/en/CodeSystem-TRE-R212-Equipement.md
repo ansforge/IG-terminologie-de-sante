@@ -1,6 +1,6 @@
-# TRE_R212_Equipement - Terminologies de Santé v1.15.0
+# TRE R212 Equipement - Terminologies de Santé v1.16.0
 
-## CodeSystem: TRE_R212_Equipement 
+## CodeSystem: TRE R212 Equipement 
 
  
 Equipement 
@@ -24,8 +24,8 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "TRE-R212-Equipement",
   "meta" : {
-    "versionId" : "27",
-    "lastUpdated" : "2026-07-29T08:03:36.706+02:00",
+    "versionId" : "28",
+    "lastUpdated" : "2026-12-21T09:58:01.889+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
   "language" : "fr-FR",
@@ -40,11 +40,12 @@ This Code system is referenced in the definition of the following value sets:
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.3.3.10"
   }],
-  "version" : "20260730120000",
+  "version" : "20261221120000",
   "name" : "TRE_R212_Equipement",
+  "title" : "TRE R212 Equipement",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-07-30T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Equipement",
   "jurisdiction" : [{
@@ -4811,13 +4812,14 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "247",
     "display" : "Imagerie par Résonance Magnétique (IRM) à champ fermé (ou tunnel)",
+    "definition" : "Examen d'imagerie médicale réalisé à l'aide d'un appareil d'imagerie par résonance magnétique nucléaire à utilisation médicale ( équipement matériel lourd soumis à autorisation ARS ), constitué d'un aimant cylindrique fermé (dit « tunnel ») générant un champ magnétique intense, qui produit des images anatomiques en coupes de haute résolution sans rayonnements ionisants, pour l'exploration diagnostique des organes et tissus mous.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-06-29T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-06-29T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -4827,13 +4829,14 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "248",
     "display" : "Imagerie par Résonance Magnétique (IRM) pédiatrique (compatible anesthésie)",
+    "definition" : "Examen d'imagerie par résonance magnétique pratiqué chez l'enfant dans un environnement technique et organisationnel compatible avec l'administration d'une anesthésie générale ou d'une sédation, permettant d'explorer les organes et tissus sans rayonnements ionisants chez les patients ne pouvant rester immobiles durant l'examen ( nouveau-nés, nourrissons, jeunes enfants ou patients présentant des troubles du comportement). Il est réalisé en présence d'un médecin anesthésiste-réanimateur ou d'un IADE, dans le respect des conditions techniques de l'anesthésie pédiatrique définies par le décret du 5 décembre 1994.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-06-29T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-06-29T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -4843,13 +4846,14 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "249",
     "display" : "Radiologie numérique standard",
+    "definition" : "Acte d'imagerie médicale consistant à acquérir des clichés radiographiques par rayons X en utilisant des capteurs numériques à la place des films argentiques, permettant une acquisition immédiate, un traitement informatique de l'image et un archivage numérique, pour l'exploration diagnostique du squelette, du thorax et des organes accessibles à la radiographie conventionnelle.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-06-29T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-06-29T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -4859,13 +4863,14 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "250",
     "display" : "Scanner base dose (LDCT)",
+    "definition" : "Examen tomodensitométrique (scanner) réalisé avec une dose de rayonnements ionisants significativement réduite par rapport au scanner standard, grâce à une optimisation des paramètres d'acquisition, permettant notamment le dépistage du cancer broncho-pulmonaire chez les personnes à risque élevé.",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2026-06-29T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2026-06-29T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",

@@ -1,14 +1,14 @@
-# TRE_R244_CategorieOrganisation - Terminologies de Santé v1.15.0
+# TRE R244 Categorie Organisation - Terminologies de Santé v1.16.0
 
-## CodeSystem: TRE_R244_CategorieOrganisation 
+## CodeSystem: TRE R244 Categorie Organisation 
 
  
 Catégorie d'organisation 
 
 This Code system is referenced in the definition of the following value sets:
 
-* [JDV_J238_TypeOffre_ROR](ValueSet-JDV-J238-TypeOffre-ROR.md)
-* [JDV_J34_CategorieOrganisation_ROR](ValueSet-JDV-J34-CategorieOrganisation-ROR.md)
+* [JDV J238 Type Offre ROR](ValueSet-JDV-J238-TypeOffre-ROR.md)
+* [JDV J34 Catégorie Organisation ROR](ValueSet-JDV-J34-CategorieOrganisation-ROR.md)
 
 -------
 
@@ -23,8 +23,8 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "TRE-R244-CategorieOrganisation",
   "meta" : {
-    "versionId" : "35",
-    "lastUpdated" : "2026-11-02T10:28:26.244+01:00",
+    "versionId" : "36",
+    "lastUpdated" : "2026-12-21T09:58:05.424+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
   "language" : "fr-FR",
@@ -39,11 +39,12 @@ This Code system is referenced in the definition of the following value sets:
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.3.3.39"
   }],
-  "version" : "20261102120000",
+  "version" : "20261221120000",
   "name" : "TRE_R244_CategorieOrganisation",
+  "title" : "TRE R244 Categorie Organisation",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-02T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Catégorie d'organisation",
   "jurisdiction" : [{
@@ -55,7 +56,7 @@ This Code system is referenced in the definition of the following value sets:
   }],
   "caseSensitive" : false,
   "content" : "complete",
-  "count" : 322,
+  "count" : 323,
   "property" : [{
     "code" : "dateValid",
     "uri" : "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid",
@@ -7681,6 +7682,22 @@ This Code system is referenced in the definition of the following value sets:
     {
       "code" : "dateMaj",
       "valueDateTime" : "2026-11-02T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "323",
+    "display" : "Maison-relais / Pension de famille / Résidence accueil",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",

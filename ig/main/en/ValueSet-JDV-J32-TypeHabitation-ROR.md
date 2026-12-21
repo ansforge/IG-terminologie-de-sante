@@ -1,6 +1,6 @@
-# JDV_J32_TypeHabitation_ROR - Terminologies de Santé v1.15.0
+# JDV J32 Type Habitation ROR - Terminologies de Santé v1.16.0
 
-## ValueSet: JDV_J32_TypeHabitation_ROR 
+## ValueSet: JDV J32 Type Habitation ROR 
 
  
 Type habitation - ROR 
@@ -36,8 +36,8 @@ Requête sur le SMT
   "resourceType" : "ValueSet",
   "id" : "JDV-J32-TypeHabitation-ROR",
   "meta" : {
-    "versionId" : "5",
-    "lastUpdated" : "2026-07-06T19:06:30.417+02:00",
+    "versionId" : "6",
+    "lastUpdated" : "2026-12-21T10:17:51.227+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset"]
   },
   "language" : "fr-FR",
@@ -52,11 +52,12 @@ Requête sur le SMT
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.3.3.36"
   }],
-  "version" : "20200424120000",
+  "version" : "20261221120000",
   "name" : "JDV_J32_TypeHabitation_ROR",
+  "title" : "JDV J32 Type Habitation ROR",
   "status" : "active",
   "experimental" : false,
-  "date" : "2020-04-24T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Type habitation - ROR",
   "jurisdiction" : [{
@@ -96,6 +97,10 @@ Requête sur le SMT
       {
         "code" : "07",
         "display" : "F4"
+      },
+      {
+        "code" : "08",
+        "display" : "Studio"
       }]
     }]
   }

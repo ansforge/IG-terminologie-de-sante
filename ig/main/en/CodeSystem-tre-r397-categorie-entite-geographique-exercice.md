@@ -1,4 +1,4 @@
-# Tre R397 Categorie Entite Geographique Exercice - Terminologies de Santé v1.15.0
+# Tre R397 Categorie Entite Geographique Exercice - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Tre R397 Categorie Entite Geographique Exercice 
 
@@ -36,8 +36,8 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "tre-r397-categorie-entite-geographique-exercice",
   "meta" : {
-    "versionId" : "11",
-    "lastUpdated" : "2026-11-02T10:29:30.843+01:00",
+    "versionId" : "12",
+    "lastUpdated" : "2026-12-21T09:58:57.343+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
   "language" : "fr-FR",
@@ -52,12 +52,12 @@ This Code system is referenced in the definition of the following value sets:
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.6.1.378"
   }],
-  "version" : "20261102120000",
+  "version" : "20261221120000",
   "name" : "TreR397CategorieEntiteGeographiqueExercice",
   "title" : "Tre R397 Categorie Entite Geographique Exercice",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-02T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Cette TRE hierarchique remplace les TRE actuelles TRE_R66_CategorieEtablissement, TRE-R63-AgregatCategorieEtablissementNiv1, TRE-R64-AgregatCategorieEtablissementNiv2, TRE-R65-AgregatCategorieEtablissement et ASS-X10-AgregatCategorieEtablissement. Cette TRE possède des propriétésspécifiques : le niveau d'agrégat des EGE de 1 à 4 (du plus large au plus fin), le parent d'un agrégat d'EGE ou d'un EGE, la relation entre un code et le domaine ( TRE R62), un indicateur pour les EGE spécifiques au ROR ( non finess) et les relations nécessaires à la construction des JDV dynamiques associés",
   "jurisdiction" : [{
@@ -21385,10 +21385,28 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "700",
     "display" : "Maison sport-santé",
-    "definition" : "Catégorie créée à la demande du ROR. A date aucun enregistrement n'est prévu dans FINESS pour cette catégorie",
+    "designation" : [{
+      "language" : "fr-FR",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
+      "value" : "M.S.S."
+    }],
     "property" : [{
       "code" : "niveau",
       "valueInteger" : 4
+    },
+    {
+      "code" : "domaine",
+      "valueCoding" : {
+        "system" : "https://mos.esante.gouv.fr/NOS/TRE_R62-Domaine/FHIR/TRE-R62-Domaine",
+        "code" : "SAN"
+      }
+    },
+    {
+      "code" : "parent",
+      "valueCode" : "2201"
     },
     {
       "code" : "dateValid",
@@ -21396,15 +21414,11 @@ This Code system is referenced in the definition of the following value sets:
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2024-10-25T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
       "valueCode" : "active"
-    },
-    {
-      "code" : "specialisationRor",
-      "valueBoolean" : true
     },
     {
       "code" : "ror",

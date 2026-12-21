@@ -1,4 +1,4 @@
-# TRE_G05_SousSectionTableauCNOP - Terminologies de Santé v1.15.0
+# TRE_G05_SousSectionTableauCNOP - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TRE_G05_SousSectionTableauCNOP 
 
@@ -7,7 +7,7 @@ Sous-Section du tableau de l'Ordre des Pharmaciens
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV_J05_SubjectRole_CISIS](ValueSet-JDV-J05-SubjectRole-CISIS.md)
+* [JDV J05 Subject Role CISIS](ValueSet-JDV-J05-SubjectRole-CISIS.md)
 * [JDV_J65_SubjectRole_DMP](ValueSet-JDV-J65-SubjectRole-DMP.md)
 * [JDV_J73_MetierPharmacien_RASS](ValueSet-JDV-J73-MetierPharmacien-RASS.md)
 

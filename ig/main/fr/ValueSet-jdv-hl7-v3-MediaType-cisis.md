@@ -1,4 +1,4 @@
-# MediaType - Terminologies de Santé v1.15.0
+# MediaType - Terminologies de Santé v1.16.0
 
 ## ValueSet: MediaType 
 

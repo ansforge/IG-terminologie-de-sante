@@ -1,6 +1,6 @@
-# JDV_J121_RolePriseCharge_ENREG - Terminologies de Santé v1.15.0
+# JDV J121 Role Prise Charge ENREG - Terminologies de Santé v1.16.0
 
-## ValueSet: JDV_J121_RolePriseCharge_ENREG 
+## ValueSet: JDV J121 Role Prise Charge ENREG 
 
  
 Code des rôles et fonctions pour l'application ENREG 
@@ -36,8 +36,8 @@ Requête sur le SMT
   "resourceType" : "ValueSet",
   "id" : "JDV-J121-RolePriseCharge-ENREG",
   "meta" : {
-    "versionId" : "19",
-    "lastUpdated" : "2026-11-02T10:32:53.730+01:00",
+    "versionId" : "20",
+    "lastUpdated" : "2026-12-21T10:17:45.592+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset"]
   },
   "language" : "fr-FR",
@@ -52,11 +52,12 @@ Requête sur le SMT
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.6.1.200"
   }],
-  "version" : "20261102120000",
+  "version" : "20261221120000",
   "name" : "JDV_J121_RolePriseCharge_ENREG",
+  "title" : "JDV J121 Role Prise Charge ENREG",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-02T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Code des rôles et fonctions pour l'application ENREG",
   "jurisdiction" : [{
@@ -72,10 +73,6 @@ Requête sur le SMT
       "concept" : [{
         "code" : "307",
         "display" : "Mandataire judiciaire à la protection des majeurs (MJPM)"
-      },
-      {
-        "code" : "312",
-        "display" : "Autre professionnel"
       },
       {
         "code" : "313",
@@ -304,6 +301,34 @@ Requête sur le SMT
       {
         "code" : "379",
         "display" : "PADHUE - Chirurgien Dentiste"
+      },
+      {
+        "code" : "380",
+        "display" : "Autre professionnel intervenant dans les soins"
+      },
+      {
+        "code" : "381",
+        "display" : "Agent de service hospitalier"
+      },
+      {
+        "code" : "382",
+        "display" : "Technicien biomédical"
+      },
+      {
+        "code" : "383",
+        "display" : "Ingénieur biomédical"
+      },
+      {
+        "code" : "384",
+        "display" : "Autre professionnel intervenant dans la qualité et l'hygiène"
+      },
+      {
+        "code" : "385",
+        "display" : "Agent d'accueil"
+      },
+      {
+        "code" : "386",
+        "display" : "Directeur des soins"
       }]
     }]
   }

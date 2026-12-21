@@ -1,4 +1,4 @@
-# specimenCollectionMethod - Terminologies de Santé v1.15.0
+# specimenCollectionMethod - Terminologies de Santé v1.16.0
 
 ## CodeSystem: specimenCollectionMethod 
 

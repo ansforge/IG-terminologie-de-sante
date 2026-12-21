@@ -1,4 +1,4 @@
-# Tre R378 Motif Arrete - Terminologies de Santé v1.15.0
+# Tre R378 Motif Arrete - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Tre R378 Motif Arrete 
 
@@ -22,8 +22,8 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   "resourceType" : "CodeSystem",
   "id" : "tre-r378-motif-arrete",
   "meta" : {
-    "versionId" : "3",
-    "lastUpdated" : "2026-07-06T20:14:00+02:00",
+    "versionId" : "4",
+    "lastUpdated" : "2026-12-21T09:58:10+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
   "language" : "fr-FR",
@@ -38,12 +38,12 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.6.1.293"
   }],
-  "version" : "20260629120000",
+  "version" : "20261221120000",
   "name" : "TreR378MotifArrete",
   "title" : "Tre R378 Motif Arrete",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-06-29T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Nomenclature des motifs des arrêtés\nRemarque : Cette TRE est juste initialisée avec les codes FINESS+",
   "jurisdiction" : [{
@@ -56,7 +56,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   "caseSensitive" : false,
   "valueSet" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r378-motif-arrete?vs",
   "content" : "complete",
-  "count" : 7,
+  "count" : 12,
   "property" : [{
     "code" : "dateValid",
     "uri" : "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid",
@@ -97,92 +97,125 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "code" : "C",
     "display" : "Création",
     "property" : [{
-      "code" : "dateValid",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "code" : "deprecationDate",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
-      "valueCode" : "active"
+      "valueCode" : "deprecated"
     }]
   },
   {
     "code" : "F",
     "display" : "Fermeture",
     "property" : [{
-      "code" : "dateValid",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "code" : "deprecationDate",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
-      "valueCode" : "active"
+      "valueCode" : "deprecated"
     }]
   },
   {
     "code" : "P",
     "display" : "Petite extension",
     "property" : [{
-      "code" : "dateValid",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "code" : "deprecationDate",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
-      "valueCode" : "active"
+      "valueCode" : "deprecated"
     }]
   },
   {
     "code" : "R",
     "display" : "Réduction",
     "property" : [{
-      "code" : "dateValid",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "code" : "deprecationDate",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
-      "valueCode" : "active"
+      "valueCode" : "deprecated"
     }]
   },
   {
     "code" : "T",
     "display" : "Transfert",
     "property" : [{
-      "code" : "dateValid",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "code" : "deprecationDate",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
-      "valueCode" : "active"
+      "valueCode" : "deprecated"
     }]
   },
   {
     "code" : "V",
     "display" : "Conversion",
     "property" : [{
-      "code" : "dateValid",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "code" : "deprecationDate",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "deprecated"
+    }]
+  },
+  {
+    "code" : "X",
+    "display" : "Extension",
+    "property" : [{
+      "code" : "deprecationDate",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "deprecated"
+    }]
+  },
+  {
+    "code" : "MAC",
+    "display" : "Modification des activités",
+    "definition" : "Petite extension, conversion, extension, régularisation (capacité, recomposition de l'offre, redistribution de l'offre, conversion de places), réduction, modification de ZI, médicalisation de place, transformation (des mesures qui deviennent des places d'hebergement)",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -190,15 +223,65 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     }]
   },
   {
-    "code" : "X",
-    "display" : "Extension",
+    "code" : "MAD",
+    "display" : "Modifications administratives",
+    "definition" : "Changement d'adresse, changement administratif d'adresse, changement de dénomination, modification d'autorisation, prorogation de caducité",
     "property" : [{
       "code" : "dateValid",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "IDE",
+    "display" : "Intégration au droit commun d'un dispositif expérimental",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "REN",
+    "display" : "Renouvellement",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "ANN",
+    "display" : "Annexe",
+    "definition" : "Reconnaissance d'une activité annexe",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",

@@ -1,6 +1,6 @@
-# JDV_J107_EnsembleSavoirFaire_RASS - Terminologies de Santé v1.15.0
+# JDV J107 Ensemble Savoir Faire RASS - Terminologies de Santé v1.16.0
 
-## ValueSet: JDV_J107_EnsembleSavoirFaire_RASS 
+## ValueSet: JDV J107 Ensemble Savoir Faire RASS 
 
  
 Ensemble des savoir-faire et compétences du RASS 
@@ -36,8 +36,8 @@ Requête sur le SMT
   "resourceType" : "ValueSet",
   "id" : "JDV-J107-EnsembleSavoirFaire-RASS",
   "meta" : {
-    "versionId" : "15",
-    "lastUpdated" : "2026-11-02T10:32:53.076+01:00",
+    "versionId" : "16",
+    "lastUpdated" : "2026-12-21T10:17:44.714+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset"]
   },
   "language" : "fr-FR",
@@ -52,11 +52,12 @@ Requête sur le SMT
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.6.1.175"
   }],
-  "version" : "20261102120000",
+  "version" : "20261221120000",
   "name" : "JDV_J107_EnsembleSavoirFaire_RASS",
+  "title" : "JDV J107 Ensemble Savoir Faire RASS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-02T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Ensemble des savoir-faire et compétences du RASS",
   "jurisdiction" : [{
@@ -1171,6 +1172,14 @@ Requête sur le SMT
       {
         "code" : "SST27",
         "display" : "Innovation et recherche en sciences biologiques et pharmaceutiques"
+      },
+      {
+        "code" : "SST28",
+        "display" : "FST Infectiologie pédiatrique"
+      },
+      {
+        "code" : "SST29",
+        "display" : "FST Phoniatrie"
       }]
     },
     {

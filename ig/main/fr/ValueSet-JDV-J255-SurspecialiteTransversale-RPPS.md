@@ -1,6 +1,6 @@
-# JDV_J255_SurspecialiteTransversale_RPPS - Terminologies de Santé v1.15.0
+# JDV J255 Surspécialité Transversale RPPS - Terminologies de Santé v1.16.0
 
-## ValueSet: JDV_J255_SurspecialiteTransversale_RPPS 
+## ValueSet: JDV J255 Surspécialité Transversale RPPS 
 
  
 Surspécialité (compétence) acquise par l'interne à l'issue d'une Formation Spécialisée Transversale (FST) 
@@ -36,8 +36,8 @@ Requête sur le SMT
   "resourceType" : "ValueSet",
   "id" : "JDV-J255-SurspecialiteTransversale-RPPS",
   "meta" : {
-    "versionId" : "5",
-    "lastUpdated" : "2026-07-06T19:06:20.313+02:00",
+    "versionId" : "6",
+    "lastUpdated" : "2026-12-21T10:17:50.983+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset"]
   },
   "language" : "fr-FR",
@@ -52,11 +52,12 @@ Requête sur le SMT
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.6.1.282"
   }],
-  "version" : "20251222120000",
+  "version" : "20261221120000",
   "name" : "JDV_J255_SurspecialiteTransversale_RPPS",
+  "title" : "JDV J255 Surspécialité Transversale RPPS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2025-12-22T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Surspécialité (compétence) acquise par l'interne à l'issue d'une Formation Spécialisée Transversale (FST)",
   "jurisdiction" : [{
@@ -176,6 +177,14 @@ Requête sur le SMT
       {
         "code" : "SST27",
         "display" : "Innovation et recherche en sciences biologiques et pharmaceutiques"
+      },
+      {
+        "code" : "SST28",
+        "display" : "FST Infectiologie pédiatrique"
+      },
+      {
+        "code" : "SST29",
+        "display" : "FST Phoniatrie"
       }]
     }]
   }

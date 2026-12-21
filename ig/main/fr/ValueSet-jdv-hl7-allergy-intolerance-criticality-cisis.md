@@ -1,4 +1,4 @@
-# Allergy Intolerance Criticality - Terminologies de Santé v1.15.0
+# Allergy Intolerance Criticality - Terminologies de Santé v1.16.0
 
 ## ValueSet: Allergy Intolerance Criticality 
 

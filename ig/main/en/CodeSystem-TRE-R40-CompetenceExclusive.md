@@ -1,4 +1,4 @@
-# TRE_R40_CompetenceExclusive - Terminologies de Santé v1.15.0
+# TRE_R40_CompetenceExclusive - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TRE_R40_CompetenceExclusive 
 
@@ -7,7 +7,7 @@ Compétence exclusive
 
 This Code system is referenced in the definition of the following value sets:
 
-* [JDV_J107_EnsembleSavoirFaire_RASS](ValueSet-JDV-J107-EnsembleSavoirFaire-RASS.md)
+* [JDV J107 Ensemble Savoir Faire RASS](ValueSet-JDV-J107-EnsembleSavoirFaire-RASS.md)
 * [JDV_J211_CompetenceExclusive_ROR](ValueSet-JDV-J211-CompetenceExclusive-ROR.md)
 
 -------

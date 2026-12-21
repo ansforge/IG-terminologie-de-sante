@@ -1,4 +1,4 @@
-# AllergyIntolerance Clinical Status Codes - Terminologies de Santé v1.15.0
+# AllergyIntolerance Clinical Status Codes - Terminologies de Santé v1.16.0
 
 ## ValueSet: AllergyIntolerance Clinical Status Codes 
 

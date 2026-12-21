@@ -1,0 +1,473 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="LOINC-2.82"/>
+  <meta>
+    <versionId value="1"/>
+    <lastUpdated value="2026-12-21T11:03:33.766+01:00"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: CodeSystem LOINC-2.82</b></p><a name="en-LOINC-2.82"> </a><a name="en-hcLOINC-2.82"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">version: 1; Last updated: 2026-12-21 11:03:33+0100</p></div><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>Type</b></td></tr><tr><td>SYSTEM</td><td>SYSTEM</td><td>code</td></tr><tr><td>CLASSTYPE</td><td>CLASSTYPE</td><td>string</td></tr><tr><td>parent</td><td>parent</td><td>code</td></tr><tr><td>concept</td><td>concept</td><td>code</td></tr><tr><td>CLASS</td><td>CLASS</td><td>string</td></tr><tr><td>SUPER SYSTEM</td><td>SUPER SYSTEM</td><td>code</td></tr><tr><td>STATUS</td><td>STATUS</td><td>code</td></tr><tr><td>answers-for</td><td>answers-for</td><td>code</td></tr><tr><td>ORDER_OBS</td><td>ORDER_OBS</td><td>string</td></tr><tr><td>CONSUMER_NAME</td><td>CONSUMER_NAME</td><td>string</td></tr><tr><td>TIME_ASPCT</td><td>TIME_ASPCT</td><td>code</td></tr><tr><td>PROPERTY</td><td>PROPERTY</td><td>code</td></tr><tr><td>display</td><td>display</td><td>string</td></tr><tr><td>answer-list</td><td>answer-list</td><td>code</td></tr><tr><td>METHOD_TYP</td><td>METHOD_TYP</td><td>code</td></tr><tr><td>document-role</td><td>document-role</td><td>code</td></tr><tr><td>SCALE_TYP</td><td>SCALE_TYP</td><td>code</td></tr><tr><td>ADJUSTMENT</td><td>ADJUSTMENT</td><td>code</td></tr><tr><td>CHALLENGE</td><td>CHALLENGE</td><td>code</td></tr><tr><td>document-subject-matter-domain</td><td>document-subject-matter-domain</td><td>code</td></tr><tr><td>TIME MODIFIER</td><td>TIME MODIFIER</td><td>code</td></tr><tr><td>DIVISORS</td><td>DIVISORS</td><td>code</td></tr><tr><td>document-setting</td><td>document-setting</td><td>code</td></tr><tr><td>COMPONENT</td><td>COMPONENT</td><td>code</td></tr><tr><td>COUNT</td><td>COUNT</td><td>code</td></tr><tr><td>EXAMPLE_UCUM_UNITS</td><td>EXAMPLE_UCUM_UNITS</td><td>code</td></tr><tr><td>document-kind</td><td>document-kind</td><td>code</td></tr><tr><td>document-type-of-service</td><td>document-type-of-service</td><td>code</td></tr><tr><td>child</td><td>child</td><td>code</td></tr></table><p><b>Filters</b></p><table class="grid"><tr><td><b>Code</b></td><td><b>Description</b></td><td><b>Op</b></td><td><b>Value</b></td></tr><tr><td>SYSTEM</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>is-a exists = </td><td>The value of the property.</td></tr><tr><td>CLASSTYPE</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>exists = regex </td><td>The value of the property.</td></tr><tr><td>parent</td><td>Allows for the selection of a set of codes base on their appearance in the LOINC multi-axial hierarchy</td><td>exists in = </td><td>Part Code (or, for &quot;in&quot;, multiple part codes separated by commas)</td></tr><tr><td>copyright</td><td>Allows for the inclusion or exclusion of LOINC codes that include 3rd party copyright notices</td><td>= </td><td>LOINC | 3rdParty</td></tr><tr><td>concept</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>is-a in is-not-a = not-in descendent-of generalizes </td><td>The value of the property.</td></tr><tr><td>CLASS</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>exists = regex </td><td>The value of the property.</td></tr><tr><td>SUPER SYSTEM</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>is-a exists = </td><td>The value of the property.</td></tr><tr><td>STATUS</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>= </td><td>The value of the property.</td></tr><tr><td>answers-for</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>exists = regex </td><td>The value of the property.</td></tr><tr><td>ORDER_OBS</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>exists = regex </td><td>The value of the property.</td></tr><tr><td>CONSUMER_NAME</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>exists = regex </td><td>The value of the property.</td></tr><tr><td>TIME_ASPCT</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>is-a exists = </td><td>The value of the property.</td></tr><tr><td>PROPERTY</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>is-a exists = </td><td>The value of the property.</td></tr><tr><td>ancestor</td><td>Allows for the selection of a set of codes base on their appearance in the LOINC multi-axial hierarchy</td><td>in = </td><td>Part Code (or, for &quot;in&quot;, multiple part codes separated by commas)</td></tr><tr><td>display</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>in = not-in regex </td><td>The value of the property.</td></tr><tr><td>answer-list</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>exists = regex </td><td>The value of the property.</td></tr><tr><td>METHOD_TYP</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>is-a exists = </td><td>The value of the property.</td></tr><tr><td>document-role</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>exists = </td><td>The value of the property.</td></tr><tr><td>SCALE_TYP</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>is-a exists = </td><td>The value of the property.</td></tr><tr><td>ADJUSTMENT</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>is-a exists = </td><td>The value of the property.</td></tr><tr><td>CHALLENGE</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>is-a exists = </td><td>The value of the property.</td></tr><tr><td>document-subject-matter-domain</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>exists = </td><td>The value of the property.</td></tr><tr><td>TIME MODIFIER</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>is-a exists = </td><td>The value of the property.</td></tr><tr><td>DIVISORS</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>is-a exists = </td><td>The value of the property.</td></tr><tr><td>document-setting</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>exists = </td><td>The value of the property.</td></tr><tr><td>COMPONENT</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>is-a exists = </td><td>The value of the property.</td></tr><tr><td>COUNT</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>is-a exists = </td><td>The value of the property.</td></tr><tr><td>EXAMPLE_UCUM_UNITS</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>exists = regex </td><td>The value of the property.</td></tr><tr><td>document-kind</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>exists = </td><td>The value of the property.</td></tr><tr><td>document-type-of-service</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>exists = </td><td>The value of the property.</td></tr><tr><td>child</td><td>Allows the selection of a set of LOINC codes with a common property value.</td><td>exists in = </td><td>The value of the property.</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>http://loinc.org</code> defines codes in a Is-A hierarchy, but no codes are represented here</p></div>
+  </text>
+  <contained>
+    <Provenance>
+      <id value="708acfc5-ec68-4b21-92aa-05ce94d3bca7"/>
+      <target>
+        <reference value="LOINC-2.82"/>
+      </target>
+      <recorded value="2026-12-21T11:03:33.766+01:00"/>
+      <activity>
+        <coding>
+          <system value="http://hl7.org/fhir/w3c-provenance-activity-type"/>
+          <code value="Derivation"/>
+          <display value="wasDerivedFrom"/>
+        </coding>
+      </activity>
+      <agent>
+        <role>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/extra-security-role-type"/>
+            <code value="dataprocessor"/>
+          </coding>
+        </role>
+        <who>
+          <reference value="#6b71b8c2-7d6d-44a9-ae77-a6b065be9ff6"/>
+        </who>
+      </agent>
+      <entity>
+        <role value="source"/>
+        <what>
+          <reference value="#7e643b8c-0114-4001-a118-38c27d6ec4ce"/>
+        </what>
+      </entity>
+    </Provenance>
+  </contained>
+  <contained>
+    <Device>
+      <id value="6b71b8c2-7d6d-44a9-ae77-a6b065be9ff6"/>
+      <identifier>
+        <system value="urn:ietf:rfc:3986"/>
+        <value value="http://ontoserver.csiro.au"/>
+      </identifier>
+      <version>
+        <value value="6.28.0"/>
+      </version>
+    </Device>
+  </contained>
+  <contained>
+    <DocumentReference>
+      <id value="7e643b8c-0114-4001-a118-38c27d6ec4ce"/>
+      <status value="current"/>
+      <content>
+        <attachment>
+          <url value="file:/tmp/rawdata-8128709161385284718.zip"/>
+          <title value="LOINC"/>
+        </attachment>
+      </content>
+    </DocumentReference>
+  </contained>
+  <extension url="http://ontoserver.csiro.au/profiles/cs-provenance">
+    <extension url="provenance">
+      <valueReference>
+        <reference value="#708acfc5-ec68-4b21-92aa-05ce94d3bca7"/>
+      </valueReference>
+    </extension>
+    <extension url="source">
+      <valueAttachment>
+        <url value="file:/tmp/rawdata-8128709161385284718.zip"/>
+        <title value="LOINC"/>
+      </valueAttachment>
+    </extension>
+  </extension>
+  <url value="http://loinc.org"/>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.16.840.1.113883.6.1"/>
+  </identifier>
+  <version value="2.82"/>
+  <name value="LOINC"/>
+  <status value="active"/>
+  <experimental value="false"/>
+  <date value="2026-12-21T11:03:33+01:00"/>
+  <publisher value="Regenstrief Institute, Inc."/>
+  <contact>
+    <telecom>
+      <value value="http://loinc.org"/>
+    </telecom>
+  </contact>
+  <description value="LOINC is a common language (set of identifiers, names, and codes) for clinical and laboratory observations."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="FR"/>
+      <display value="France (la)"/>
+    </coding>
+  </jurisdiction>
+  <copyright value="This content from LOINC® is copyright © 1995 Regenstrief Institute, Inc. and the LOINC Committee, and available at no cost under the license at http://loinc.org/terms-of-use"/>
+  <caseSensitive value="true"/>
+  <valueSet value="http://loinc.org/vs"/>
+  <hierarchyMeaning value="is-a"/>
+  <compositional value="false"/>
+  <versionNeeded value="false"/>
+  <content value="not-present"/>
+  <filter>
+    <code value="SYSTEM"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="is-a"/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="CLASSTYPE"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <operator value="regex"/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="parent"/>
+    <description value="Allows for the selection of a set of codes base on their appearance in the LOINC multi-axial hierarchy"/>
+    <operator value="exists"/>
+    <operator value="in"/>
+    <operator value="="/>
+    <value value="Part Code (or, for &quot;in&quot;, multiple part codes separated by commas)"/>
+  </filter>
+  <filter>
+    <code value="copyright"/>
+    <description value="Allows for the inclusion or exclusion of LOINC codes that include 3rd party copyright notices"/>
+    <operator value="="/>
+    <value value="LOINC | 3rdParty"/>
+  </filter>
+  <filter>
+    <code value="concept"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="is-a"/>
+    <operator value="in"/>
+    <operator value="is-not-a"/>
+    <operator value="="/>
+    <operator value="not-in"/>
+    <operator value="descendent-of"/>
+    <operator value="generalizes"/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="CLASS"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <operator value="regex"/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="SUPER SYSTEM"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="is-a"/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="STATUS"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="="/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="answers-for"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <operator value="regex"/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="ORDER_OBS"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <operator value="regex"/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="CONSUMER_NAME"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <operator value="regex"/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="TIME_ASPCT"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="is-a"/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="PROPERTY"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="is-a"/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="ancestor"/>
+    <description value="Allows for the selection of a set of codes base on their appearance in the LOINC multi-axial hierarchy"/>
+    <operator value="in"/>
+    <operator value="="/>
+    <value value="Part Code (or, for &quot;in&quot;, multiple part codes separated by commas)"/>
+  </filter>
+  <filter>
+    <code value="display"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="in"/>
+    <operator value="="/>
+    <operator value="not-in"/>
+    <operator value="regex"/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="answer-list"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <operator value="regex"/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="METHOD_TYP"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="is-a"/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="document-role"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="SCALE_TYP"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="is-a"/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="ADJUSTMENT"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="is-a"/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="CHALLENGE"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="is-a"/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="document-subject-matter-domain"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="TIME MODIFIER"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="is-a"/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="DIVISORS"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="is-a"/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="document-setting"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="COMPONENT"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="is-a"/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="COUNT"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="is-a"/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="EXAMPLE_UCUM_UNITS"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <operator value="regex"/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="document-kind"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="document-type-of-service"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="exists"/>
+    <operator value="="/>
+    <value value="The value of the property."/>
+  </filter>
+  <filter>
+    <code value="child"/>
+    <description value="Allows the selection of a set of LOINC codes with a common property value."/>
+    <operator value="exists"/>
+    <operator value="in"/>
+    <operator value="="/>
+    <value value="The value of the property."/>
+  </filter>
+  <property>
+    <code value="SYSTEM"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="CLASSTYPE"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="parent"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="concept"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="CLASS"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="SUPER SYSTEM"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="STATUS"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="answers-for"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="ORDER_OBS"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="CONSUMER_NAME"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="TIME_ASPCT"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="PROPERTY"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="display"/>
+    <type value="string"/>
+  </property>
+  <property>
+    <code value="answer-list"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="METHOD_TYP"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="document-role"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="SCALE_TYP"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="ADJUSTMENT"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="CHALLENGE"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="document-subject-matter-domain"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="TIME MODIFIER"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="DIVISORS"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="document-setting"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="COMPONENT"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="COUNT"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="EXAMPLE_UCUM_UNITS"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="document-kind"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="document-type-of-service"/>
+    <type value="code"/>
+  </property>
+  <property>
+    <code value="child"/>
+    <type value="code"/>
+  </property>
+</CodeSystem>

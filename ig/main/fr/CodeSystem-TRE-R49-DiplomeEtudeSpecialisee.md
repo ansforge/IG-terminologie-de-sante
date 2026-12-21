@@ -1,4 +1,4 @@
-# TRE_R49_DiplomeEtudeSpecialisee - Terminologies de Santé v1.15.0
+# TRE_R49_DiplomeEtudeSpecialisee - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TRE_R49_DiplomeEtudeSpecialisee 
 
@@ -7,7 +7,7 @@ Diplôme d'Etudes Spécialisées
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV_J105_EnsembleDiplome_RASS](ValueSet-JDV-J105-EnsembleDiplome-RASS.md)
+* [JDV J105 Ensemble Diplome RASS](ValueSet-JDV-J105-EnsembleDiplome-RASS.md)
 
 -------
 

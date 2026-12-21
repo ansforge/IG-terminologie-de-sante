@@ -1,6 +1,6 @@
-# JDV_J35_SpecialisationDePriseEnCharge_ROR - Terminologies de Santé v1.15.0
+# JDV J35 Spécialisation De Prise En Charge ROR - Terminologies de Santé v1.16.0
 
-## ValueSet: JDV_J35_SpecialisationDePriseEnCharge_ROR 
+## ValueSet: JDV J35 Spécialisation De Prise En Charge ROR 
 
  
 Spécialisation de prise en charge - ROR 
@@ -36,8 +36,8 @@ Requête sur le SMT
   "resourceType" : "ValueSet",
   "id" : "JDV-J35-SpecialisationDePriseEnCharge-ROR",
   "meta" : {
-    "versionId" : "13",
-    "lastUpdated" : "2026-07-06T19:06:33.852+02:00",
+    "versionId" : "14",
+    "lastUpdated" : "2026-12-21T10:17:52.924+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset"]
   },
   "language" : "fr-FR",
@@ -52,11 +52,12 @@ Requête sur le SMT
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.3.3.42"
   }],
-  "version" : "20260330120000",
+  "version" : "20261221120000",
   "name" : "JDV_J35_SpecialisationDePriseEnCharge_ROR",
+  "title" : "JDV J35 Spécialisation De Prise En Charge ROR",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-03-30T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Spécialisation de prise en charge - ROR",
   "jurisdiction" : [{
@@ -332,6 +333,10 @@ Requête sur le SMT
       {
         "code" : "68",
         "display" : "Troubles cognitifs ou du comportement et de la relation affective dus à une lésion cérébrale acquise"
+      },
+      {
+        "code" : "69",
+        "display" : "Maladies rares narcolepsies et hypersomnies filière santé Brain Team"
       }]
     }]
   }

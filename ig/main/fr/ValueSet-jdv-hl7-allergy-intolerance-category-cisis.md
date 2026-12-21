@@ -1,4 +1,4 @@
-# AllergyIntoleranceCategory - Terminologies de Santé v1.15.0
+# AllergyIntoleranceCategory - Terminologies de Santé v1.16.0
 
 ## ValueSet: AllergyIntoleranceCategory 
 

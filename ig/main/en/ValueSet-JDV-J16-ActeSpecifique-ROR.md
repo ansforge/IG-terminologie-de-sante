@@ -1,6 +1,6 @@
-# JDV_J16_ActeSpecifique_ROR - Terminologies de Santé v1.15.0
+# JDV J16 Acte Spécifique ROR - Terminologies de Santé v1.16.0
 
-## ValueSet: JDV_J16_ActeSpecifique_ROR 
+## ValueSet: JDV J16 Acte Spécifique ROR 
 
  
 Acte spécifique - ROR 
@@ -36,8 +36,8 @@ Requête sur le SMT
   "resourceType" : "ValueSet",
   "id" : "JDV-J16-ActeSpecifique-ROR",
   "meta" : {
-    "versionId" : "36",
-    "lastUpdated" : "2026-11-02T11:32:54.096+01:00",
+    "versionId" : "37",
+    "lastUpdated" : "2026-12-21T10:17:48.255+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset"]
   },
   "language" : "fr-FR",
@@ -52,11 +52,12 @@ Requête sur le SMT
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.3.4.4"
   }],
-  "version" : "20261102120000",
+  "version" : "20261221120000",
   "name" : "JDV_J16_ActeSpecifique_ROR",
+  "title" : "JDV J16 Acte Spécifique ROR",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-02T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Acte spécifique - ROR",
   "jurisdiction" : [{
@@ -3771,7 +3772,7 @@ Requête sur le SMT
       },
       {
         "code" : "1276",
-        "display" : "Enregistrement polygraphique dans le cadre d'une forte suspicion de Syndrome d'Apnées/Hypopnées Obstructives du Sommeil (SAHOS)"
+        "display" : "Enregistrement polygraphique ventilatoire dans l'exploration d'un Syndrome d'Apnées/Hypopnées Obstructives du Sommeil (SAHOS)"
       },
       {
         "code" : "1277",
@@ -5504,6 +5505,30 @@ Requête sur le SMT
       {
         "code" : "1728",
         "display" : "Centre expert Epileptologie"
+      },
+      {
+        "code" : "1729",
+        "display" : "Prise en charge psychiatrique des troubles du comportement alimentaire"
+      },
+      {
+        "code" : "1730",
+        "display" : "Prise en charge psychiatrique des douleurs chroniques"
+      },
+      {
+        "code" : "1731",
+        "display" : "Prise en charge psychiatrique des troubles du sommeil"
+      },
+      {
+        "code" : "1732",
+        "display" : "Prise en charge psychiatrique des addictions comportementales et/ou à des substances"
+      },
+      {
+        "code" : "1733",
+        "display" : "Psycho-pharmacologie médicale / thérapeutique"
+      },
+      {
+        "code" : "1734",
+        "display" : "Prise en charge psychiatrique des soins palliatifs"
       }]
     }]
   }

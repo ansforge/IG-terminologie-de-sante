@@ -1,4 +1,4 @@
-# Service type - Terminologies de Santé v1.15.0
+# Service type - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Service type 
 

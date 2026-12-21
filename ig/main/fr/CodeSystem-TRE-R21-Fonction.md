@@ -1,4 +1,4 @@
-# TRE_R21_Fonction - Terminologies de Santé v1.15.0
+# TRE_R21_Fonction - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TRE_R21_Fonction 
 
@@ -7,8 +7,8 @@ Fonction
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV_J05_SubjectRole_CISIS](ValueSet-JDV-J05-SubjectRole-CISIS.md)
-* [JDV_J108_EnsembleFonction_RASS](ValueSet-JDV-J108-EnsembleFonction-RASS.md)
+* [JDV J05 Subject Role CISIS](ValueSet-JDV-J05-SubjectRole-CISIS.md)
+* [JDV J108 Ensemble Fonction RASS](ValueSet-JDV-J108-EnsembleFonction-RASS.md)
 * [JDV_J65_SubjectRole_DMP](ValueSet-JDV-J65-SubjectRole-DMP.md)
 
 -------

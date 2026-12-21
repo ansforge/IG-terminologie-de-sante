@@ -1,13 +1,13 @@
-# TRE_R252_TypeHoraire - Terminologies de Santé v1.15.0
+# TRE R252 Type Horaire - Terminologies de Santé v1.16.0
 
-## CodeSystem: TRE_R252_TypeHoraire 
+## CodeSystem: TRE R252 Type Horaire 
 
  
 Type horaire 
 
 This Code system is referenced in the definition of the following value sets:
 
-* [JDV_J41_TypeHoraire_ROR](ValueSet-JDV-J41-TypeHoraire-ROR.md)
+* [JDV J41 Type Horaire ROR](ValueSet-JDV-J41-TypeHoraire-ROR.md)
 
 -------
 
@@ -22,8 +22,8 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "TRE-R252-TypeHoraire",
   "meta" : {
-    "versionId" : "10",
-    "lastUpdated" : "2026-07-06T20:13:08.512+02:00",
+    "versionId" : "11",
+    "lastUpdated" : "2026-12-21T09:58:06.820+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
   "extension" : [{
@@ -37,11 +37,12 @@ This Code system is referenced in the definition of the following value sets:
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.3.3.50"
   }],
-  "version" : "20241025120000",
+  "version" : "20261221120000",
   "name" : "TRE_R252_TypeHoraire",
+  "title" : "TRE R252 Type Horaire",
   "status" : "active",
   "experimental" : false,
-  "date" : "2024-10-25T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Type horaire",
   "jurisdiction" : [{
@@ -53,6 +54,7 @@ This Code system is referenced in the definition of the following value sets:
   }],
   "caseSensitive" : false,
   "content" : "complete",
+  "count" : 11,
   "property" : [{
     "code" : "dateValid",
     "description" : "date de validité d'un code concept",
@@ -136,22 +138,14 @@ This Code system is referenced in the definition of the following value sets:
   },
   {
     "code" : "04",
-    "display" : "Horaire d'ouverture du secrétariat",
-    "designation" : [{
-      "language" : "fr-FR",
-      "use" : {
-        "system" : "http://snomed.info/sct",
-        "code" : "900000000000013009"
-      },
-      "value" : "Horaire secrétariat"
-    }],
+    "display" : "Horaire d'ouverture téléphonique",
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2018-04-27T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2018-04-27T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",

@@ -1,4 +1,4 @@
-# ASS_A12_CorresMediaTypeCDANonStructure-XdsFormatCode-CISIS - Terminologies de Santé v1.15.0
+# ASS_A12_CorresMediaTypeCDANonStructure-XdsFormatCode-CISIS - Terminologies de Santé v1.16.0
 
 ## ConceptMap: ASS_A12_CorresMediaTypeCDANonStructure-XdsFormatCode-CISIS 
 
@@ -16,7 +16,7 @@
   "title" : "ASS_A12_CorresMediaTypeCDANonStructure-XdsFormatCode-CISIS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-20T09:55:28+00:00",
+  "date" : "2026-12-21T10:31:33+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",

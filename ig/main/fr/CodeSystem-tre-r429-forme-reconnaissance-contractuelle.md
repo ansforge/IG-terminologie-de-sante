@@ -1,4 +1,4 @@
-# Tre R429 Forme Reconnaissance Contractuelle - Terminologies de Santé v1.15.0
+# Tre R429 Forme Reconnaissance Contractuelle - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Tre R429 Forme Reconnaissance Contractuelle 
 
@@ -22,8 +22,8 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   "resourceType" : "CodeSystem",
   "id" : "tre-r429-forme-reconnaissance-contractuelle",
   "meta" : {
-    "versionId" : "1",
-    "lastUpdated" : "2026-11-02T10:29:32.253+01:00",
+    "versionId" : "2",
+    "lastUpdated" : "2026-12-21T09:58:58.334+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
   "language" : "fr-FR",
@@ -38,12 +38,12 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.2.83.2"
   }],
-  "version" : "20261102120000",
+  "version" : "20261221120000",
   "name" : "TreR429FormeReconnaissanceContractuelle",
   "title" : "Tre R429 Forme Reconnaissance Contractuelle",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-02T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Formes des activités autorisées /exercées provenant d'E-CARS",
   "jurisdiction" : [{
@@ -55,7 +55,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   }],
   "caseSensitive" : false,
   "content" : "complete",
-  "count" : 46,
+  "count" : 47,
   "property" : [{
     "code" : "dateValid",
     "uri" : "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid",
@@ -870,6 +870,22 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     {
       "code" : "dateMaj",
       "valueDateTime" : "2026-11-02T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "F46",
+    "display" : "Ressources et compétences",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",

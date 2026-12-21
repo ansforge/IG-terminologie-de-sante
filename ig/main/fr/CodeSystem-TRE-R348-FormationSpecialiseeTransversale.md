@@ -1,13 +1,13 @@
-# TRE_R348_FormationSpecialiseeTransversale - Terminologies de Santé v1.15.0
+# TRE R348 Formation Specialisee Transversale - Terminologies de Santé v1.16.0
 
-## CodeSystem: TRE_R348_FormationSpecialiseeTransversale 
+## CodeSystem: TRE R348 Formation Specialisee Transversale 
 
  
 Formation Spécialisée Transversale (FST) 
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV_J105_EnsembleDiplome_RASS](ValueSet-JDV-J105-EnsembleDiplome-RASS.md)
+* [JDV J105 Ensemble Diplome RASS](ValueSet-JDV-J105-EnsembleDiplome-RASS.md)
 
 -------
 
@@ -22,9 +22,9 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   "resourceType" : "CodeSystem",
   "id" : "TRE-R348-FormationSpecialiseeTransversale",
   "meta" : {
-    "versionId" : "8",
-    "lastUpdated" : "2026-07-06T20:13:48.298+02:00",
-    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem|4.0.1"]
+    "versionId" : "9",
+    "lastUpdated" : "2026-12-21T09:58:08.026+01:00",
+    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -37,11 +37,12 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.6.1.251"
   }],
-  "version" : "20251222120000",
+  "version" : "20261221120000",
   "name" : "TRE_R348_FormationSpecialiseeTransversale",
+  "title" : "TRE R348 Formation Specialisee Transversale",
   "status" : "active",
   "experimental" : false,
-  "date" : "2025-12-22T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Formation Spécialisée Transversale (FST)",
   "jurisdiction" : [{
@@ -53,7 +54,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   }],
   "caseSensitive" : false,
   "content" : "complete",
-  "count" : 27,
+  "count" : 29,
   "property" : [{
     "code" : "dateValid",
     "uri" : "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid",
@@ -676,6 +677,38 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     {
       "code" : "dateMaj",
       "valueDateTime" : "2025-12-22T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "FST28",
+    "display" : "FST Infectiologie pédiatrique",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "FST29",
+    "display" : "FST Phoniatrie",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",

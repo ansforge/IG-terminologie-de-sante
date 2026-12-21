@@ -1,4 +1,4 @@
-# Tre R394 Competence Metier - Terminologies de Santé v1.15.0
+# Tre R394 Competence Metier - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Tre R394 Competence Metier 
 
@@ -7,7 +7,7 @@ Type de savoir-faire opérationnel, transversal ou spécifique, acquis et exerc�
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV_J107_EnsembleSavoirFaire_RASS](ValueSet-JDV-J107-EnsembleSavoirFaire-RASS.md)
+* [JDV J107 Ensemble Savoir Faire RASS](ValueSet-JDV-J107-EnsembleSavoirFaire-RASS.md)
 
 -------
 

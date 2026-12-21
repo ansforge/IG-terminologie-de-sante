@@ -1,4 +1,4 @@
-# Concept Properties - Terminologies de Santé v1.15.0
+# Concept Properties - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Concept Properties 
 

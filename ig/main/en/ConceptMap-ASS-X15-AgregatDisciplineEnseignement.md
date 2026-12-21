@@ -1,4 +1,4 @@
-# ASS_X15_AgregatDisciplineEnseignement - Terminologies de Santé v1.15.0
+# ASS_X15_AgregatDisciplineEnseignement - Terminologies de Santé v1.16.0
 
 ## ConceptMap: ASS_X15_AgregatDisciplineEnseignement 
 
@@ -24,7 +24,7 @@ Pour cette association, seuls les fichiers sont disponibles :
   "title" : "ASS_X15_AgregatDisciplineEnseignement",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-20T09:55:28+00:00",
+  "date" : "2026-12-21T10:31:33+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",

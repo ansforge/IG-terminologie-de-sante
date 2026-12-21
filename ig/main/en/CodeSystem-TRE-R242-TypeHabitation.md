@@ -1,13 +1,13 @@
-# TRE_R242_TypeHabitation - Terminologies de Santé v1.15.0
+# TRE R242 Type Habitation - Terminologies de Santé v1.16.0
 
-## CodeSystem: TRE_R242_TypeHabitation 
+## CodeSystem: TRE R242 Type Habitation 
 
  
 Type habitation 
 
 This Code system is referenced in the definition of the following value sets:
 
-* [JDV_J32_TypeHabitation_ROR](ValueSet-JDV-J32-TypeHabitation-ROR.md)
+* [JDV J32 Type Habitation ROR](ValueSet-JDV-J32-TypeHabitation-ROR.md)
 
 -------
 
@@ -22,8 +22,8 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "TRE-R242-TypeHabitation",
   "meta" : {
-    "versionId" : "6",
-    "lastUpdated" : "2026-07-06T20:13:03.511+02:00",
+    "versionId" : "7",
+    "lastUpdated" : "2026-12-21T09:58:02.670+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
   "extension" : [{
@@ -37,11 +37,12 @@ This Code system is referenced in the definition of the following value sets:
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.3.3.35"
   }],
-  "version" : "20231215120000",
+  "version" : "20261221120000",
   "name" : "TRE_R242_TypeHabitation",
+  "title" : "TRE R242 Type Habitation",
   "status" : "active",
   "experimental" : false,
-  "date" : "2023-12-15T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Type habitation",
   "jurisdiction" : [{
@@ -53,6 +54,7 @@ This Code system is referenced in the definition of the following value sets:
   }],
   "caseSensitive" : false,
   "content" : "complete",
+  "count" : 8,
   "property" : [{
     "code" : "dateValid",
     "description" : "date de validité d'un code concept",
@@ -192,6 +194,22 @@ This Code system is referenced in the definition of the following value sets:
     {
       "code" : "dateMaj",
       "valueDateTime" : "2019-03-29T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "08",
+    "display" : "Studio",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",

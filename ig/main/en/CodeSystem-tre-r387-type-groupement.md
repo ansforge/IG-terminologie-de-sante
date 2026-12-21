@@ -1,4 +1,4 @@
-# Tre R387 Type Groupement - Terminologies de Santé v1.15.0
+# Tre R387 Type Groupement - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Tre R387 Type Groupement 
 
@@ -22,8 +22,8 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "tre-r387-type-groupement",
   "meta" : {
-    "versionId" : "3",
-    "lastUpdated" : "2026-07-06T20:14:04+02:00",
+    "versionId" : "4",
+    "lastUpdated" : "2026-12-21T09:58:10+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
   "language" : "fr-FR",
@@ -38,12 +38,12 @@ This Code system is referenced in the definition of the following value sets:
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.6.1.302"
   }],
-  "version" : "20260330120000",
+  "version" : "20261221120000",
   "name" : "TreR387TypeGroupement",
   "title" : "Tre R387 Type Groupement",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-03-30T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Nomenclature des types de groupement utilisables dans FINESS. Groupement de coopération conventionnelle ou Groupement de coopération organique",
   "jurisdiction" : [{
@@ -122,7 +122,7 @@ This Code system is referenced in the definition of the following value sets:
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",
@@ -137,6 +137,13 @@ This Code system is referenced in the definition of the following value sets:
       "valueCoding" : {
         "system" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r360-type-role-entite-groupe",
         "code" : "M"
+      }
+    },
+    {
+      "code" : "hasTypeRoleMember",
+      "valueCoding" : {
+        "system" : "https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r360-type-role-entite-groupe",
+        "code" : "P"
       }
     },
     {
@@ -165,7 +172,7 @@ This Code system is referenced in the definition of the following value sets:
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "1900-01-01T00:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",

@@ -1,4 +1,4 @@
-# TRE_R291_AutreProfession - Terminologies de Santé v1.15.0
+# TRE_R291_AutreProfession - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TRE_R291_AutreProfession 
 
@@ -7,7 +7,7 @@ Liste de professionnels non membres d'une profession réglementée
 
 This Code system is referenced in the definition of the following value sets:
 
-* [JDV_J05_SubjectRole_CISIS](ValueSet-JDV-J05-SubjectRole-CISIS.md)
+* [JDV J05 Subject Role CISIS](ValueSet-JDV-J05-SubjectRole-CISIS.md)
 * [JDV_J106_EnsembleProfession_RASS](ValueSet-JDV-J106-EnsembleProfession-RASS.md)
 * [JDV_J122_Profession_ENREG](ValueSet-JDV-J122-Profession-ENREG.md)
 * [JDV_J65_SubjectRole_DMP](ValueSet-JDV-J65-SubjectRole-DMP.md)

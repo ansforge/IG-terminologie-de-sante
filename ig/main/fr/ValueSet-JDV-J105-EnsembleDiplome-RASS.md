@@ -1,6 +1,6 @@
-# JDV_J105_EnsembleDiplome_RASS - Terminologies de Santé v1.15.0
+# JDV J105 Ensemble Diplome RASS - Terminologies de Santé v1.16.0
 
-## ValueSet: JDV_J105_EnsembleDiplome_RASS 
+## ValueSet: JDV J105 Ensemble Diplome RASS 
 
  
 Ensemble des diplômes et qualifications du RASS 
@@ -36,9 +36,9 @@ Requête sur le SMT
   "resourceType" : "ValueSet",
   "id" : "JDV-J105-EnsembleDiplome-RASS",
   "meta" : {
-    "versionId" : "24",
-    "lastUpdated" : "2026-11-02T10:32:52.155+01:00",
-    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset|4.0.1"]
+    "versionId" : "25",
+    "lastUpdated" : "2026-12-21T10:17:44.026+01:00",
+    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset"]
   },
   "language" : "fr-FR",
   "extension" : [{
@@ -52,11 +52,12 @@ Requête sur le SMT
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.6.1.173"
   }],
-  "version" : "20261102120000",
+  "version" : "20261221120000",
   "name" : "JDV_J105_EnsembleDiplome_RASS",
+  "title" : "JDV J105 Ensemble Diplome RASS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-02T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Ensemble des diplômes et qualifications du RASS",
   "jurisdiction" : [{
@@ -840,6 +841,54 @@ Requête sur le SMT
       {
         "code" : "DIP421",
         "display" : "DIU Soigner les soignants : spécificités et ressources"
+      },
+      {
+        "code" : "DIP422",
+        "display" : "DU Techniques diagnostiques et thérapeutiques endoveineuses en phlébologie interventionnelle"
+      },
+      {
+        "code" : "DIP423",
+        "display" : "DIU Cardio-oncologie"
+      },
+      {
+        "code" : "DIP424",
+        "display" : "DIU Santé de l'enfant option préventive"
+      },
+      {
+        "code" : "DIP425",
+        "display" : "DIU Proctologie médico-chirurgicale"
+      },
+      {
+        "code" : "DIP426",
+        "display" : "DIU Pathologies de l'éveil et du sommeil de l'enfant"
+      },
+      {
+        "code" : "DIP427",
+        "display" : "DIU Urgences soins intensifs cardiologiques"
+      },
+      {
+        "code" : "DIP428",
+        "display" : "DIU Neuro-urologie"
+      },
+      {
+        "code" : "DIP429",
+        "display" : "DIU Médecine esthétique"
+      },
+      {
+        "code" : "DIP430",
+        "display" : "DIU Orthopédie-dento-cranio-maxillo-faciale"
+      },
+      {
+        "code" : "DIP431",
+        "display" : "DIU Approfondissement en insuffisance cardiaque et cardiomyopathies"
+      },
+      {
+        "code" : "DIP432",
+        "display" : "DIU Médecine du sommeil et vieillissement"
+      },
+      {
+        "code" : "DIP433",
+        "display" : "DIU Santé de l'enfant"
       }]
     },
     {
@@ -3223,6 +3272,14 @@ Requête sur le SMT
       {
         "code" : "FST27",
         "display" : "FST Innovation et recherche en sciences biologiques et pharmaceutiques"
+      },
+      {
+        "code" : "FST28",
+        "display" : "FST Infectiologie pédiatrique"
+      },
+      {
+        "code" : "FST29",
+        "display" : "FST Phoniatrie"
       }]
     }]
   }

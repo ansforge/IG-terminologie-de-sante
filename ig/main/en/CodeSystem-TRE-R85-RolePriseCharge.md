@@ -1,16 +1,16 @@
-# TRE_R85_RolePriseCharge - Terminologies de Santé v1.15.0
+# TRE R85 Role Prise Charge - Terminologies de Santé v1.16.0
 
-## CodeSystem: TRE_R85_RolePriseCharge 
+## CodeSystem: TRE R85 Role Prise Charge 
 
  
 Rôle dans la prise en charge des patients ou des usagers 
 
 This Code system is referenced in the definition of the following value sets:
 
-* [JDV_J01_XdsAuthorSpecialty_CISIS](ValueSet-JDV-J01-XdsAuthorSpecialty-CISIS.md)
-* [JDV_J05_SubjectRole_CISIS](ValueSet-JDV-J05-SubjectRole-CISIS.md)
-* [JDV_J108_EnsembleFonction_RASS](ValueSet-JDV-J108-EnsembleFonction-RASS.md)
-* [JDV_J121_RolePriseCharge_ENREG](ValueSet-JDV-J121-RolePriseCharge-ENREG.md)
+* [JDV J01 Xds Author Specialty CISIS](ValueSet-JDV-J01-XdsAuthorSpecialty-CISIS.md)
+* [JDV J05 Subject Role CISIS](ValueSet-JDV-J05-SubjectRole-CISIS.md)
+* [JDV J108 Ensemble Fonction RASS](ValueSet-JDV-J108-EnsembleFonction-RASS.md)
+* [JDV J121 Role Prise Charge ENREG](ValueSet-JDV-J121-RolePriseCharge-ENREG.md)
 * [JDV_J186_ProfessionRessource_ROR](ValueSet-JDV-J186-ProfessionRessource-ROR.md)
 * [JDV_J47_FunctionCode_CISIS](ValueSet-JDV-J47-FunctionCode-CISIS.md)
 * [JDV_J48_ProfessionNonPS_CISIS](ValueSet-JDV-J48-ProfessionNonPS-CISIS.md)
@@ -34,8 +34,8 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "TRE-R85-RolePriseCharge",
   "meta" : {
-    "versionId" : "28",
-    "lastUpdated" : "2026-11-02T10:29:39.726+01:00",
+    "versionId" : "29",
+    "lastUpdated" : "2026-12-21T09:59:03.050+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
   "language" : "fr-FR",
@@ -50,11 +50,12 @@ This Code system is referenced in the definition of the following value sets:
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.6.1.107"
   }],
-  "version" : "20261102120000",
+  "version" : "20261221120000",
   "name" : "TRE_R85_RolePriseCharge",
+  "title" : "TRE R85 Role Prise Charge",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-02T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Rôle dans la prise en charge des patients ou des usagers",
   "jurisdiction" : [{
@@ -66,7 +67,7 @@ This Code system is referenced in the definition of the following value sets:
   }],
   "caseSensitive" : false,
   "content" : "complete",
-  "count" : 80,
+  "count" : 87,
   "property" : [{
     "code" : "dateValid",
     "uri" : "https://smt.esante.gouv.fr/fhir/concept-properties#dateValid",
@@ -1853,6 +1854,125 @@ This Code system is referenced in the definition of the following value sets:
     {
       "code" : "dateMaj",
       "valueDateTime" : "2026-05-05T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "380",
+    "display" : "Autre professionnel intervenant dans les soins",
+    "definition" : "Professionnel participant directement ou indirectement à la prise en charge et aux soins des patients ou usagers, et dont la fonction ne correspond à aucun autre rôle identifié dans la nomenclature.",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "381",
+    "display" : "Agent de service hospitalier",
+    "definition" : "Professionnel assurant principalement l'entretien et l'hygiène des locaux au sein d'un établissement sanitaire ou médico-social et contribuant, dans le cadre de ses missions, au confort et à l'environnement des patients ou usagers.",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "382",
+    "display" : "Technicien biomédical",
+    "definition" : "Professionnel assurant l'installation, le contrôle, la maintenance et le suivi technique des équipements et dispositifs biomédicaux utilisés au sein d'une structure sanitaire ou médico-sociale.",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "383",
+    "display" : "Ingénieur biomédical",
+    "definition" : "Professionnel assurant la gestion et le pilotage des équipements et technologies biomédicales, notamment leur acquisition, leur déploiement, leur maintenance, leur sécurité et leur adéquation aux besoins des utilisateurs.",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "384",
+    "display" : "Autre professionnel intervenant dans la qualité et l'hygiène",
+    "definition" : "Professionnel exerçant des missions relatives à la qualité, à la gestion des risques ou à l'hygiène au sein d'une structure sanitaire ou médico-sociale, et dont la fonction ne correspond à aucun autre rôle identifié dans la nomenclature.",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "385",
+    "display" : "Agent d'accueil",
+    "definition" : "Professionnel assurant l'accueil, l'information et l'orientation des patients, usagers, accompagnants ou visiteurs au sein d'une structure sanitaire, médico-sociale ou sociale.",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    }]
+  },
+  {
+    "code" : "386",
+    "display" : "Directeur des soins",
+    "definition" : "Professionnel chargé de la coordination générale des activités de soins et participant à leur organisation, à leur qualité et à leur évaluation, ainsi qu'au management des professionnels concernés au sein d'un établissement de santé.",
+    "property" : [{
+      "code" : "dateValid",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
+    },
+    {
+      "code" : "dateMaj",
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",

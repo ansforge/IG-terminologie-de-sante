@@ -1,6 +1,6 @@
-# TRE_R66_CategorieEtablissement - Terminologies de Santé v1.15.0
+# TRE R66 Categorie Etablissement - Terminologies de Santé v1.16.0
 
-## CodeSystem: TRE_R66_CategorieEtablissement 
+## CodeSystem: TRE R66 Categorie Etablissement 
 
  
 Catégorie d'établissements 
@@ -25,8 +25,8 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   "resourceType" : "CodeSystem",
   "id" : "TRE-R66-CategorieEtablissement",
   "meta" : {
-    "versionId" : "27",
-    "lastUpdated" : "2026-11-02T10:29:38.818+01:00",
+    "versionId" : "28",
+    "lastUpdated" : "2026-12-21T09:59:02.280+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
   "language" : "fr-FR",
@@ -41,11 +41,12 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.6.1.8"
   }],
-  "version" : "20261102120000",
+  "version" : "20261221120000",
   "name" : "TRE_R66_CategorieEtablissement",
+  "title" : "TRE R66 Categorie Etablissement",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-02T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Catégorie d'établissements",
   "jurisdiction" : [{
@@ -9462,14 +9463,21 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   {
     "code" : "700",
     "display" : "Maison sport-santé",
-    "definition" : "Catégorie créée à la demande du ROR. A date aucun enregistrement n'est prévu dans FINESS pour cette catégorie",
+    "designation" : [{
+      "language" : "fr-FR",
+      "use" : {
+        "system" : "http://snomed.info/sct",
+        "code" : "900000000000013009"
+      },
+      "value" : "M.S.S."
+    }],
     "property" : [{
       "code" : "dateValid",
       "valueDateTime" : "2024-07-26T12:00:00+01:00"
     },
     {
       "code" : "dateMaj",
-      "valueDateTime" : "2024-10-25T12:00:00+01:00"
+      "valueDateTime" : "2026-12-21T12:00:00+01:00"
     },
     {
       "code" : "status",

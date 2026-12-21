@@ -1,4 +1,4 @@
-# JDV_J145_MethodBodyWeight_ENS - Terminologies de Santé v1.15.0
+# JDV_J145_MethodBodyWeight_ENS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV_J145_MethodBodyWeight_ENS 
 

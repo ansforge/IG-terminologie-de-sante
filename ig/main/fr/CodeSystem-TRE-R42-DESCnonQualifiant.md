@@ -1,4 +1,4 @@
-# TRE_R42_DESCnonQualifiant - Terminologies de Santé v1.15.0
+# TRE_R42_DESCnonQualifiant - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TRE_R42_DESCnonQualifiant 
 
@@ -7,7 +7,7 @@ Savoir-faire liés aux DESC du groupe 1 non qualifiants
 
 Ce système de codes est référencé dans la définition des ensembles de valeurs suivants :
 
-* [JDV_J107_EnsembleSavoirFaire_RASS](ValueSet-JDV-J107-EnsembleSavoirFaire-RASS.md)
+* [JDV J107 Ensemble Savoir Faire RASS](ValueSet-JDV-J107-EnsembleSavoirFaire-RASS.md)
 * [JDV_J215_DESCnonQualifiant_ROR](ValueSet-JDV-J215-DESCnonQualifiant-ROR.md)
 
 -------

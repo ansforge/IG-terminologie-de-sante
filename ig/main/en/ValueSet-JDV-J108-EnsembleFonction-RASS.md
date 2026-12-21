@@ -1,6 +1,6 @@
-# JDV_J108_EnsembleFonction_RASS - Terminologies de Santé v1.15.0
+# JDV J108 Ensemble Fonction RASS - Terminologies de Santé v1.16.0
 
-## ValueSet: JDV_J108_EnsembleFonction_RASS 
+## ValueSet: JDV J108 Ensemble Fonction RASS 
 
  
 Ensemble des fonctions et rôles du RASS 
@@ -36,8 +36,8 @@ Requête sur le SMT
   "resourceType" : "ValueSet",
   "id" : "JDV-J108-EnsembleFonction-RASS",
   "meta" : {
-    "versionId" : "27",
-    "lastUpdated" : "2026-11-02T11:32:49.904+01:00",
+    "versionId" : "28",
+    "lastUpdated" : "2026-12-21T10:17:45.149+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset"]
   },
   "language" : "fr-FR",
@@ -52,11 +52,12 @@ Requête sur le SMT
     "system" : "urn:ietf:rfc:3986",
     "value" : "urn:oid:1.2.250.1.213.1.6.1.176"
   }],
-  "version" : "20261102120000",
+  "version" : "20261221120000",
   "name" : "JDV_J108_EnsembleFonction_RASS",
+  "title" : "JDV J108 Ensemble Fonction RASS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-02T12:00:00+01:00",
+  "date" : "2026-12-21T12:00:00+01:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Ensemble des fonctions et rôles du RASS",
   "jurisdiction" : [{
@@ -320,10 +321,6 @@ Requête sur le SMT
         "display" : "Autre acteur mettant en oeuvre la méthode MAIA"
       },
       {
-        "code" : "312",
-        "display" : "Autre professionnel"
-      },
-      {
         "code" : "313",
         "display" : "Aide-soignant"
       },
@@ -562,6 +559,34 @@ Requête sur le SMT
       {
         "code" : "379",
         "display" : "PADHUE - Chirurgien Dentiste"
+      },
+      {
+        "code" : "380",
+        "display" : "Autre professionnel intervenant dans les soins"
+      },
+      {
+        "code" : "381",
+        "display" : "Agent de service hospitalier"
+      },
+      {
+        "code" : "382",
+        "display" : "Technicien biomédical"
+      },
+      {
+        "code" : "383",
+        "display" : "Ingénieur biomédical"
+      },
+      {
+        "code" : "384",
+        "display" : "Autre professionnel intervenant dans la qualité et l'hygiène"
+      },
+      {
+        "code" : "385",
+        "display" : "Agent d'accueil"
+      },
+      {
+        "code" : "386",
+        "display" : "Directeur des soins"
       }]
     }]
   }
