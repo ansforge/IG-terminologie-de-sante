@@ -164,6 +164,7 @@ jobs:
         run: |
           java -Xmx6g -Dfile.encoding=UTF-8 -jar publisher.jar \
           -go-publish \
+          -publish-allow-active-content \
           -authorise-non-conformant-tx-servers \
           -source "${{ github.workspace }}/igSource" \
           -web "${{ github.workspace }}/IG-terminology-website-release/www" \
