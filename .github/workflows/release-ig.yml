@@ -245,7 +245,8 @@ jobs:
         run: |
           cd  IG-terminology-website-release
           find . -name "qa-ipreview.html" -delete
-          find . -name "qa-tx.html" -delete          
+          find . -name "qa-tx.html" -delete
+          find ./www -name "expansions.*" -size +90M -delete
           git config http.postBuffer 524288000
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
