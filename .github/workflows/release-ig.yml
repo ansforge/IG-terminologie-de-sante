@@ -118,8 +118,8 @@ jobs:
       - name: 📥 Download IG Publisher
        # run: wget -q https://github.com/HL7/fhir-ig-publisher/releases/download/1.8.22/publisher.jar
        # run: wget -q https://github.com/HL7/fhir-ig-publisher/releases/download/2.0.9/publisher.jar
-        run: wget -q https://github.com/HL7/fhir-ig-publisher/releases/latest/download/publisher.jar
-       # run: wget -q https://github.com/HL7/fhir-ig-publisher/releases/download/3.0.2/publisher.jar 
+       # run: wget -q https://github.com/HL7/fhir-ig-publisher/releases/latest/download/publisher.jar
+        run: wget -q https://github.com/HL7/fhir-ig-publisher/releases/download/3.0.5/publisher.jar 
 
 
       - name: Build and test with Rake        
@@ -166,7 +166,6 @@ jobs:
           java -Xmx6g -Dfile.encoding=UTF-8 -jar publisher.jar \
           -go-publish \
           -authorise-non-conformant-tx-servers \
-          -publish-allow-active-content \
           -source "${{ github.workspace }}/igSource" \
           -web "${{ github.workspace }}/IG-terminology-website-release/www" \
           -registry "${{ github.workspace }}/IG-terminology-website-release/ig-registry/fhir-ig-list.json" \
