@@ -71,8 +71,7 @@ jobs:
 
       # Downloads the newest version of the IG Publisher, this could probable be cached.
       - name: 📥 Download IG Publisher
-        run: wget -q https://github.com/HL7/fhir-ig-publisher/releases/download/1.8.22/publisher.jar
-
+        run: wget -q https://github.com/HL7/fhir-ig-publisher/releases/download/3.0.5/publisher.jar 
 
 
       - name: Build and test with Rake
@@ -90,6 +89,7 @@ jobs:
           java -Xmx6g -jar ../publisher.jar -ig . \
             -tx https://r4.ontoserver.csiro.au/fhir \
             -authorise-non-conformant-tx-servers
+            -trust-template "https://github.com/ansforge/IG-template/tree/template2-terminologie"
 
 
       - name: Setup Python # Set Python version
