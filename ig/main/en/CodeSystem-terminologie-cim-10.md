@@ -1,9 +1,9 @@
-# Classification internationale des maladies 10eme révision, version française à usage PMSI (Programme Médicalisé des Systèmes d'Information) - Terminologies de Santé v1.16.0
+# Classification internationale des maladies et des problèmes de santé connexes - 10ème révision - Version française à usage PMSI (Programme Médicalisé des Systèmes d'Information) - Terminologies de Santé v1.16.0
 
-## CodeSystem: Classification internationale des maladies 10eme révision, version française à usage PMSI (Programme Médicalisé des Systèmes d'Information) 
+## CodeSystem: Classification internationale des maladies et des problèmes de santé connexes - 10ème révision - Version française à usage PMSI (Programme Médicalisé des Systèmes d'Information) 
 
  
-La Classification Internationale des Maladies (CIM) permet d’établir les statistiques sanitaires (morbi-mortalité), partout dans le monde. Elle est gérée par l’Organisation Mondiale de la Santé qui publie une mise à jour annuellement. En France elle est aussi utilisée pour alimenter les dossier médicaux électronique des patients.Elle est progressivement remplacée par la CIM 11. 
+La Classification Internationale des Maladies (CIM) permet d’établir les statistiques sanitaires (morbi-mortalité) partout dans le monde. Elle est gérée par l’Organisation Mondiale de la Santé qui publie une mise à jour annuelle. En France l’ATIH édite et publie une version complète du volume 1 de la CIM–10 à usage PMSI. La CIM–10 est aussi utilisée pour alimenter les dossier médicaux électronique des patients.Elle est destinée à être progressivement remplacée par la CIM 11 
 
 This Code system is referenced in the definition of the following value sets:
 
@@ -22,8 +22,8 @@ This Code system is referenced in the definition of the following value sets:
   "resourceType" : "CodeSystem",
   "id" : "terminologie-cim-10",
   "meta" : {
-    "versionId" : "12",
-    "lastUpdated" : "2026-11-16T15:50:08.570+01:00",
+    "versionId" : "13",
+    "lastUpdated" : "2026-12-22T17:55:44.294+01:00",
     "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablecodesystem"]
   },
   "url" : "https://smt.esante.gouv.fr/terminologie-cim-10",
@@ -37,14 +37,14 @@ This Code system is referenced in the definition of the following value sets:
     "system" : "https://smt.esante.gouv.fr/",
     "value" : "terminologie-cim-10"
   }],
-  "version" : "2026-10",
+  "version" : "2027-01",
   "name" : "CIM_10_FR_PMSI",
-  "title" : "Classification internationale des maladies 10eme révision, version française à usage PMSI (Programme Médicalisé des Systèmes d'Information)",
+  "title" : "Classification internationale des maladies et des problèmes de santé connexes - 10ème révision - Version française à usage PMSI (Programme Médicalisé des Systèmes d'Information)",
   "status" : "active",
   "experimental" : false,
-  "date" : "2025-01-21T00:00:00+00:00",
+  "date" : "2026-12-07T00:00:00+00:00",
   "publisher" : "Agence du numérique en santé",
-  "description" : "La Classification Internationale des Maladies (CIM) permet d’établir  les statistiques sanitaires (morbi-mortalité), partout dans le monde. Elle est gérée par l’Organisation Mondiale de la Santé qui publie une mise à jour annuellement. En France elle est aussi utilisée pour alimenter les dossier médicaux électronique des patients.Elle est progressivement remplacée par la CIM 11.",
+  "description" : "La Classification Internationale des Maladies (CIM) permet d’établir les statistiques sanitaires (morbi-mortalité) partout dans le monde. Elle est gérée par l’Organisation Mondiale de la Santé qui publie une mise à jour annuelle. En France l’ATIH édite et publie une version complète du volume 1 de la CIM–10 à usage PMSI. La CIM–10 est aussi utilisée pour alimenter les dossier médicaux électronique des patients.Elle est destinée à être progressivement remplacée par la CIM 11",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -55,7 +55,7 @@ This Code system is referenced in the definition of the following value sets:
   "copyright" : "[CC BY-NC-ND 3.0 IGO](https://creativecommons.org/licenses/by-nc-nd/3.0/igo/legalcode)",
   "valueSet" : "https://smt.esante.gouv.fr/terminologie-cim-10?vs",
   "content" : "not-present",
-  "count" : 43194,
+  "count" : 43198,
   "filter" : [{
     "code" : "root",
     "operator" : ["="],
@@ -96,6 +96,11 @@ This Code system is referenced in the definition of the following value sets:
     "code" : "exclusion",
     "uri" : "http://data.esante.gouv.fr/atih-cim10#exclusion",
     "type" : "code"
+  },
+  {
+    "code" : "deprecated",
+    "uri" : "http://www.w3.org/2002/07/owl#deprecated",
+    "type" : "boolean"
   },
   {
     "code" : "creator",

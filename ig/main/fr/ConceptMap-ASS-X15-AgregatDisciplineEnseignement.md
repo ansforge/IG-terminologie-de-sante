@@ -24,7 +24,7 @@ Pour cette association, seuls les fichiers sont disponibles :
   "title" : "ASS_X15_AgregatDisciplineEnseignement",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-21T11:27:24+00:00",
+  "date" : "2026-12-23T11:08:11+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",
