@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Score Asa CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Score Asa CISIS 

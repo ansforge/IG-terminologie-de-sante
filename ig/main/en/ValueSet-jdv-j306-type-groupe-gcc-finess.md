@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv J306 Type Groupe Gcc Finess - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv J306 Type Groupe Gcc Finess 

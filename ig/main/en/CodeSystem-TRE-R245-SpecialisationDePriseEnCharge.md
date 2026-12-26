@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # TRE R245 Specialisation De Prise En Charge - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TRE R245 Specialisation De Prise En Charge 

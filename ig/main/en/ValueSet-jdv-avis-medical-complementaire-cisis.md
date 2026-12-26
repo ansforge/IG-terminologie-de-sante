@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Avis Medical Complementaire CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Avis Medical Complementaire CISIS 

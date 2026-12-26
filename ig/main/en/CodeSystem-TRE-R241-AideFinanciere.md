@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # TRE_R241_AideFinanciere - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TRE_R241_AideFinanciere 

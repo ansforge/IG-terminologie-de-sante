@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Classification internationale du fonctionnement, du handicap et de la santé - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Classification internationale du fonctionnement, du handicap et de la santé 

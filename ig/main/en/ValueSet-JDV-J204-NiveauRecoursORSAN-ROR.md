@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV_J204_NiveauRecoursORSAN_ROR - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV_J204_NiveauRecoursORSAN_ROR 

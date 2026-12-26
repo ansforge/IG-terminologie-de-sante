@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Modalite Demande Acte Imagerie CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Modalite Demande Acte Imagerie CISIS 
@@ -89,7 +91,6 @@ Requête sur le SMT
     },
     {
       "system" : "http://dicom.nema.org/resources/ontology/DCM",
-      "version" : "01",
       "concept" : [{
         "code" : "MG",
         "display" : "Mammographie"

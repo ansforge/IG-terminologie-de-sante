@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Classification internationale des maladies et des problèmes de santé connexes - 10ème révision - Version française à usage PMSI (Programme Médicalisé des Systèmes d'Information) - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Classification internationale des maladies et des problèmes de santé connexes - 10ème révision - Version française à usage PMSI (Programme Médicalisé des Systèmes d'Information) 

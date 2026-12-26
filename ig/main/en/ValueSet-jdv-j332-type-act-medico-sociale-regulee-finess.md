@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv J332 Type Act Medico Sociale Regulee Finess - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv J332 Type Act Medico Sociale Regulee Finess 

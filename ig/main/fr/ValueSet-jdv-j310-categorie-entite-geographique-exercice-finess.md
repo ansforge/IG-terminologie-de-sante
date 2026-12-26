@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv J310 Categorie Entite Geographique Exercice Finess - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv J310 Categorie Entite Geographique Exercice Finess 

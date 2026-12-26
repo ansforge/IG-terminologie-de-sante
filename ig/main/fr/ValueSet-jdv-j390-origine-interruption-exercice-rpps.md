@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv J390 Origine Interruption Exercice Rpps - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv J390 Origine Interruption Exercice Rpps 

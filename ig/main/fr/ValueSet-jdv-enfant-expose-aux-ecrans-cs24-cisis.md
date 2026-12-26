@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Enfant Expose Aux Ecrans Cs24 CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Enfant Expose Aux Ecrans Cs24 CISIS 

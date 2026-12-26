@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Vs Tre R373 Type Personne Morale All - Terminologies de Santé v1.16.0
 
 ## ValueSet: Vs Tre R373 Type Personne Morale All 

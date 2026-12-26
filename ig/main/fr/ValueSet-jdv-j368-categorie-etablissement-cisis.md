@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv J368 Categorie Etablissement Cisis - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv J368 Categorie Etablissement Cisis 

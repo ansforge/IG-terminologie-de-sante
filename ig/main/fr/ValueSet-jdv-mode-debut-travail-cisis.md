@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Mode Debut Travail CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Mode Debut Travail CISIS 

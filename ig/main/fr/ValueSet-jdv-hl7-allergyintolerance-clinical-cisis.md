@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # AllergyIntolerance Clinical Status Codes - Terminologies de Santé v1.16.0
 
 ## ValueSet: AllergyIntolerance Clinical Status Codes 
@@ -70,7 +72,6 @@ Requête sur le SMT
   "compose" : {
     "include" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
-      "version" : "1.0.1",
       "concept" : [{
         "code" : "active",
         "display" : "Actif"

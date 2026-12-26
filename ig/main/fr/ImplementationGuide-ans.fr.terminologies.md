@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Resource Terminologies  de Santé
 
 
@@ -14,7 +16,7 @@
   "name" : "Terminologies",
   "title" : "Terminologies  de Santé",
   "status" : "active",
-  "date" : "2026-12-25T11:19:50+00:00",
+  "date" : "2026-12-26T10:48:33+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",

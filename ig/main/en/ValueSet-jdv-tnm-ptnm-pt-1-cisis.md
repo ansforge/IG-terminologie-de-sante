@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Tnm Ptnm Pt 1 CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Tnm Ptnm Pt 1 CISIS 

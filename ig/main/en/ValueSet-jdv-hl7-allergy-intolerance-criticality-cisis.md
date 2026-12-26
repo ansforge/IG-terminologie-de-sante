@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Allergy Intolerance Criticality - Terminologies de Santé v1.16.0
 
 ## ValueSet: Allergy Intolerance Criticality 

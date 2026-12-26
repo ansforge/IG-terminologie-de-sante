@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # ActMoodIntent - Terminologies de Santé v1.16.0
 
 ## ValueSet: ActMoodIntent 
@@ -70,7 +72,6 @@ Requête sur le SMT
   "compose" : {
     "include" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActMood",
-      "version" : "5.0.0",
       "concept" : [{
         "code" : "ARQ",
         "display" : "Prévu mais non confirmé"

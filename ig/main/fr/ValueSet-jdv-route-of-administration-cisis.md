@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Route Of Administration CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Route Of Administration CISIS 

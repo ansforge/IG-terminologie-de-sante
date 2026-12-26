@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv J333 Activite Sanitaire Diverse Regulee Niv Finess - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv J333 Activite Sanitaire Diverse Regulee Niv Finess 

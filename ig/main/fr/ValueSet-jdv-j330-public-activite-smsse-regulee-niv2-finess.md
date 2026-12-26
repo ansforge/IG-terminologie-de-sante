@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv J330 Public Activite Smsse Regulee Niv2 Finess - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv J330 Public Activite Smsse Regulee Niv2 Finess 

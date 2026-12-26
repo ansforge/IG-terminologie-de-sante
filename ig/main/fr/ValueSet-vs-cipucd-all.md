@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # ValueSet_CIPUCD_All - Terminologies de Santé v1.16.0
 
 ## ValueSet: ValueSet_CIPUCD_All 
@@ -48,7 +50,7 @@ No Expansion for this valueset (Unknown Code System)
   "name" : "ValueSet_CIPUCD_All",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-25T11:19:50+00:00",
+  "date" : "2026-12-26T10:48:33+00:00",
   "publisher" : "Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris",
   "description" : "Ce jeu de valeurs inclut tous les codes concepts de la terminologie CIP-UCD",
   "jurisdiction" : [{

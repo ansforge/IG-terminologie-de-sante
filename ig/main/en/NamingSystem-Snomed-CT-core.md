@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Snomed_CT_core_900000000000207008 - Terminologies de Santé v1.16.0
 
 ## NamingSystem: Snomed_CT_core_900000000000207008 

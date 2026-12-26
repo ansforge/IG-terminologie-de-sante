@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Conduite A Tenir 3 CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Conduite A Tenir 3 CISIS 
@@ -77,7 +79,6 @@ Requête sur le SMT
     },
     {
       "system" : "http://dicom.nema.org/resources/ontology/DCM",
-      "version" : "01",
       "concept" : [{
         "code" : "MR",
         "display" : "IRM"

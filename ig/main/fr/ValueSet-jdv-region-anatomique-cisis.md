@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Region Anatomique CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Region Anatomique CISIS 

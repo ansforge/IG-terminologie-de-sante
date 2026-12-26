@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # V3SpecimenTypeSupplementFr - Terminologies de Santé v1.16.0
 
 ## CodeSystem: V3SpecimenTypeSupplementFr (Expérimental) 

@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv J326 Activite Sociale Regulee Niv3 Finess - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv J326 Activite Sociale Regulee Niv3 Finess 

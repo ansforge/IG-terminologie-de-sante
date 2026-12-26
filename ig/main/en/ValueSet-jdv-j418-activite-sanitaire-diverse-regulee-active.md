@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv J418 Activite Sanitaire Diverse Regulee Active - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv J418 Activite Sanitaire Diverse Regulee Active 

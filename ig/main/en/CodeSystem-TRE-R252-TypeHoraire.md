@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # TRE R252 Type Horaire - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TRE R252 Type Horaire 

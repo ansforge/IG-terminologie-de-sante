@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Info Deces Cs8 CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Info Deces Cs8 CISIS 

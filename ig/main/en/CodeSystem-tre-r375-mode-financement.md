@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Tre R375 Mode Financement - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Tre R375 Mode Financement 

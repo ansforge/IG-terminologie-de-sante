@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Nomenclature des actes de biologie médicale - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Nomenclature des actes de biologie médicale 

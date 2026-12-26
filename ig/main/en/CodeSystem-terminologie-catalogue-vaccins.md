@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jeux de valeurs pour la Note de Vaccination - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Jeux de valeurs pour la Note de Vaccination 

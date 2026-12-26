@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv J375 Autorite Ordre - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv J375 Autorite Ordre 

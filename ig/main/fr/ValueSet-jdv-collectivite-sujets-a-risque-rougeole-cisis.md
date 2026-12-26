@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv Collectivite Sujets A Risque Rougeole CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv Collectivite Sujets A Risque Rougeole CISIS 

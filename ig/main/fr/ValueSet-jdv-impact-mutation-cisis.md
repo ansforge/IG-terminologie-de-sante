@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Impact Mutation CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Impact Mutation CISIS 

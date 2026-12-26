@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv Substitution Medicament Prescripteur CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv Substitution Medicament Prescripteur CISIS 

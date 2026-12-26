@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv MSO Resultat Qualitatif 5 CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv MSO Resultat Qualitatif 5 CISIS 

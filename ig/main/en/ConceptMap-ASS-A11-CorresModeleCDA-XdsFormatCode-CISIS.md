@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # ASS_A11-CorresModeleCDA-XdsFormatCode-CISIS - Terminologies de Santé v1.16.0
 
 ## ConceptMap: ASS_A11-CorresModeleCDA-XdsFormatCode-CISIS 

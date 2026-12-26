@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Resultat Examen Cytologique Ccu CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Resultat Examen Cytologique Ccu CISIS 

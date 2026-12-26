@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # ActStatus - Terminologies de Santé v1.16.0
 
 ## ValueSet: ActStatus 
@@ -70,7 +72,6 @@ Requête sur le SMT
   "compose" : {
     "include" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActStatus",
-      "version" : "5.0.0",
       "concept" : [{
         "code" : "aborted",
         "display" : "Arrêté (après son lancement)"

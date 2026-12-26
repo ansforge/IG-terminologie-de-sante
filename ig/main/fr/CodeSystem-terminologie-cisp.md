@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Classification internationale des soins primaires - 2ème version - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Classification internationale des soins primaires - 2ème version 

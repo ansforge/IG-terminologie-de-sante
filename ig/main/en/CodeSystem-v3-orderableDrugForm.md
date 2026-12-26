@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Orderable Drug Form - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Orderable Drug Form 

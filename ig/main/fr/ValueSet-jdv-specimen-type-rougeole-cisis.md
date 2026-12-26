@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # jDV Specimen Type Rougeole CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: jDV Specimen Type Rougeole CISIS 
@@ -70,7 +72,6 @@ Requête sur le SMT
   "compose" : {
     "include" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-SpecimenType",
-      "version" : "5.0.0",
       "concept" : [{
         "code" : "BRO",
         "display" : "Prélèvement bronchique"
@@ -82,7 +83,6 @@ Requête sur le SMT
     },
     {
       "system" : "http://terminology.hl7.org/CodeSystem/v2-0487",
-      "version" : "3.0.0",
       "concept" : [{
         "code" : "ASERU",
         "display" : "Sérum en phase aigüe"

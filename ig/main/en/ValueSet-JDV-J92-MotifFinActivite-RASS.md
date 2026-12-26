@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV_J92_MotifFinActivite_RASS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV_J92_MotifFinActivite_RASS 

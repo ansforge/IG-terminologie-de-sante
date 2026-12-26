@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # TRE R242 Type Habitation - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TRE R242 Type Habitation 

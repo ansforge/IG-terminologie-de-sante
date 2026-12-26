@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # ObservationMethod - Terminologies de Santé v1.16.0
 
 ## CodeSystem: ObservationMethod 

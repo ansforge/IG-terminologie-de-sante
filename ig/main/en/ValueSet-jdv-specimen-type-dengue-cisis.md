@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # jDV Specimen Type Dengue CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: jDV Specimen Type Dengue CISIS 
@@ -70,7 +72,6 @@ Requête sur le SMT
   "compose" : {
     "include" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v2-0487",
-      "version" : "3.0.0",
       "concept" : [{
         "code" : "CSF",
         "display" : "Liquide céphalorachidien"

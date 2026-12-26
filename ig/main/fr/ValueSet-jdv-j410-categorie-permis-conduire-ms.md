@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv J410 Categorie Permis Conduire Ms - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv J410 Categorie Permis Conduire Ms 

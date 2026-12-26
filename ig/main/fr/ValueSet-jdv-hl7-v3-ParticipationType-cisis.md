@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # ParticipationType - Terminologies de Santé v1.16.0
 
 ## ValueSet: ParticipationType 
@@ -70,7 +72,6 @@ Requête sur le SMT
   "compose" : {
     "include" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ParticipationType",
-      "version" : "7.0.0",
       "concept" : [{
         "code" : "ADM",
         "display" : "Responsable de l'admission"

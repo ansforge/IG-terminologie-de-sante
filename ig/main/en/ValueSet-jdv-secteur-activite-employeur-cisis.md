@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Secteur Activite Employeur CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Secteur Activite Employeur CISIS 

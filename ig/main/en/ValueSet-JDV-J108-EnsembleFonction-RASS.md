@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV J108 Ensemble Fonction RASS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV J108 Ensemble Fonction RASS 

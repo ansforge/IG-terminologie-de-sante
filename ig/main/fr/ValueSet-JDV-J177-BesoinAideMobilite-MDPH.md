@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV_J177_BesoinAideMobilite_MDPH - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV_J177_BesoinAideMobilite_MDPH 

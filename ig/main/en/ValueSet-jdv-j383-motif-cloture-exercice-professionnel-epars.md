@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv J383 Motif Cloture Exercice Professionnel Epars - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv J383 Motif Cloture Exercice Professionnel Epars 

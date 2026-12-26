@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Classification anatomique, thérapeutique et chimique - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Classification anatomique, thérapeutique et chimique 

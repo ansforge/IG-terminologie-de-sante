@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Reperage Trouble Neurodeveloppement CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Reperage Trouble Neurodeveloppement CISIS 

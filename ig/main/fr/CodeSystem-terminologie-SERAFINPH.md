@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Nomenclature des besoins et des prestations - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Nomenclature des besoins et des prestations 

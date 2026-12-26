@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Participant Additionnel Resultat CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Participant Additionnel Resultat CISIS 
@@ -70,7 +72,6 @@ Requête sur le SMT
   "compose" : {
     "include" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ParticipationType",
-      "version" : "7.0.0",
       "concept" : [{
         "code" : "DEV",
         "display" : "Dispositif automatique impliqué dans la production des résultats"

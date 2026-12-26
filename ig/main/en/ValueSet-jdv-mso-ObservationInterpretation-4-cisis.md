@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv MSO Observation Interpretation 4 CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv MSO Observation Interpretation 4 CISIS 
@@ -81,7 +83,6 @@ Requête sur le SMT
     },
     {
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
-      "version" : "4.0.0",
       "concept" : [{
         "code" : "POS",
         "display" : "Positif"

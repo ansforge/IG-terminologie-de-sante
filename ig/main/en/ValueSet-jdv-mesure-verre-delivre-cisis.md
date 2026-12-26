@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Mesure Verre Delivre CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Mesure Verre Delivre CISIS 

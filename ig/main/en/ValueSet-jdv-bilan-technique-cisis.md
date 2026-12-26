@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Bilan Technique CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Bilan Technique CISIS 
@@ -88,7 +90,6 @@ Requête sur le SMT
     },
     {
       "system" : "http://dicom.nema.org/resources/ontology/DCM",
-      "version" : "01",
       "concept" : [{
         "code" : "OT",
         "display" : "Autre technique d'imagerie"

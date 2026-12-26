@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # ASS_X14_AgregatDisciplineEquipementSocial - Terminologies de Santé v1.16.0
 
 ## ConceptMap: ASS_X14_AgregatDisciplineEquipementSocial 
@@ -24,7 +26,7 @@ Pour cette association, seuls les fichiers sont disponibles :
   "title" : "ASS_X14_AgregatDisciplineEquipementSocial",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-25T11:19:50+00:00",
+  "date" : "2026-12-26T10:48:33+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",

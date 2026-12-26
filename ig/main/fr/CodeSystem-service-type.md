@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Service type - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Service type 

@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Examen Hemostase Aunv CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Examen Hemostase Aunv CISIS 

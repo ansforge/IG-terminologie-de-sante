@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Prothese Objet Personnel CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Prothese Objet Personnel CISIS 

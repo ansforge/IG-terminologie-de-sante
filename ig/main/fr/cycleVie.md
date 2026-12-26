@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Cycle de vie des concepts au sein d'une terminologie - Terminologies de Santé v1.16.0
 
 ## Cycle de vie des concepts au sein d'une terminologie

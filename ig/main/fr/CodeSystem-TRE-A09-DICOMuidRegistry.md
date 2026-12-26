@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # TRE_A09_DICOMuidRegistry - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TRE_A09_DICOMuidRegistry 

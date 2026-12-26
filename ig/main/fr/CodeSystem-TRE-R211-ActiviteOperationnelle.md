@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # TRE R211 Activite Operationnelle - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TRE R211 Activite Operationnelle 

@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # International Classification of Diseases for Oncology, version 3. - Terminologies de Santé v1.16.0
 
 ## CodeSystem: International Classification of Diseases for Oncology, version 3. 

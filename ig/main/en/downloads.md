@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Téléchargements et usages - Terminologies de Santé v1.16.0
 
 ## Téléchargements et usages

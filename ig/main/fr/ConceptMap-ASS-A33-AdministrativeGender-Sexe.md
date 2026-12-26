@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # ASS_A33_AdministrativeGender_Sexe - Terminologies de Santé v1.16.0
 
 ## ConceptMap: ASS_A33_AdministrativeGender_Sexe 

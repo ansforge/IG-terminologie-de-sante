@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV_J76_DisciplineAutorisation_RASS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV_J76_DisciplineAutorisation_RASS 

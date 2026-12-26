@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv J322 Type Act Enseignement Regulee Finess - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv J322 Type Act Enseignement Regulee Finess 

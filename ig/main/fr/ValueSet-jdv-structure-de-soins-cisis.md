@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Structure De Soins CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Structure De Soins CISIS 

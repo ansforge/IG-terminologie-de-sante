@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Resultat Depistage Urobilinogenurie CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Resultat Depistage Urobilinogenurie CISIS 
@@ -70,7 +72,6 @@ Requête sur le SMT
   "compose" : {
     "include" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
-      "version" : "4.0.0",
       "concept" : [{
         "code" : "N",
         "display" : "Normal"

@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # TRE_A10_NomenclatureURN - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TRE_A10_NomenclatureURN 

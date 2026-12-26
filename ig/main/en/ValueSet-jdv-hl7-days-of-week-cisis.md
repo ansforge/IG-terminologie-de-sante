@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Days Of Week - Terminologies de Santé v1.16.0
 
 ## ValueSet: Days Of Week 

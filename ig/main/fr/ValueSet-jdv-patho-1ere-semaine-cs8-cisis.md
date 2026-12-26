@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Patho 1ere Semaine Cs8 CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Patho 1ere Semaine Cs8 CISIS 

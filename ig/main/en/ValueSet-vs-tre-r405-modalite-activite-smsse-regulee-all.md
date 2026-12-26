@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Vs Tre R405 Modalite Activite Smsse Regulee All - Terminologies de Santé v1.16.0
 
 ## ValueSet: Vs Tre R405 Modalite Activite Smsse Regulee All 

@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv J388 Mode Fonctionnement Activite Smsse Regulee Rass - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv J388 Mode Fonctionnement Activite Smsse Regulee Rass 

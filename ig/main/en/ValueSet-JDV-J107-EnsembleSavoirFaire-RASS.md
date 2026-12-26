@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV J107 Ensemble Savoir Faire RASS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV J107 Ensemble Savoir Faire RASS 

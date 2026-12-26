@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # TerminologieCISIS - Terminologie des concepts non trouvés dans les autres terminologies - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TerminologieCISIS - Terminologie des concepts non trouvés dans les autres terminologies (Experimental) 

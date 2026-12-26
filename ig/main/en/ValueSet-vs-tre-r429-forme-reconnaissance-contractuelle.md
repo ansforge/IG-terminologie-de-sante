@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Vs Tre R429 Forme Reconnaissance Contractuelle - Terminologies de Santé v1.16.0
 
 ## ValueSet: Vs Tre R429 Forme Reconnaissance Contractuelle 

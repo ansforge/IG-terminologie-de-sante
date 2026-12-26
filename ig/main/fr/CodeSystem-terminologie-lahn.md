@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Liste des Actes Inovants Hors Nomenclature - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Liste des Actes Inovants Hors Nomenclature 
@@ -42,7 +44,7 @@ Ce système de codes est référencé dans la définition des ensembles de valeu
   "title" : "Liste des Actes Inovants Hors Nomenclature",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-25T11:19:50+00:00",
+  "date" : "2026-12-26T10:48:33+00:00",
   "publisher" : "Agence du numérique en santé",
   "description" : "La liste des actes innovants hors nomenclature (LAHN) a été mise en place par la direction générale de l’offre de soins (DGOS) en 2024, dans le cadre du développement de l’innovation en santé. Elle est la fusion du RIHN et de la Liste Complémentaire (LC). L’objectif est de soutenir l’innovation et de la dynamiser par une prise en charge et une évaluation rapide des actes innovants. La LAHN contient une liste d’actes innovants (biologie et anatomocytopathologie) pris en charge à titre transitoire moyennant un recueil de données pour leur évaluation.",
   "jurisdiction" : [{

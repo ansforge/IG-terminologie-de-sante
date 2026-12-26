@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Section Document CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Section Document CISIS 
@@ -568,7 +570,6 @@ Requête sur le SMT
     },
     {
       "system" : "http://dicom.nema.org/resources/ontology/DCM",
-      "version" : "01",
       "concept" : [{
         "code" : "121181",
         "display" : "Catalogue d’objets DICOM"

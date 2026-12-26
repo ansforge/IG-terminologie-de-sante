@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV J121 Role Prise Charge ENREG - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV J121 Role Prise Charge ENREG 

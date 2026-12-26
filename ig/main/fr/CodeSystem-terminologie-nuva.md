@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Nomenclature Unifiée des Vaccins - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Nomenclature Unifiée des Vaccins 

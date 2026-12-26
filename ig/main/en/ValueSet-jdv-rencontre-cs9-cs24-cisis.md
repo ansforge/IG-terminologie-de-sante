@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Rencontre Cs9 Cs24 CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Rencontre Cs9 Cs24 CISIS 

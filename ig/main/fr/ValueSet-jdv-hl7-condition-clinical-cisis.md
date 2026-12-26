@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Condition Clinical Status Codes - Terminologies de Santé v1.16.0
 
 ## ValueSet: Condition Clinical Status Codes 
@@ -70,7 +72,6 @@ Requête sur le SMT
   "compose" : {
     "include" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/condition-clinical",
-      "version" : "3.0.0",
       "concept" : [{
         "code" : "active",
         "display" : "Actif"

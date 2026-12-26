@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv Modele Document CDA Non Structure CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv Modele Document CDA Non Structure CISIS 

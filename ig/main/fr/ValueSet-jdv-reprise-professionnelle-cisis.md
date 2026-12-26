@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Reprise Professionnelle CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Reprise Professionnelle CISIS 

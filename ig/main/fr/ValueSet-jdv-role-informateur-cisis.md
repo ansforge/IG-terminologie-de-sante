@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv Role Informateur CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv Role Informateur CISIS 
@@ -70,7 +72,6 @@ Requête sur le SMT
   "compose" : {
     "include" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-RoleClass",
-      "version" : "6.0.0",
       "concept" : [{
         "code" : "CAREGIVER",
         "display" : "aidant"

@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # ASS_X16_CorrespondanceType_Classe_DMP - Terminologies de Santé v1.16.0
 
 ## ConceptMap: ASS_X16_CorrespondanceType_Classe_DMP 

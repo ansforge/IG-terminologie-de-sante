@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv J376 Public Activite Smsse Regulee Rass - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv J376 Public Activite Smsse Regulee Rass 

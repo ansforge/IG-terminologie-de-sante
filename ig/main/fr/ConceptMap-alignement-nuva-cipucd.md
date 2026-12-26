@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Alignement des codes NUVA avec les codes CIP de la CIP_CUD - Terminologies de Santé v1.16.0
 
 ## ConceptMap: Alignement des codes NUVA avec les codes CIP de la CIP_CUD 

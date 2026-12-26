@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV J35 Spécialisation De Prise En Charge ROR - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV J35 Spécialisation De Prise En Charge ROR 

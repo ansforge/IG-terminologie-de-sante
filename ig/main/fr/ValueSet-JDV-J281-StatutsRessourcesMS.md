@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV_J281_StatutsRessourcesMS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV_J281_StatutsRessourcesMS 

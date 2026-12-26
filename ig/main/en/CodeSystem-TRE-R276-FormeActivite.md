@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # TRE_R276_FormeActivite - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TRE_R276_FormeActivite 

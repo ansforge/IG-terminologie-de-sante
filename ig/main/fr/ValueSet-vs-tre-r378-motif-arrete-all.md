@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Vs Tre R378 Motif Arrete All - Terminologies de Santé v1.16.0
 
 ## ValueSet: Vs Tre R378 Motif Arrete All 

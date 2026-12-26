@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # TimingEvent - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TimingEvent 

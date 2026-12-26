@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # TRE_R234_TypeNote - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TRE_R234_TypeNote 

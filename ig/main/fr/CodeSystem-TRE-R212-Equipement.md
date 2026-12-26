@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # TRE R212 Equipement - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TRE R212 Equipement 

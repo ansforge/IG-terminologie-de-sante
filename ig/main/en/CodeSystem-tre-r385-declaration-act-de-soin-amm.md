@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Tre R385 Declaration Act De Soin Amm - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Tre R385 Declaration Act De Soin Amm 

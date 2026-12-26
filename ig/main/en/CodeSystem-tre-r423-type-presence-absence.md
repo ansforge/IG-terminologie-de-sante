@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Tre R423 Type Presence Absence - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Tre R423 Type Presence Absence 

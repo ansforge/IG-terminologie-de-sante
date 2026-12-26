@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV J32 Type Habitation ROR - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV J32 Type Habitation ROR 

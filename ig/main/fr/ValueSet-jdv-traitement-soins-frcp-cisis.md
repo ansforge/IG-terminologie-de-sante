@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Traitement Soins Frcp CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Traitement Soins Frcp CISIS 

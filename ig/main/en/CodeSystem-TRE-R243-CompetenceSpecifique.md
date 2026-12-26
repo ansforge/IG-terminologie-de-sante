@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # TRE_R243_CompetenceSpecifique - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TRE_R243_CompetenceSpecifique 

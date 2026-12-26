@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV J03 Xds Content Type Code CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV J03 Xds Content Type Code CISIS 

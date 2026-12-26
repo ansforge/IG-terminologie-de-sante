@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # jdv Destination Transfert 2 CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: jdv Destination Transfert 2 CISIS 

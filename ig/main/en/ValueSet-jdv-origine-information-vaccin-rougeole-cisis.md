@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv Origine Information Vaccin Rougeole CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv Origine Information Vaccin Rougeole CISIS 

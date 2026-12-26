@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv J365 Type Fermeture Ege Finess - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv J365 Type Fermeture Ege Finess 

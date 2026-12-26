@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv J402 Type Droit Prestation Ms - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv J402 Type Droit Prestation Ms 

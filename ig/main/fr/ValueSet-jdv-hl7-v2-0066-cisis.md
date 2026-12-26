@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # hl7VS-employmentStatus - Terminologies de Santé v1.16.0
 
 ## ValueSet: hl7VS-employmentStatus 
@@ -70,7 +72,6 @@ Requête sur le SMT
   "compose" : {
     "include" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v2-0066",
-      "version" : "3.0.0",
       "concept" : [{
         "code" : "1",
         "display" : "Employé à temps plein"

@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Tre R374 Nature Activite Smsse Regulee - Terminologies de Santé v1.16.0
 
 ## CodeSystem: Tre R374 Nature Activite Smsse Regulee 

@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv J395 Nature Demande Compensation Ms - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv J395 Nature Demande Compensation Ms 

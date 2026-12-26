@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv J321 Activite Enseignement Regulee Niv3 Finess - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv J321 Activite Enseignement Regulee Niv3 Finess 

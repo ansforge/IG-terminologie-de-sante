@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Modalite Acquisition CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Modalite Acquisition CISIS 
@@ -70,7 +72,6 @@ Requête sur le SMT
   "compose" : {
     "include" : [{
       "system" : "http://dicom.nema.org/resources/ontology/DCM",
-      "version" : "01",
       "concept" : [{
         "code" : "AR",
         "display" : "Autoréfraction"

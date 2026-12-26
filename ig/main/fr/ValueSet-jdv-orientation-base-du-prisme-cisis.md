@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Orientation Base Du Prisme CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Orientation Base Du Prisme CISIS 

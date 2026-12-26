@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Jdv Situation Matrimoniale CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: Jdv Situation Matrimoniale CISIS 

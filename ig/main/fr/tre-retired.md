@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Terminologies (Retired) - Terminologies de Santé v1.16.0
 
 ## Terminologies (Retired)

@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Vs Tre R388 Type Logement All - Terminologies de Santé v1.16.0
 
 ## ValueSet: Vs Tre R388 Type Logement All 

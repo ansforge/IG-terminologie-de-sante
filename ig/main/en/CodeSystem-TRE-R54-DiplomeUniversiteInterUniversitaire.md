@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # TRE R54 Diplôme Université Inter Universitaire - Terminologies de Santé v1.16.0
 
 ## CodeSystem: TRE R54 Diplôme Université Inter Universitaire 

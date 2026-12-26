@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # JDV Quantite Liquide Amniotique CISIS - Terminologies de Santé v1.16.0
 
 ## ValueSet: JDV Quantite Liquide Amniotique CISIS 

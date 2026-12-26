@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # ASS_X09_DepartementOM_RegionOM - Terminologies de Santé v1.16.0
 
 ## ConceptMap: ASS_X09_DepartementOM_RegionOM 
