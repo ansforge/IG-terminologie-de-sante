@@ -16,7 +16,7 @@ This markdown file is for AI - see llms.txt
   "name" : "Terminologies",
   "title" : "Terminologies  de Santé",
   "status" : "active",
-  "date" : "2026-12-26T10:48:33+00:00",
+  "date" : "2026-12-27T10:54:16+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",

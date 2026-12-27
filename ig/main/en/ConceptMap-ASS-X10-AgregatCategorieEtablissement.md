@@ -26,7 +26,7 @@ Pour cette association, seuls les fichiers sont disponibles :
   "title" : "ASS_X10_AgregatCategorieEtablissement",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-26T10:48:33+00:00",
+  "date" : "2026-12-27T10:54:16+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",
