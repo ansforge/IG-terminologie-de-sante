@@ -37,8 +37,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://hl7.org/fhir/allergy-intolerance-criticality"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #low
 * #low ^designation.language = #fr-FR
@@ -68,8 +68,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #active
 * #active ^designation.language = #fr-FR
@@ -99,8 +99,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/condition-clinical"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #active
 * #active ^designation.language = #fr-FR
@@ -145,8 +145,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/condition-ver-status"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #unconfirmed
 * #unconfirmed ^designation.language = #fr-FR
@@ -176,8 +176,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/v2-0066"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #1
 * #1 ^designation.language = #fr-FR
@@ -247,8 +247,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/v2-0487"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #ABS
 * #ABS ^designation.language = #fr-FR
@@ -1827,8 +1827,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/v3-ActCode"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #AMB
 * #AMB ^designation.language = #fr-FR
@@ -1958,8 +1958,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/v3-ActMood"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #DEF
 * #DEF ^designation.language = #fr-FR
@@ -2069,8 +2069,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/v3-ActPriority"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #A
 * #A ^designation.language = #fr-FR
@@ -2145,8 +2145,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/v3-ActStatus"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #aborted
 * #aborted ^designation.language = #fr-FR
@@ -2196,8 +2196,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/v3-AdministrativeGender"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #F
 * #F ^designation.language = #fr-FR
@@ -2227,8 +2227,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/v3-Confidentiality"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #L
 * #L ^designation.language = #fr-FR
@@ -2273,8 +2273,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/v3-mediaType"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #application/dicom
 * #application/dicom ^designation.language = #fr-FR
@@ -2359,8 +2359,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #<
 * #< ^designation.language = #fr-FR
@@ -2570,8 +2570,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/v3-ObservationMethod"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #0001
 * #0001 ^designation.language = #fr-FR
@@ -3925,8 +3925,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/v3-ObservationValue"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 
 
@@ -4003,8 +4003,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/v3-orderableDrugForm"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #APPFUL
 * #APPFUL ^designation.language = #fr-FR
@@ -4064,8 +4064,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/v3-ParticipationFunction"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #ADMPHYS
 * #ADMPHYS ^designation.language = #fr-FR
@@ -4100,8 +4100,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/v3-ParticipationType"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #ADM
 * #ADM ^designation.language = #fr-FR
@@ -4406,8 +4406,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/v3-RoleClass"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #INGR
 * #INGR ^designation.language = #fr-FR
@@ -4462,8 +4462,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/v3-RoleCode"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #C
 * #C ^designation.language = #fr-FR
@@ -5048,8 +5048,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/v3-substanceAdminSubstitution"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #N
 * #N ^designation.language = #fr-FR
@@ -5074,8 +5074,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/v3-TimingEvent"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #AC
 * #AC ^designation.language = #fr-FR
@@ -5181,8 +5181,8 @@ Description: "Traduction Française"
 * ^date = "2025-10-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://terminology.hl7.org/CodeSystem/v3-SpecimenType"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #BLDC "Sang capillaire"
 * #BLDC ^designation.language = #fr-FR
@@ -5320,8 +5320,8 @@ Description: "Traduction Française"
 * ^date = "2026-08-24T16:40:38+11:00"
 * ^content = #supplement
 * ^supplements = "http://hl7.org/fhir/days-of-week"
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
-* ^extension.valueCode = #lang-pack
+//* ^extension.url = "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type"
+//* ^extension.valueCode = #lang-pack
 
 * #mon
 * #mon ^designation.language = #fr-FR
