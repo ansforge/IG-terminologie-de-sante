@@ -23,10 +23,6 @@ This Code system is referenced in the definition of the following value sets:
 {
   "resourceType" : "CodeSystem",
   "id" : "days-of-week-supplement-fr",
-  "extension" : [{
-    "url" : "http://hl7.org/fhir/StructureDefinition/codesystem-supplement-type",
-    "valueCode" : "lang-pack"
-  }],
   "url" : "https://smt.esante.gouv.fr/fhir/CodeSystem/days-of-week-supplement-fr",
   "version" : "1.0",
   "name" : "DaysOfWeekSupplementFr",
