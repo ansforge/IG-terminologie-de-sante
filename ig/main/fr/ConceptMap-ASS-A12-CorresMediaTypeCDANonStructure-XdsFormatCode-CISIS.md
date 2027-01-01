@@ -18,7 +18,7 @@ This markdown file is for AI - see llms.txt
   "title" : "ASS_A12_CorresMediaTypeCDANonStructure-XdsFormatCode-CISIS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-31T11:48:55+00:00",
+  "date" : "2027-01-01T12:02:46+00:00",
   "publisher" : "ANS",
   "contact" : [{
     "name" : "ANS",
